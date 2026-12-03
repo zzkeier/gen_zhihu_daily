@@ -4,14 +4,14 @@
         <title>知乎日报</title>
         <link>https://daily.zhihu.com/</link>
         <description>知乎日报 RSS feed</description>
-        <lastBuildDate>Wed, 02 Dec 2026 14:47:38 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 03 Dec 2026 19:14:10 GMT</lastBuildDate>
         <generator>Custom RSS Generator</generator>
         
             <item>
-                <title>南极和北极都是极，为什么温度环境相差如此之大？</title>
-                <link>http://daily.zhihu.com/story/9794383</link>
-                <description>比卡丘大王，大王，外面有个毛脸雷公脸的二哈打进来了！！ 查看知乎原文 你知道吧， 北极是条烂棉裤。 南极是个电冰箱。 这不胡扯嘛？ 南极平均温度零下 25 度，北极平均温度高达零下 5 度。 那也应该是电冰箱和保鲜柜啊。 哎，你且听我说。 冰箱低温靠什么？是不是压缩机驱动冷媒液将里面的热量给搬运出来。 巧了，南极也一样。 且不说南极全是冰盖一水白，那点光照全给反射回去了。 南极平均海拔足足 235…</description>
-                <content:encoded><![CDATA[<div class="main-img" style="margin-bottom: 20px;"><img src="https://pica.zhimg.com/v2-c79b6d43ed837c492620766bc90e484c.jpg?source=8673f162" style="max-width:100%; border-radius: 8px;"></div><div class="main-wrap content-wrap">
+                <title>为什么鱼类在水中高速游动身后却不会留下空泡尾迹，而潜艇和鱼雷却动静很大？对舰艇设计有怎样的借鉴？</title>
+                <link>http://daily.zhihu.com/story/9794405</link>
+                <description>比卡丘大王，大王，外面有个毛脸雷公脸的二哈打进来了！！ 查看知乎原文 这是个船体螺旋桨。 长得像个风扇，实际比风扇复杂的多。 能推动船只的原理并不复杂， 螺旋桨旋转的时候桨叶会把水往后加速喷射，由此水对桨叶产生向前的反推力。 推力的大小和水流的加速度相关。 而螺旋桨也并非一个平面，而是类似机翼的翼型。 根据伯努利效应， 曲率平缓面，水流速度慢、压力高。被称为压力面。 曲率较大面，水流速度快，压力低…</description>
+                <content:encoded><![CDATA[<div class="main-img" style="margin-bottom: 20px;"><img src="https://pic1.zhimg.com/v2-6c0b94c045c689f476c9dbc6f6a0b0eb.jpg?source=8673f162" style="max-width:100%; border-radius: 8px;"></div><div class="main-wrap content-wrap">
 <div class="headline">
 
 <div class="img-place-holder"></div>
@@ -33,96 +33,268 @@
 <div class="meta">
 <img class="avatar" src="https://pica.zhimg.com/v2-b34d84dbc571d3d63f0e41fced72c850_l.jpg?source=8673f162">
 <span class="author">比卡丘大王，</span><span class="bio">大王，外面有个毛脸雷公脸的二哈打进来了！！</span>
-<a href="https://www.zhihu.com/question/4954412460/answer/53637984421" class="originUrl" hidden>查看知乎原文</a>
+<a href="https://www.zhihu.com/question/1917866512364081916/answer/1925666969136378343" class="originUrl" hidden>查看知乎原文</a>
 </div>
 
 <div class="content">
-<p>你知道吧，</p>
-<p>北极是条烂棉裤。</p>
-<p>南极是个电冰箱。</p>
-<p><strong>这不胡扯嘛？</strong></p>
-<p>南极平均温度零下 25 度，北极平均温度高达零下 5 度。</p>
-<p>那也应该是电冰箱和保鲜柜啊。</p>
-<p>哎，你且听我说。</p>
-<p>冰箱低温靠什么？是不是压缩机驱动冷媒液将里面的热量给搬运出来。</p>
-<p>巧了，南极也一样。</p>
-<p>且不说南极全是冰盖一水白，那点光照全给反射回去了。</p>
-<p>南极平均海拔足足 2350 多米，高海拔，自然温度低。</p>
-<p><strong>那不对啊，青藏高原海拔 4000 多米，2000 多米也不算高啊。</strong></p>
-<p>南极洲是大陆，你得跟大陆比，南美洲大陆平均海拔 600 米，北美洲 700 米， 非洲 750 米，最高的亚洲也就 950 米，你说南极洲海拔高不高？</p>
-<p>再加上顶上的冰盖的形状，整体看起来跟个山似得。</p>
-<p>大家都学过，空气受冷会下沉，南极不光温度低，地势也高啊，</p>
-<p>空气受冷沿着冰盖快速下滑，就成了下降风（Katabatic wind）</p>
-<p>这就导致南极风速经常超过 100km/ 小时，风力十级起步，最高刮走。</p>
-<p>这下降风就跟排风扇似得，把冷气刷刷往周边排，</p>
-<p>不然南极周边海面也不能冻的跟冰坨子似得。</p>
-<p><strong>那我再问你，冰箱不能单靠压缩机制冷，是不是密封也非常重要？</strong></p>
-<p>巧了，南极也是。</p>
-<p><strong>那肯定有小伙伴问了，冰箱四周都有隔温层，你个南极大陆那来的隔温层？</strong></p>
-<p>这就跟地球自转有关了，</p>
-<p>地球自转产生了科里奥利力（Coriolis force），影响了信风和洋流。</p>
-<p>巧了，南极大陆周边没有陆地。</p>
-<p>就有了咱地理课上学的西风漂流。</p>
-<p>西风漂流再往南，靠近南极那嘎达洋流最为猛烈，叫南极绕极流（Antarctic Circumpolar Current, ACC）</p>
-<p>有多猛烈咧，在海洋学里，有个流量计量单位叫斯维尔德鲁普（Sverdrup）简称 Sv，全球所有河流流量加起来大概是 1Sv。</p>
-<p>而南美德雷克海峡的南极绕极流总流量高达 135 Sv。</p>
-<p>在澳大利亚塔斯曼尼亚南部，南极绕极流的流量更是高达 147 Sv。</p>
-<p>狂暴的洋流不光形成了一道屏障，将温暖的海水隔离在南极洲之外，还和大气互相影响，成了暴虐的风带，由此，就诞生了“咆哮的 40°S”、“狂暴的 50°S”和“尖叫的 60°S”。</p>
-<p>要不说南极一般不让民船过去，</p>
-<p>暴虐洋流加狂风，带着小船一路飙，指不定啥时一脑袋撞冰山上。</p>
-<p>附近连个救援的陆地都没有，这不是给大鱿鱼加餐嘛！？！</p>
-<p><strong>那同样是两级，那为啥北极没这么冷呢？</strong></p>
-<p>主要原因是北极不光是个海，本身比热容比陆地高的多。更重要的是北极附近有陆地。</p>
-<p>因为地球自转的缘故，在南北极大气都会汇聚成一个比较稳定的漩涡，叫极地涡旋，</p>
-<p>北极的就叫北极涡旋。</p>
-<figure><img class="content-image" src="https://picx.zhimg.com/v2-79ef35aca5bda607f4ca950456817e4d_720w.jpg?source=8673f162" alt=""></figure>
-<p>当北极涡旋够强，能够稳定蹲在北极，那风和日丽，岁月静好。</p>
-<p>偏偏北半球不像南半球那样四周全是海，</p>
-<p>因为陆地的间隔导致了众多暖流带着湿暖空气北上，</p>
-<p>顾及当事流的面子我就不说是谁了，</p>
-<p>就叫他北大西洋暖流。</p>
-<p>夏天还好，四周都暖和，守在周边的强急流也稳定，没啥异状，</p>
-<p>等到四周变冷，绕在北极的急流也开始力不从心，暖空气北上直接冲了北极大本营。</p>
-<p>原本安稳蹲在北极涡流的冷空气有一部分被撵到更冷的陆地聚集，比如西伯利亚。</p>
-<p><strong>所以，北半球最冷的地方不在北极，而是再东西伯利亚的奥伊米亚康，最低温度零下 71°。</strong></p>
-<p>冷空气聚集多了，高压地带持续升级，觉得自己又行了，于是一声令下疯狂南下。</p>
-<p>于是寒潮就来了。</p>
-<figure><img class="content-image" src="https://picx.zhimg.com/v2-7519b5002bd6361965d71aa708fc2141_720w.jpg?source=8673f162" alt=""></figure>
-<p><strong>这个气候变率模态被称为北极涛动（Arctic Oscillation, AO）</strong></p>
-<p>而南极因为四周都是海，又有洋流狂风护航，相对比较稳定，很难碰到把持不住的情况。</p>
-<p>不过，一旦把持不住，那就是影响全球气候的大事。</p>
-<p>所以说北极就是个破棉裤，稍微有点刺激就噗~的一下闹寒潮。</p>
+<p>这是个船体螺旋桨。</p>
+<figure><img class="content-image" src="https://picx.zhimg.com/v2-6e9cfa3c16d958a837bcd4d2676e6d95_720w.jpg?source=8673f162" alt=""></figure>
+<p>长得像个风扇，实际比风扇复杂的多。</p>
+<p>能推动船只的原理并不复杂，</p>
+<p>螺旋桨旋转的时候桨叶会把水往后加速喷射，由此水对桨叶产生向前的反推力。</p>
+<p>推力的大小和水流的加速度相关。</p>
+<p>而螺旋桨也并非一个平面，而是类似机翼的翼型。</p>
+<p>根据伯努利效应，</p>
+<p>曲率平缓面，水流速度慢、压力高。被称为压力面。</p>
+<p>曲率较大面，水流速度快，压力低，就是吸力面。</p>
+<p>由此两侧的压力差形成合力，把船往前推。</p>
+<figure><img class="content-image" src="https://picx.zhimg.com/v2-2efb792b51f64648cf5c7f83e5cbbfdb_720w.jpg?source=8673f162" alt=""><figcaption>螺旋桨受力简图</figcaption></figure>
+<p>那么问题来了，我们都知道，压力越低，水的沸点越低。</p>
+<p>螺旋桨吸力面由于水流速度快，压力低，</p>
+<p>很容易低于水的饱和蒸气压，</p>
+<p>于是，瞬间汽化会产生大量微小气泡，这就是空化气泡。</p>
+<blockquote>这和水烧开产生的气泡几乎是一样的。</blockquote>
+<figure><img class="content-image" src="https://picx.zhimg.com/v2-e84ae6c1e79a85793cbad4ad73437083_720w.gif?source=8673f162" alt=""><figcaption>空泡的产生</figcaption></figure>
+<p>本来这算不上啥事，这些气泡随水流进入高压区后会迅速溃灭，</p>
+<p>然而，蛋疼的事来了，<strong>现代军舰和潜艇上都装有声呐。</strong></p>
+<p>空化气泡溃灭瞬间会释放 1kHz-50kHz 脉冲噪声，正常海里哪有这玩意。</p>
+<p>所以声呐大老远就能依靠这识别特征来探测到，再根据常见的脉冲特征进行对比，是潜艇是鱼雷也能猜个七七八八。</p>
+<p><strong>那为啥鱼类游泳不会出现空化气泡呢？</strong></p>
+<p>主要原因还是速度慢，</p>
+<p>空化气泡的产生和航速呈正比，</p>
+<p>速度提升必然加剧低压区形成。</p>
+<p>也就是说只要你速度够快，就算是手划过水面也可以产生空化气泡。</p>
+<p>空化数（σ）的计算公式为</p>
+<p><img class="content-image" src="https://www.zhihu.com/equation?tex=%5Csigma+%3D+%5Cfrac%7BP+-+P_v%7D%7B%5Cfrac%7B1%7D%7B2%7D+%5Crho+v%5E2%7D" alt=""></p>
+<blockquote>P：流体静压力（绝对压力，单位：Pa）；<br> <img class="content-image" src="https://www.zhihu.com/equation?tex=P_v" alt=""> ：流体在特定温度下的饱和蒸气压（单位：Pa）；<br> <img class="content-image" src="https://www.zhihu.com/equation?tex=%5Crho" alt=""> ：流体密度（单位：kg/m³）；<br>v：参考流速（通常取空化高风险区域的流速，如螺旋桨叶尖或阀门喉部，单位：m/s）。</blockquote>
+<p>σ临界值通常&lt;0.25–0.3，所需速度大概有 20m/s</p>
+<p>出现空化气泡的话很容易使得鱼类尾部受到损伤，鱼类就很少能摆尾到整出空化气泡的速度了。</p>
+<p><strong>其次就是限制太多。</strong></p>
+<p>传统船舶确实有依靠尾部摆动产生动力的橹。</p>
+<p>问题是这种方式目前仅限小型船只在比较平缓的河流使用。</p>
+<p>原因就在于碰到复杂的水流环境并不容易控制平衡。</p>
+<p>而且船越大，推进起来越费劲、</p>
+<figure><img class="content-image" src="https://picx.zhimg.com/v2-18057d97833df26d1806fe313721b1af_720w.jpg?source=8673f162" alt=""></figure>
+<p>鱼类通过摆动的方式，可以产生反卡门涡街推动鱼类前进。</p>
+<p>你可以理解为鱼类摆尾游泳就像武当的梯云纵，踩着涡流砖就能快速前进。</p>
+<p>然而这个过程中除了周期性朝前的推进力，不可避免的还会产生侧向力。</p>
+<figure><img class="content-image" src="https://picx.zhimg.com/v2-ac648acacfb3eb0ac01ecbb0105cf133_720w.jpg?source=8673f162" alt=""><figcaption>上 卡门涡街 下 反卡门涡街</figcaption></figure>
+<p>鱼类身上有脊椎和肌肉，可以通过身体协调与鳍的配合可以保证平衡，</p>
+<p>换成船就麻烦了，它是一整根的，靠左右摆动行进，速度一快船只也跟着左右扭。</p>
+<p>当然，这里也可以学学大航海时代的海盗，脑袋跟着左右扭，一上岸脑袋摇的跟个拨浪鼓似的</p>
+<p><strong>那换成跟鲸鱼似得上下摆动不就行了？</strong></p>
+<p>上下摆确实不左右晃了，改上下颠了。</p>
+<p>坐顶上跟颠勺似得上下窜，脑浆子都能颠成散黄的。</p>
+<p>所以说仿生鱼的船由于技术原因目前还没有投入商用 。</p>
+<p>仅有部分仿生机器人可以看到。</p>
+<figure><img class="content-image" src="https://picx.zhimg.com/v2-ef44626a0425bb1141a4ffa8ee366e9c_720w.jpg?source=8673f162" alt=""></figure>
+<p><strong>那么，就没办法让船只鱼雷消除产生空泡现象吗？</strong></p>
+<p>由于空泡现象由流体力学定律决定，无法通过材料或设计完全消除。</p>
+<p>但是当速度足够快的时候，产生的空泡就会将鱼雷包裹，通过气相介质替代液体接触，将摩擦阻力更小。被称为超空泡技术。</p>
+<p>不过说实话，这理念还是日系战舰更超前点。</p>
+<p>啥鱼雷能比的人操自走鱼雷智能啊</p>
+<figure><img class="content-image" src="https://pic1.zhimg.com/v2-3677dcf1dcdc39e29b1c0b5f714040b4_720w.jpg?source=8673f162" alt=""></figure>
+</div>
+</div>
+
+
+<div class="view-more"><a href="https://www.zhihu.com/question/1917866512364081916">查看知乎讨论<span class="js-question-holder"></span></a></div>
+
+</div>
+
+
+</div>
+</div><script type=“text/javascript”>window.daily=true</script>]]></content:encoded>
+                <guid isPermaLink="true">http://daily.zhihu.com/story/9794405</guid>
+                <pubDate>Thu, 03 Dec 2026 19:14:07 GMT</pubDate>
+            </item>
+            
+            <item>
+                <title>为什么电影从窄银幕进化成宽银幕，现在又以窄银幕的IMAX为尊？</title>
+                <link>http://daily.zhihu.com/story/9794409</link>
+                <description>Aenya，我又划着我的断桨出发了 查看知乎原文 因为他是诺兰。 1890-1952 强权即标准（4:3） 1890 年，爱迪生（对，就是电灯泡这位）和他的助理迪克森，在构思电影摄影机好几年后，终于得到了合适的感光底片——柯达公司最新生产的 70 毫米赛璐珞胶卷，足以用来连续拍摄图像。 迪克森在《活动电影摄影机、放映机和有声电影机的发展史》（History of the Kinetograph, …</description>
+                <content:encoded><![CDATA[<div class="main-img" style="margin-bottom: 20px;"><img src="https://picx.zhimg.com/v2-3bfa35433cce4b5e5c3a3dab7861824b.jpg?source=8673f162" style="max-width:100%; border-radius: 8px;"></div><div class="main-wrap content-wrap">
+<div class="headline">
+
+<div class="img-place-holder"></div>
+
+
+
+</div>
+
+<div class="content-inner">
+
+
+
+
+<div class="question">
+<h2 class="question-title"></h2>
+
+<div class="answer">
+
+<div class="meta">
+<img class="avatar" src="https://picx.zhimg.com/v2-c870e0c54239f83b560b5cd73243b9d0_l.jpg?source=8673f162">
+<span class="author">Aenya，</span><span class="bio">我又划着我的断桨出发了</span>
+<a href="https://www.zhihu.com/question/2070139987333493235/answer/2072868190804354815" class="originUrl" hidden>查看知乎原文</a>
+</div>
+
+<div class="content">
+<p>因为他是诺兰。</p>
 <hr>
-<p>说起来这几年寒潮可能会变味。</p>
-<p>咋回事呢？</p>
-<p>都怪知乎宇宙。</p>
-<p>那群人把全世界的屎都堆太平洋了。</p>
-<p>那关寒潮啥事啊。</p>
-<p>海是通的啊，</p>
-<p>算算日子，</p>
-<p>北大西洋暖流应该带着这波屁北上了。</p>
-<p>现在正聚在西伯利亚，就等寒潮给蹦出来了。</p>
-<p>你快别说了就。</p>
+<p><strong><strong>1890-1952 强权即标准（4:3）</strong></strong></p>
+<p>1890 年，爱迪生（对，就是电灯泡这位）和他的助理迪克森，在构思电影摄影机好几年后，终于得到了合适的感光底片——柯达公司最新生产的 70 毫米赛璐珞胶卷，足以用来连续拍摄图像。</p>
+<p>迪克森在《活动电影摄影机、放映机和有声电影机的发展史》（<em>History of the Kinetograph, Kinetoscope, and Kinetophonograph</em>）中记录了完整的验证过程，在他们尝试过多种连续拍摄图像的方式后，意识到将长条状、轻薄、具有柔韧性的胶卷，绕在滚筒上滚动曝光才是最合适的摄影方式。</p>
+<p>于是他们将宽大的 70 毫米胶卷对半裁切，然后两边打上 3/16 英寸标准的连续孔洞，每次拍摄时通过齿轮拽着胶卷移动 4 格孔洞，让胶卷能连续移动——定格曝光——移动，达到每秒 46 帧的拍摄要求。</p>
+<figure><img class="content-image" src="https://pica.zhimg.com/v2-b7cce3cb92c057dbd6dca62ce0e61bd9_720w.jpg?source=8673f162" alt=""><figcaption>1894- 安娜贝拉的蝴蝶舞</figcaption></figure>
+<p>35mm 的胶片，去掉两侧的孔洞，中间就能预留 1 英寸足够的画面宽度。在英制加工标准下，4 格孔洞的高度是 0.75 英寸，因此拍摄的每张画面正好 1 × 0.75 英寸，比例就是极其规矩的 4:3（1.33:1）。</p>
+<p>这也接近于同时代的照片画幅（玻璃干板）的比例——3.25 × 4.25 英寸（1.31:1）或 6.5 × 8.5 英寸（1.31:1），因此完全契合使用需求。</p>
+<p>于是活动电影摄影机（Kinetograph）诞生了。爱迪生建造了巨大的黑玛丽摄影棚，拍摄了一系列动物表演、体育竞技、杂技和舞蹈的连续画面。</p>
+<figure><img class="content-image" src="https://pic1.zhimg.com/v2-a72e92a0cbd85a37732318a00de86f87_720w.jpg?source=8673f162" alt=""><figcaption>1893- 黑玛丽摄影棚</figcaption></figure>
+<p>然后应用在独特的投币放映机（Kinetoscope）上——观众投下硬币，凑近在窥视孔里观看电影画面。</p>
+<figure><img class="content-image" src="https://picx.zhimg.com/v2-310ba989fd67bc87a0b15731534eac0f_720w.jpg?source=8673f162" alt=""><figcaption>1894- 投币放映机</figcaption></figure>
+<p>1894 年，Kinetoscope 在巴黎展出后，受到启发的卢米埃尔兄弟开始着手考虑怎么将画面投射在大银幕上。有趣的是，卢米埃尔兄弟为了规避爱迪生的专利，将原来的 4 孔改为了 1 个圆孔，但却沿用了 35mm 胶片和 4:3 的画面比例。</p>
+<p>1895 年，卢米埃尔兄弟带来真正意义上的电影《工厂大门》等 10 部短片时，采用的正是 4:3 的比例。一年后，更加家喻户晓的《火车进站》，更是让电影比例的第一印象保留在了 4:3。</p>
+<p><a class="video-box" href="http://link.zhihu.com/?target=https%3A//www.zhihu.com/video/2072363594088460334" target="_blank"> <img class="content-image" src="https://picx.zhimg.com/v2-b3866f6cd1c0e1d74558ed9ef5637186_1440w.png?source=ccfced1a" alt=""> <span class="content"> <span class="title">1896- 火车进站<span class="z-ico-extern-gray"></span><span class="z-ico-extern-blue"></span></span> <span class="url"><span class="z-ico-video"></span>https://www.zhihu.com/video/2072363594088460334</span> </span> </a></p>
+<p>但随后紧接而来的电影制作，并不只有 4:3 一个比例。为了避开专利限制，光是美国就有多种不同规格的胶卷，以及各类接近 4:3 比例的其它尺寸。</p>
+<p>真正使 4:3 比例得以推广确认的，其实是爱迪生臭名昭著的 MPPC（爱迪生托拉斯）联盟。</p>
+<figure><img class="content-image" src="https://picx.zhimg.com/v2-1c97c8d89befa2e32cfb0125db1fb6c6_720w.jpg?source=8673f162" alt=""><figcaption>1908- 电影专利公司 MPPC</figcaption></figure>
+<p>1908 年，在逼迫卢米埃尔退出美国市场后，爱迪生联合行业，成立了电影专利公司 MPPC。通过垄断胶片、认证放映机、断供片源的方式，要求所有 MPPC 联盟内的制片厂、洗印厂和电影院，必须统一使用 35mm、4:3 的胶片格式。</p>
+<p>如果不愿意加入联盟，或者试图使用其他宽幅格式（如早期出现的 60mm 或 70mm 胶片），都会面临严厉的专利诉讼甚至遭到雇佣打手砸场。</p>
+<p>这使得整个美国市场被迫选择了 4:3 的电影画幅，并在次年倒逼试图进入美国市场的欧洲电影厂商全盘接纳。MPPC 的强制规定，让电影在初始阶段统一了全行业标准：4:3 的画幅（35mm 胶卷上定下了安全裁切区，宽 0.980 英寸，高 0.735 英寸，4:3 比例）。</p>
+<figure><img class="content-image" src="https://picx.zhimg.com/v2-52fe2747e87726aaf69df7c7d066aff2_720w.jpg?source=8673f162" alt=""><figcaption>1916- 银幕背后</figcaption></figure>
+<blockquote>为了躲避爱迪生的 MPPC，一群独立电影人一路向西，来到西海岸的好莱坞小镇。因为在这里，如果爱迪生的打手找上门，只需将机器一装，越过边境就能逃到墨西哥。<br>就像个黑色幽默一样，这群逃难者在好莱坞，建立起了华纳兄弟、派拉蒙、环球和福克斯等影业帝国。这些新的电影公司，又将继续定义接下来的电影规范。</blockquote>
+<p>即便爱迪生托拉斯在短短几年后就被美国高院以反垄断法解散，但业已成形的硬件基础设施，使得 4:3 成为电影画幅既定的标准。</p>
+<p>直到 1927 年电影开始有了音轨，混乱才重新出现。音轨通常被塞在了画面的旁边，每家电影公司的格式都不一样，甚至连光学声轨印在左边还是右边都有争议。音轨使得原本的画面缩小，变得更像一个正方形（1.19:1）——当然没人喜欢方形的画面。</p>
+<figure><img class="content-image" src="https://pic1.zhimg.com/v2-7b8fe442b22d3f0f36c8dcb9568e370b_720w.jpg?source=8673f162" alt=""><figcaption>1929- 敲诈</figcaption></figure>
+<p>混乱中，新的标准出现了。背靠米高梅（MGM）、派拉蒙、华纳等八大制片厂的美国电影艺术与科学学院（AMPAS），也就是颁布奥斯卡奖的学院，在 1932 年出面干预。</p>
+<blockquote>AMPAS，最早成立的目的是为了利于好莱坞调解劳资纠纷并抵制工会化，梅耶在传记中提到，奥斯卡金像奖也是一种控制创作的手段。有趣的是，后来奥斯卡才成为 AMPAS 最广为人知的业务。</blockquote>
+<figure><img class="content-image" src="https://picx.zhimg.com/v2-ab62e0f150638cc2e3100be37317203b_720w.jpg?source=8673f162" alt=""><figcaption>1936-AMPAS 第 8 届奥斯卡被抵制的学院派</figcaption></figure>
+<blockquote>1936 年，因为抗议 AMPAS 是资方控制的“御用工会”，众多演员编剧拒绝出席第八届奥斯卡颁奖典礼。</blockquote>
+<p>AMPAS 统一了音轨的规范，并在画面增加上下遮幅，切掉一部分画面高度，让电影画面变成了 1.37:1（学院比例）。电影工程协会 SMPE 快速将其纳入为标准，予以支持。</p>
+<figure><img class="content-image" src="https://picx.zhimg.com/v2-f31c21b7418897ce303a69121ad9a769_720w.jpg?source=8673f162" alt=""><figcaption>1939- 乱世佳人</figcaption></figure>
+<p>新标准对众多影院的改造成本要求极低——只需要在放映机前增加遮罩，就可以正常播放所有好莱坞新片，因此下游影院都乐于支持，得到迅速普及。</p>
+<p>很长一段时间里，1.37:1 的学院比例也被理解为 4:3（1.33:1）比例的一类。</p>
+<hr>
+<p><strong>1952-2007 留存下来的比例（2.39:1 和 1.85:1）</strong></p>
+<p>20 世纪 50 年代，电视出现了。</p>
+<p>电视自然而然直接沿用了电影 4:3 的比例。</p>
+<p>如果在家就能看 4:3 的画面，我为什么要去电影院呢？当时的大部分观众开始这么想。</p>
+<p>不这么想的只有好莱坞，起初他们还在嘲笑电视的内容质量，但随着电视的保有量激增至 5000 万台，美国电影的周均观影人次从 1946 年的 8500 万断崖式下跌至 4600 万，空荡荡的影院说明了一切。</p>
+<figure><img class="content-image" src="https://pica.zhimg.com/v2-9f24c3edddac33c57fc9d61dd00abcb3_720w.jpg?source=8673f162" alt=""><figcaption>1946- 观影人次变化</figcaption></figure>
+<blockquote>一位好莱坞黄金时代的高管如果看到这张图，大概会认为电影院已经死了，然而今天人们观看的电影数量却比以往任何时候都多——只是不在电影院里。</blockquote>
+<p>为了不被电视取代，电影需要呈现电视无法呈现的差异化内容。</p>
+<p>1952 年，一种新的技术 Cinerama 出现了——通过同时使用三台摄影机拍摄，然后三台放映机同时放映，实现超宽屏幕的视觉效果。电影一经上映便引起轰动，并在随后两年里场场爆满，票价居高不下。</p>
+<figure><img class="content-image" src="https://picx.zhimg.com/v2-a843e5e1d6f8bd9324e8b189ed405191_720w.jpg?source=8673f162" alt=""><figcaption>1952-Cinerama</figcaption></figure>
+<p>由于通过 3 张胶片拼接，Cinerama 影片的比例达到了极宽的 2.59:1。但受限于高昂的拍摄放映成本，以及复杂的影院改造，即使到了 2 年后，也仅仅只有 11 家影院能够播放 Cinerama。</p>
+<figure><img class="content-image" src="https://picx.zhimg.com/v2-3f1c809f94f6ba8384c84271fdba960e_720w.jpg?source=8673f162" alt=""><figcaption>1955- 新艺拉玛假期</figcaption></figure>
+<p>但好莱坞已经意识到电影和电视的差异化价值在哪里了。</p>
+<p>1953 年，20 世纪福克斯推出了新的 CinemaScope 宽银幕式电影《圣袍千秋》（The Robe）。</p>
+<p><a class="video-box" href="http://link.zhihu.com/?target=https%3A//www.zhihu.com/video/2072519930013132500" target="_blank"> <img class="content-image" src="https://pic1.zhimg.com/v2-ca67ef029fa93cdbda1c3e5958278cb7_1440w.jpg?source=ccfced1a" alt=""> <span class="content"> <span class="title">1953- 圣袍千秋<span class="z-ico-extern-gray"></span><span class="z-ico-extern-blue"></span></span> <span class="url"><span class="z-ico-video"></span>https://www.zhihu.com/video/2072519930013132500</span> </span> </a></p>
+<p>电影引入了变形镜头技术，可以在不改变原来 35mm 胶卷的情况下，让拍摄的画面宽度变为 2 倍。放映时，再使用反向的变形镜头，把画面拉伸为原来的两倍。无论从内容制作上，还是放映方式上，都和原来的电影没有太大差别。</p>
+<p>当放映厅的幕布缓缓向两侧拉开，展示出极其宽广的古罗马史诗场景时，全球成千上万的观众看到了崭新的宽银幕电影。这部电影在全球狂揽 3600 万美元票房，成为 1953 年的票房冠军。它不仅挽救了濒临破产的 20 世纪福克斯公司，也促使各大电影厂商全面转向宽银幕制作。</p>
+<p>此时的 CinemaScope 电影，为了多声道音轨而使用磁性声轨，通过缩小胶片两侧齿孔宽度，进一步扩大了画面宽度，最终的摄影画幅达到 0.937 英寸 × 0.735 英寸的画面（1.275:1），因此通过变形镜头放大 2 倍后画面的比例就是 2.55:1。</p>
+<figure><img class="content-image" src="https://picx.zhimg.com/v2-d63a2b13f7593e232e3db791d357f2ec_720w.jpg?source=8673f162" alt=""><figcaption>1954- 七对佳偶</figcaption></figure>
+<p>2.55:1 的比例没有持续太久，因为大部分的电影院根本没钱买磁性立体声的读取设备。影院要求福克斯提供光学声轨的拷贝版本。为了向市场妥协，他们只能把光学声轨重新加了回来。</p>
+<p>胶片中同时有了磁性声轨和光学音轨，于是画面比例又得缩小一点，变成了 1.175:1。放大两倍后，就变成了 2.35:1。</p>
+<figure><img class="content-image" src="https://picx.zhimg.com/v2-e575b389960ef72f60d5d223f8101585_720w.jpg?source=8673f162" alt=""><figcaption>未识别的电影</figcaption></figure>
+<p>当然，更切实际的其实是，更多的影院要求仅有单光学音轨的影片以支持老旧设备。于是福克斯也提供仅有单光学音轨的传统格式，不过把比例同样限制在了 2.35:1。</p>
+<figure><img class="content-image" src="https://picx.zhimg.com/v2-ea2605eafb9b2a134f229604bca7197a_720w.jpg?source=8673f162" alt=""><figcaption>1957- 桂河大桥</figcaption></figure>
+<blockquote>纯光学音轨拷贝与磁光双轨拷贝，实际的画面尺寸是完全一样的。福克斯是通过减小孔洞宽度来放置磁性声轨，因此实际上不占用原来的画幅空间。</blockquote>
+<p>同时期，在福克斯的引领下，不同的电影公司涌现出了各类不同的宽银幕。</p>
+<p>有为了追求更高分辨率，使用 Todd-AO 系统在 65mm 胶片拍摄的 2.20：1 比例：《音乐之声》（1956）、<em>《环游世界八十天</em>》（1956）、《南太平洋》（1958）。</p>
+<figure><img class="content-image" src="https://picx.zhimg.com/v2-215557b8190b34529d6e743b27d6cce6_720w.jpg?source=8673f162" alt=""><figcaption>1955- 俄克拉荷马</figcaption></figure>
+<blockquote>Todd-AO 形成了一个 70mm 的行业标准：拍摄时使用 65mm 的胶片，在放映时增加音轨印制在 70mm 的胶片上。<br>但此时 70mm 胶片上的比例并不是 2.20:1。在放映机上放置遮幅，由于遮幅的宽高是 48.56 × 22.1mm，所以实际电影的比例才是 2.20:1。<br>胶片中的曲面是为了校正投射到曲面银幕上的形变。</blockquote>
+<p>有追求极致宽银幕的，使用 Ultra Panavision 70 技术，在 70mm 胶片上利用变形镜头，实现的 2.76：1 比例，比如《宾虚》（1959）。</p>
+<figure><img class="content-image" src="https://pic1.zhimg.com/v2-45c42062b7d16a70821ee9ba7ca91c44_720w.jpg?source=8673f162" alt=""><figcaption>1959- 宾虚</figcaption></figure>
+<blockquote>Ultra Panavision 70 技术实际上和 Todd-AO 的拍摄、放映底片是完全相同的。<br>只不过在拍摄和放映时，使用 1.25 倍的变形镜头。<br>这样，原来 2.20x1.25 就变为了 2.75。</blockquote>
+<p>当然，每次行业变革，都有想逃课的玩家。</p>
+<p>不使用变形镜头，不用 70mm 的胶片，还是按原来 35mm4:3 的方式拍摄，然后放映时直接遮挡上下的画面，不也能看起来像宽银幕吗？</p>
+<p>这就是廉价遮幅。</p>
+<p>为了避免画面过于模糊，通常廉价遮幅不会裁切的特别多。欧洲的导演偏爱 1.66:1 的比例，比如库布里克的《洛丽塔》（1962）；美国导演则偏爱 1.85:1 的比例，比如希区柯克《惊魂记》（1960）。遮幅的易用性，使得又衍生出了 1.75:1、2:1、2.5:1 等更多比例。</p>
+<figure><img class="content-image" src="https://picx.zhimg.com/v2-54c3b4801be052a0bf1600e2106cd543_720w.jpg?source=8673f162" alt=""><figcaption>放映遮幅</figcaption></figure>
+<blockquote>廉价遮幅为未来的 Open Matte 格式，以及 IMAX DMR 埋下了伏笔。</blockquote>
+<p>等到了 1960 年代，实际上真正的画幅主流，只剩下 2.35:1 和 1.85:1 了。</p>
+<p>这两个比例完美的适配了早已广泛使用几十年的 35mm 胶片，因此也最容易在下游的影院中得到推广和应用。</p>
+<p>1970 年底，美国电影电视工程师协会（SMPTE）颁布了新的放映标准，为了解决电影剪辑时拼接胶水溢出带来的闪光瑕疵，要求影院放映机的遮幅必须稍微再小一点，切掉画面上下约 0.38 毫米的边缘，所以原来 2.35：1 的放映画面的高度又被轻微缩减，变成了 2.39:1。</p>
+<p>同时期，解决了变形镜头畸变的 Panavision 正在垄断拍摄市场。Panavision 顺应了 SMPTE 的规范，将新设备摄影机取景器上，刻上了 2.39:1 的安全框，推动了该比例的普及。</p>
+<p>于是，宽银幕时代的最终定格在【2.39:1】和【1.85:1】两个比例上。</p>
+<figure><img class="content-image" src="https://picx.zhimg.com/v2-2d07fcec842ab09bb7fefdcd3d1f929c_720w.jpg?source=8673f162" alt=""><figcaption>1982-Super35</figcaption></figure>
+<blockquote>1980 年后，由于变形镜头体积庞大，使用不易，于是 Super35 格式开始流行起来。<br>Super35 格式就是：拍摄时在 35mm 胶片上占用音轨，提供了更完整的拍摄画幅，然后在后期洗印时再裁切出所需画面，附上音轨，最大程度的保证画面清晰度。这么做，甚至通过遮幅实现 2.39:1 也能被市场所接受，因此快速成为行业主流。<br>害，果然简单可依赖才能活下来。</blockquote>
+<hr>
+<p><strong>2007- 不算远的未来（1.43:1 和 1.90:1）</strong></p>
+<blockquote>我们正在步入一个银幕逐渐消失的时代。</blockquote>
+<p>还记得 Cinerama 吗，那个通过三台摄影机同时拍摄，三台放映机同时放映而空前成功的大银幕方案？</p>
+<p>1967 年蒙特利尔世博会上，加拿大的三位电影人同样尝试制作了多放映机系统（甚至使用了 5 块屏幕）。他们从这个方案灾难性的复杂度（多设备同步、画面拼接、设备组合等）里，意识到傻子才会觉得 Cinerama 能真正推广开来。</p>
+<figure><img class="content-image" src="https://pic1.zhimg.com/v2-f4641e391855bbc53f64cbf247845b4f_720w.jpg?source=8673f162" alt=""><figcaption>1967-In the Labyrinth</figcaption></figure>
+<p>于是在同年 9 月，他们改变思路，只想造出一台摄影机、一个放映机系统，就能放映比当时任何电影都大得多的画面——也就是 IMAX（Image Maximum），最大的图像。</p>
+<p>在现有技术下，如何实现最大的画面呢？</p>
+<p>当时的 35mm 和 70mm 胶片在放映机里是竖着走片播放的，这使得胶片的宽度最大也不能超过 70mm。他们决定直接用 70mm 胶片横着走片，这样胶片的高度就有了 70mm（去除孔高后画面高度为 52.63mm），宽度则可以完全不受限制。</p>
+<p>由于 1960 年代能制作最高质量、最大口径的放映镜头，只到直径 88mm。为了最大化的利用镜头，宽度自然而然的靠近</p>
+<p><img class="content-image" src="https://www.zhihu.com/equation?tex=%24%24+%5Csqrt%7B88%5E2+-+52.6%5E2%7D+%5Capprox+70.5%5Ctext%7B+%7D%24%24" alt=""></p>
+<p>mm，也就是 15 齿，71.25mm，扣除分割线后达到 70.41mm。</p>
+<p>这样，画面的宽高比例约为 1.34:1，更接近正方形。</p>
+<figure><img class="content-image" src="https://pic1.zhimg.com/v2-0f7858347acd36fa4d1bdf28a6509888_720w.jpg?source=8673f162" alt=""><figcaption>1990- 蓝色星球</figcaption></figure>
+<p>在放映时，为了遮挡胶片画面分割线，以及减少轻微抖动，片门遮幅的宽高定为 69.6 x 48.5mm，最终看到的画面比例就变为了 1.43:1。</p>
+<p>这可以达到原来 35mm 胶片带来画面的 10 倍以上，不仅能填满水平的视野，也完全包裹了上下余光。</p>
+<figure><img class="content-image" src="https://pic1.zhimg.com/v2-6c39f4071f5429744459468f41173385_720w.jpg?source=8673f162" alt=""><figcaption>1990-IMAX 胶片比较</figcaption></figure>
+<blockquote>胶片时代，胶片是由不规则的卤化银颗粒组成的，35mm 胶片等效的分辨率约在 2-4k，而 70mm 的胶片能够达到 6-8k。<br>而 IMAX 15/70 胶片的方式，拍摄的画面效果相当于 12-18K 分辨率。</blockquote>
+<p>尽管作为最高分辨率，最大画幅的存在，但 IMAX 的处境和 Cinerama 依旧没什么差别——胶片 IMAX 的摄影机极重，拍摄并不方便，建造一个 IMAX 影院的成本也极高。</p>
+<p>因此 IMAX 根本没有得到推广。</p>
+<p>在诞生后的二十年间，IMAX 只能靠着向科技馆、展览厅出售昂贵的设备、进行设备维保，并提供他们自己拍摄的科教短片（通常只有 40 分钟）来勉强维系生存。</p>
+<p>在 2002 年时，全球大约只有了 200 家 IMAX 影院，超过半数都位于科技馆、博物馆等非商业院线。播放的主要有两类电影，一类是 IMAX 自己拍摄的影片，比如联合 NASA 拍摄著名的《国际空间站 3D》、以及《霸王龙：重返白垩纪》这样的短片；另一类就是独立纪录片导演拍摄的画面， 比如《珠穆朗玛峰》。</p>
+<figure><img class="content-image" src="https://pic1.zhimg.com/v2-a3a6b4ac49dc27bc0099c810813abf14_720w.jpg?source=8673f162" alt=""><figcaption>1998- 珠穆朗玛峰</figcaption></figure>
+<blockquote>这部电影在没有主流院线排片的情况下，靠着全球各地科技馆常年放映，拿下了 1.5 亿美元票房的奇迹。</blockquote>
+<p>IMAX 在这个时候推出了 DMR 技术（Digital Media Remastering 数字原底翻版技术），将原来好莱坞 35mm 胶片拍摄的普通电影底片，用极高的分辨率扫描成数字文件，然后通过算法降噪、锐化、色彩增强，重新印制在巨大的 15/70 IMAX 胶片上。</p>
+<figure><img class="content-image" src="https://picx.zhimg.com/v2-420dc1f996c5981aaee58e7fff3f977d_720w.jpg?source=8673f162" alt=""><figcaption>2002~2007-IMAX DMR 列表</figcaption></figure>
+<p>这使得 IMAX 得以同步上映院线电影，并通过画质增强的沉浸播放效果，为 IMAX 影院带来了新受众。</p>
+<p>借此，IMAX 形成了一个稳定但不爆发的生态。</p>
+<p>改变发生在 2008 年。</p>
+<p>就像奥本海默中所说的：<strong>在真正使用它之前，人们无法理解它的威力。</strong></p>
+<p>这一年，诺兰使用 IMAX 胶片拍摄了《蝙蝠侠·黑暗骑士》28 分钟的动作场面。银幕从 2.39:1 缓缓打开为 1.43:1 时，就像 1953 年的那次一样，再一次重塑了观影体验。</p>
+<p><a class="video-box" href="http://link.zhihu.com/?target=https%3A//www.zhihu.com/video/2072838375699117118" target="_blank"> <img class="content-image" src="https://picx.zhimg.com/v2-a02071a9eb57ac8f765ffea5fa73b0e1_1440w.png?source=ccfced1a" alt=""> <span class="content"> <span class="title">2008- 蝙蝠侠·黑暗骑士<span class="z-ico-extern-gray"></span><span class="z-ico-extern-blue"></span></span> <span class="url"><span class="z-ico-video"></span>https://www.zhihu.com/video/2072838375699117118</span> </span> </a></p>
+<p>黑暗骑士在全球获得了超过 10 亿美元的票房。</p>
+<p>仅在上线前 7 周，全球在映的 142 块 IMAX 银幕就创造了 5500 万美元票房。30 分钟的 IMAX 原生画面创造出“事件级观影”，让观众愿意为更贵的 IMAX 的影票提前几周预定座位，付出极高的溢价。</p>
+<p>这几乎是以一己之力证明了 IMAX 的商业价值。</p>
+<p>痴迷于 IMAX 胶片的诺兰，继续拍摄了包含 72 分钟 IMAX 画面的《蝙蝠侠·黑暗骑士崛起》，66 分钟的《星际穿越》，79 分钟的《敦刻尔克》，75 分钟的《信条》，70 分钟的《奥本海默》，直到<strong>全片都使用 IMAX 胶片拍摄的《奥德赛》</strong>。</p>
+<p>猫女转身闪避时：</p>
+<p><a class="video-box" href="http://link.zhihu.com/?target=https%3A//www.zhihu.com/video/2072837787297042701" target="_blank"> <img class="content-image" src="https://pic1.zhimg.com/v2-ec4f57802978a99e4eae0a9309095f8c_1440w.jpg?source=ccfced1a" alt=""> <span class="content"> <span class="title">2012- 蝙蝠侠·黑暗骑士崛起<span class="z-ico-extern-gray"></span><span class="z-ico-extern-blue"></span></span> <span class="url"><span class="z-ico-video"></span>https://www.zhihu.com/video/2072837787297042701</span> </span> </a></p>
+<p>宇宙的宏大开始展示时：</p>
+<p><a class="video-box" href="http://link.zhihu.com/?target=https%3A//www.zhihu.com/video/2072840622013260624" target="_blank"> <img class="content-image" src="https://pic1.zhimg.com/v2-7059bc1bd50389d88fcb69c145945437_1440w.jpg?source=ccfced1a" alt=""> <span class="content"> <span class="title">2014- 星际穿越<span class="z-ico-extern-gray"></span><span class="z-ico-extern-blue"></span></span> <span class="url"><span class="z-ico-video"></span>https://www.zhihu.com/video/2072840622013260624</span> </span> </a></p>
+<p>核爆填满每一度视野时：</p>
+<p><a class="video-box" href="http://link.zhihu.com/?target=https%3A//www.zhihu.com/video/2072841744379540121" target="_blank"> <img class="content-image" src="https://picx.zhimg.com/v2-6876bdd8a5826c124ca731ebdc1e3862_1440w.jpg?source=ccfced1a" alt=""> <span class="content"> <span class="title">2023- 奥本海默<span class="z-ico-extern-gray"></span><span class="z-ico-extern-blue"></span></span> <span class="url"><span class="z-ico-video"></span>https://www.zhihu.com/video/2072841744379540121</span> </span> </a></p>
+<p>诺兰在一次又一次重塑 IMAX 的影响力，也因此使得 1.43:1 的画幅，不断焕发新的吸引力。</p>
+<figure><img class="content-image" src="https://pic1.zhimg.com/v2-c9084fd4b9bcc350bb605ed48f09b41e_720w.jpg?source=8673f162" alt=""><figcaption>1570 胶片放映机</figcaption></figure>
+<p>在 2008 年底，IMAX 推出了数字系统。由于全球影院的数字投影机都遵循了 DCI 标准规范，原生的分辨率在 4096 × 2160（4K）和 2048 × 1080（2K），数字 IMAX 为了最大程度展示画面，于是保留了这个真实物理尺寸 4096/2160=1.896，业界四舍五入为 1.90:1 的画面比例。</p>
+<p>数字系统帮助大部分影院快速升级为 IMAX 影院。</p>
+<p>从 08 年的 351 家，激增近 5 倍到达如今的 1829 家，IMAX 数字 1.90:1 的比例也成为一种大银幕的主流。</p>
+<blockquote>IMAX 同时通过与摄影机厂商合作，对摄影机进行认证，这类的摄影机分辨率远低于 IMAX 胶片的 18K，但也使得 IMAX 内容制作变得更加容易，得以推广。<br>复联 3、复联 4 就是两部直接使用数字 IMAX 摄影机拍摄的影片。</blockquote>
+<p>2014 年，IMAX 继续推出了 IMAX GT 双机激光放映系统（IMAX GT Laser），分辨率 4K（4096 × 2160），这使得数字放映机也能再现 IMAX 1.43:1 的满幅巨幕。到了 18 年，IMAX 继续认证了 ARRI 的 ALEXA LF 摄影机，分辨率 4K（4448 × 3096），支持了 1.43:1 比例的数字拍摄。</p>
+<hr>
+<p>在我刚开始看电影时，还在用着 19 寸的电脑显示屏，从电影天堂上下载那些“请在 24 小时内删除”的 1080P 电影。我并没有那么在意画幅的比例，也不在乎屏幕的尺寸。在乎的只是电影本身是否真的触动到自己。</p>
+<p>后来我进入 XR 行业，我也常以为书、影、音比起一个单纯的头戴显示器，更接近于虚拟现实。</p>
+<p>但诺兰让我不得不承认，更好的光影表现能够带来更深刻的沉浸叙事。</p>
+<p>从迪克森的暗箱窥视到卢米埃尔兄弟的白幕投影，从横向拉宽的 CinemaScope 到向上下包裹的 IMAX，电影自始至终追求的从来不是某个特定的比例，不是窄银幕或者宽银幕，而是如何一步步消除现实与虚拟的边界。</p>
+<p>未来还会有全景视频、体积视频，技术发展会不断地探寻沉浸感的极限。当然最重要的是，未来，还会有新的诺兰，将我们真正带入更为沉浸的叙事体验中。</p>
 </div>
 </div>
 
 
-<div class="view-more"><a href="https://www.zhihu.com/question/4954412460">查看知乎讨论<span class="js-question-holder"></span></a></div>
+<div class="view-more"><a href="https://www.zhihu.com/question/2070139987333493235">查看知乎讨论<span class="js-question-holder"></span></a></div>
 
 </div>
 
 
 </div>
 </div><script type=“text/javascript”>window.daily=true</script>]]></content:encoded>
-                <guid isPermaLink="true">http://daily.zhihu.com/story/9794383</guid>
-                <pubDate>Wed, 02 Dec 2026 14:47:35 GMT</pubDate>
+                <guid isPermaLink="true">http://daily.zhihu.com/story/9794409</guid>
+                <pubDate>Thu, 03 Dec 2026 19:14:08 GMT</pubDate>
             </item>
             
             <item>
-                <title>已知的耐高温物种有哪些？有没有能耐得住100度高温的生物？</title>
-                <link>http://daily.zhihu.com/story/9794389</link>
-                <description>mekdull，chem is try！永远记得对化学和生物的热爱！ 查看知乎原文 果然这个问题下的回答都是典中典的水熊虫，但事实上，水熊虫根本就不嗜热，它的热度完全是被营销号带起来的；而真正的、可以在超过一百度的高温中生存的生物，却无人关心。 所以先说结论：真正的已知最嗜热的生物是一种古菌（Archaea），其大名唤作坎氏甲烷火菌（Methanopyrus kandleri）。它可以在最高122…</description>
-                <content:encoded><![CDATA[<div class="main-img" style="margin-bottom: 20px;"><img src="https://pic1.zhimg.com/v2-01167a3d07298e1c7ba25fbf101729b8.jpg?source=8673f162" style="max-width:100%; border-radius: 8px;"></div><div class="main-wrap content-wrap">
+                <title>哪个科的植物贡献了人类最多的食物？</title>
+                <link>http://daily.zhihu.com/story/9794411</link>
+                <description>小星有鬼，自然博物写作者，在鸟兽草木间寻找诗意与真相。 查看知乎原文 其实这个问题更有意思的点是，谁是亚军？毕竟冠军肯定无可争议的属于禾本科！但是亚军是谁多少还是有悬念的。 先来看看冠军是个什么水平： 禾本科谷物（粮食）的年总产量约为 27 亿至 28 亿吨 具体情况如下： 排名作物名称年产量范围 (亿吨)主要用途 1 玉米 11.5 - 12.0 饲料、工业加工、口粮 2 小麦 7.6 - 7.…</description>
+                <content:encoded><![CDATA[<div class="main-img" style="margin-bottom: 20px;"><img src="https://pica.zhimg.com/v2-8f4da4265057cd439ec4ddb5e9fa1b22.jpg?source=8673f162" style="max-width:100%; border-radius: 8px;"></div><div class="main-wrap content-wrap">
 <div class="headline">
 
 <div class="img-place-holder"></div>
@@ -142,140 +314,504 @@
 <div class="answer">
 
 <div class="meta">
-<img class="avatar" src="https://picx.zhimg.com/v2-1c1337e71dd0d5ca64002f3715bcd42c_l.jpg?source=8673f162">
-<span class="author">mekdull，</span><span class="bio">chem is try！永远记得对化学和生物的热爱！</span>
-<a href="https://www.zhihu.com/question/27453856/answer/2035056588097053208" class="originUrl" hidden>查看知乎原文</a>
+<img class="avatar" src="https://picx.zhimg.com/v2-7578cfafa2a8455ac6876b43ef62c0c5_l.jpg?source=8673f162">
+<span class="author">小星有鬼，</span><span class="bio">自然博物写作者，在鸟兽草木间寻找诗意与真相。</span>
+<a href="https://www.zhihu.com/question/284127430/answer/1954457941789902409" class="originUrl" hidden>查看知乎原文</a>
 </div>
 
 <div class="content">
-<p>果然这个问题下的回答都是典中典的<strong>水熊虫</strong>，但事实上，水熊虫<strong>根本就不嗜热</strong>，它的热度完全是被营销号带起来的；而真正的、可以在超过一百度的高温中生存的生物，却无人关心。</p>
-<p>所以先说结论：真正的已知最嗜热的生物是一种<strong>古菌</strong>（Archaea），其大名唤作<strong>坎氏甲烷火菌</strong>（<em>Methanopyrus kandleri</em>）。它可以在最高<strong>122 摄氏度</strong>的环境下生长和繁衍，而其最佳的生长温度约为<strong>98 摄氏度</strong>；一旦环境温度跌到了<strong>85 摄氏度</strong>以下，它就只有两个选择了：<strong>休眠</strong>或者<strong>被冻死</strong>。</p>
-<figure><img class="content-image" src="https://pic1.zhimg.com/v2-04ae7733c50cb0ac3d0d9da32c88b24f_720w.jpg?source=8673f162" alt=""><figcaption>坎氏甲烷火菌（Methanopyrus kandleri）</figcaption></figure>
-<p>这种离谱的生物于 1991 年被发现于加利福尼亚湾海面下两千米，一处<strong>海底热液喷口</strong>（即所谓“<strong>黑烟囱</strong>”）的岩壁中。那里的环境可谓是字面意义上的<strong>水深火热</strong>，活跃的地质活动不断地创造着滚烫的水流，又在上升过程中被寒冷的海水淬灭。在冰火两重天之下，岩壁越上层的区域温度越低，越下层则温度越高，这也给了生活于其中的微生物演化出<strong>高温抗性</strong>的动力。</p>
-<p>于是，从上世纪末开始，人们便从这深海的锻炉中发现了一大批适应极端高温的微生物，统称为<strong>超嗜热菌</strong>（hyperthermophile）。想要被归入这一类别并不是件容易的事，因为你得有超过 80 度的最佳生长温度，同时在 60 度以下无法生存；而我们的主角——坎氏甲烷火菌，正是这帮“地狱菌群”中最突出的一位。</p>
-<figure><img class="content-image" src="https://pica.zhimg.com/v2-81eb702b0e830f1b7a30c0b8c5aeb199_720w.jpg?source=8673f162" alt=""><figcaption>坎氏甲烷火菌（杆状）与另一种超嗜热菌（Pyrococcus furiosus，球状和丝状）的共培养物</figcaption></figure>
-<p>面对这么个震撼的东西，生物学家们自然是感觉到来活了。首先，作为一种依赖化能合成的<strong>产甲烷菌</strong>，这货会从热液喷口中汲取<strong>氢气</strong>和<strong>二氧化碳</strong>，并通过一套被称为<strong>沃尔夫循环</strong>（Wolfe Cycle）的生化途径将二氧化碳还原为<strong>甲烷</strong>；从化学上看，这是一个<strong>放能反应</strong>，而产甲烷菌就利用这些能量来运转自己的生命。显然，这套体系只能在无氧环境中运行，这也注定了坎氏甲烷火菌<strong>严格厌氧菌</strong>的身份：</p>
-<figure><img class="content-image" src="https://picx.zhimg.com/v2-fa1d9ee29f9eb502b82cb9bb8e6a2bf9_720w.jpg?source=8673f162" alt=""><figcaption>沃尔夫循环的简单示意</figcaption></figure>
-<p>但是，在这种极端的环境中，简单地“套模板”是远远不够的，你必须要有<strong>非同寻常的绝技</strong>才能生存下来。在坎氏甲烷火菌的细胞中，<strong>电解质</strong>的浓度异乎寻常地高，这可能是由于热液喷口中本身就富含各种盐离子，也可能是因为超高的盐浓度可以提高某些特殊酶的活性。此外，这货的细胞内还有一种被称为<strong>cDPG</strong>的特殊物质，浓度可以达到恐怖的<strong>1mol/L</strong>（要知道，一般衡量细胞内某种物质的浓度所用的单位都是 mmol/L）；这种物质能在超高的压力和温度下<strong>维持蛋白质的稳定性</strong>，同时可以保护 DNA 免受氧化损伤，还能充当磷酸盐和能量的载体：</p>
-<figure><img class="content-image" src="https://pic1.zhimg.com/v2-1890b55fd0192ac9260d5e724e4ecaf9_720w.jpg?source=8673f162" alt=""><figcaption>cDPG 的生物合成过程（左上）、cDPG 合成酶的结构（左下）与 cDPG 的球棍模型（右）</figcaption></figure>
-<p>当然，想要成为最极端的嗜热菌，只靠一项绝技是远远不够的，况且像 cDPG 这么好用的东西在超嗜热菌中其实<strong>极为普遍</strong>，可以说已经到了烂大街的地步。真正奠定坎氏甲烷火菌地狱领主地位的，是一种名为<strong>拓扑异构酶Ⅴ</strong>的特殊蛋白质。这种酶可以在极高的温度和压力下催化 DNA 链的<strong>断裂</strong>与<strong>重组</strong>，而且效率很高；同时，它还能起到<strong>修复 DNA 链</strong>的作用，堪称是一款多功能的基因管家。</p>
-<p>最关键的是，这玩意<strong>完全独属于坎氏甲烷火菌</strong>，直至今日，我们也没能在其他任何生物中发现拓扑异构酶 V 的身影。更加诡异的是，从结构角度看，拓扑异构酶 V 也与几乎所有已知的蛋白质都<strong>截然不同</strong>；它仿佛就是凭空出现在了这种生物的细胞中，我们根本<strong>找不到其同源物</strong>，更无从知晓它从何而来，甚至连它具体的工作机理也难以捉摸。</p>
-<figure><img class="content-image" src="https://pic1.zhimg.com/v2-664c4e851432bae7b746c48bf53d2292_720w.jpg?source=8673f162" alt=""><figcaption>拓扑异构酶 V 的结构（左）；图右侧对比了三类拓扑异构酶的结构和所属类群，其中 Topo IC 类别只有拓扑异构酶 V 一种蛋白质，且只属于坎氏甲烷火菌</figcaption></figure>
-<p>此外，这货的<strong>细胞膜成分</strong>也很不寻常。众所周知，一般生物的细胞膜，无论是古菌中常见的<strong>甘油醚</strong>还是细菌（和真核生物）中常见的<strong>甘油酯</strong>，在化学结构上都是<strong>高度饱和</strong>的，也就是说其中碳碳双键很少甚至根本没有；但我们的主角显然不是一般的生物。事实上，它的细胞膜几乎完全由<strong>高度不饱和</strong>的<strong>萜类物质</strong>构成；这赋予了膜在高温下的优异性能，但也使得坎氏甲烷火菌几乎无法离开热液喷口半步，否则迎接它的就是氧化、机械强度降低乃至膜碎裂、细胞死亡。</p>
-<figure><img class="content-image" src="https://picx.zhimg.com/v2-ff72e8ee7aa04615b5341cf45dd72508_720w.jpg?source=8673f162" alt=""><figcaption>三种细胞膜主要成分的对比</figcaption></figure>
-<p>曾几何时，生物学家们一度认为坎氏甲烷火菌代表了一支<strong>最古老的细胞生物</strong>。毕竟，它拥有极简的形态、简单的基因组、厌氧的代谢、特殊的细胞膜成分、特殊到找不到同源物的酶，以及黑烟囱岩壁中的家园，这实在是太符合我们对深海锻炉中<strong>早期生命</strong>的想象了。但是，最近的<strong>分子生物学</strong>研究还是给这美好的想象泼上了一层冷水。</p>
-<p>简单来说，坎氏甲烷火菌确实<strong>非常古老</strong>，分化至今或许已经超过<strong>二十亿年</strong>，但远未到此前所想的程度。也就是说，这货本质上是一种<strong>回到</strong>了热液喷口，并在演化中逐渐“<strong>返璞归真</strong>”的古菌。目前，大多数分类系统都将其归入了单种的<strong>甲烷火菌纲</strong>（Methanopyria），属于<strong>甲烷杆菌门</strong>（Methanobacteriota）：</p>
-<figure><img class="content-image" src="https://picx.zhimg.com/v2-95e8e4475e7c809ceae5c394135f8218_720w.jpg?source=8673f162" alt=""><figcaption>基于 GTDB2025.4 等绘制的广古菌演化树，用紫色标出了坎氏甲烷火菌的位置</figcaption></figure>
-<p>当然，这并不意味着坎氏甲烷火菌就泯然众人了，它依旧在（更小范围的）演化树中占据了<strong>重要的位置</strong>。同时，作为一种在如此极端的环境中生存的生物，其体内的一系列酶可能会在将来被用于工业，以催化那些高温、高压下的反应；更重要的是，它拓展了我们认知中<strong>生物可以触及的疆域</strong>，让我们知道那如同地狱般的深渊之中，其实也同样生机盎然。</p>
-<p><strong><strong>一些补充与对上文内容的注解：</strong></strong></p>
-<p>（1）简单地讨论一下<strong>水熊虫</strong>。其实用一句话就能说清它与真正的嗜热菌之间的区别：水熊虫根本<strong>不喜欢高温的环境</strong>，它必须通过<strong>休眠</strong>才能顶住高温的摧残，也就意味着它不可能在高温下生长、繁衍；事实上，如果你让它长时间处于高温环境中，它<strong>最终会死亡</strong>。因此，我们可以断言：水熊虫根本<strong>称不上嗜热</strong>，也不可能与坎氏甲烷火菌相提并论。</p>
-<p>（这一点题主在详细的问题描述中也已经说得很清楚了；其他很多被营销号吹上天的耐高温生物也都是同样的问题，它们根本不能在高温下完成整个生命周期）</p>
-<p>（2）广古菌是非真核古菌中最重要的类群之一，在其刚被提出时，级别为<strong>门</strong>，但是后续研究发现无论是从多样性还是支序分类学的角度，广古菌都至少得是一个<strong>界</strong>。2024 年，有人提出了<span class="nolink">Methanobacteriati</span>（<strong>甲烷杆菌界</strong>）作为该界的正式名称，但我个人认为这个名字不好，所以此处仍然使用广古菌界；此外，一些分析认为该界可能不单系，此处不表。</p>
-<p>（3）在本文中，为了行文方便，“古菌”一词所指的事实上都是<strong>非真核古菌</strong>，因为众所周知，真核生物在演化上其实是古菌的一支。此处特地写明。</p>
-<p><strong>参考文献：</strong></p>
-<p>[1] Slesarev A I, Mezhevaya K V, Makarova K S, et al. The complete genome of hyperthermophile Methanopyrus kandleri AV19 and monophyly of archaeal methanogens[J]. Proceedings of the National Academy of Sciences, 2002, 99(7): 4644-4649.</p>
-<p>[2] Hafenbradl D, Keller M, Thiericke R, et al. A novel unsaturated archaeal ether core lipid from the hyperthermophile Methanopyrus kandleri[J]. Systematic and applied microbiology, 1993, 16(2): 165-169.</p>
-<p>[3] Breitung J, Börner G, Scholz S, et al. Salt dependence, kinetic properties and catalytic mechanism of N‐formylmethanofuran: tetrahydromethanopterin formyltransferase from the extreme thermophile Methanopyrus kandleri[J]. European journal of biochemistry, 1992, 210(3): 971-981.</p>
-<p>[4] Takai K, Nakamura K, Toki T, et al. Cell proliferation at 122 C and isotopically heavy CH4 production by a hyperthermophilic methanogen under high-pressure cultivation[J]. Proceedings of the National Academy of Sciences, 2008, 105(31): 10949-10954.</p>
-<p>[5] Kurr M, Huber R, König H, et al. Methanopyrus kandleri, gen. and sp. nov. represents a novel group of hyperthermophilic methanogens, growing at 110 C[J]. Archives of Microbiology, 1991, 156(4): 239-247.</p>
-<p>[6] Forterre P. DNA topoisomerase V: a new fold of mysterious origin[J]. Trends in biotechnology, 2006, 24(6): 245-247.</p>
-<p><strong>等一下————</strong></p>
-<p>目前，我们对于原核生物（尤其是古菌）的了解还非常有限，以至于有很多在环境中发现的基因序列，背后对应的生物还<strong>未被成功培养</strong>。在已经被培养的生物中，坎氏甲烷火菌是最为嗜热的，那未被培养的那些呢？</p>
-<p>1999 年，一队研究者来到了日本长崎的一处海湾（Tachibana Bay，看了眼地图应该不在核爆区内）。当地在地理上处于一个巨大的古火山口（Chijiwa Caldera）中，拥有极为活跃的<strong>浅海热液系统</strong>，附近的陆地上也是热泉密布；就是在这里，研究人员采集了一管温度高达<strong>128℃</strong>的水样，并在其中探测到了活跃的生命迹象。这种生物唤作<strong>隐丝初古菌</strong>（<em>Korarchaeum cryptofilum</em>），虽然发现至今已有二十多年，但<strong>仍未得到培养</strong>；在显微镜下，其形态像一根<strong>极为细长的丝</strong>，长度可以超过一百微米，但直径却只有一百多纳米：</p>
-<figure><img class="content-image" src="https://picx.zhimg.com/v2-40bb481926a21d61957801bbdeb3cec0_720w.jpg?source=8673f162" alt=""><figcaption>隐丝初古菌（Korarchaeum cryptofilum）；比例尺：5 微米</figcaption></figure>
-<p>与多数超嗜热菌不同，隐丝初古菌更多生活在<strong>浅海</strong>和<strong>陆地</strong>的高温环境中；事实上，最早发现它的地方就是美国黄石公园的<strong>黑曜石池</strong>（这也算是嗜热菌的圣地了）。更绝的是它的系统发育位置；分子生物学研究显示，隐丝初古菌<strong>不属于任何已知的古菌谱系</strong>，它代表了古菌中一个<strong>极为古老</strong>且特立独行的分支，或许早在<strong>三十多亿年前</strong>，它便已经与其他所有生物分道扬镳。根据支序分类学原则，它似乎要被分配到一个独立的、仅有两个已知属的界中。</p>
-<figure><img class="content-image" src="https://picx.zhimg.com/v2-62563918ef981f869c06892e3d5a30a4_720w.jpg?source=8673f162" alt=""><figcaption>基于 GTDB2025.4 等绘制的古菌域演化树；紫色标注了初古菌界的位置。此处声明，初古菌也可能在热变形菌界（Thermoproteati）中，但最近似乎有很多研究认为初古菌代表了一个独立的界</figcaption></figure>
-<p>对于这种极为逆天的生物，我们的了解<strong>非常有限</strong>（毕竟连培养都未能成功，也就无法开展更加全面的研究了）。谁也不知道它们细长的身躯中藏着什么秘密，但从仅有的一点证据来看，它们似乎拥有一套与坎氏甲烷火菌<strong>完全不同</strong>的、适应高温环境的生存策略。同时，隐丝初古菌的极限耐热温度似乎比坎氏甲烷火菌<strong>更高</strong>，虽然这一数值由于未被培养而无法准确测定。</p>
-<p>如果真是如此，那么生命能够触及的高温边界，或许真的会超出我们的想象。</p>
-<p><strong>参考文献：</strong></p>
-<p>[7] Auchtung T A, Takacs-Vesbach C D, Cavanaugh C M. 16S rRNA phylogenetic investigation of the candidate division “Korarchaeota”[J]. Applied and environmental microbiology, 2006, 72(7): 5077-5082.</p>
-<p>[8] Takai K, Sako Y. A molecular view of archaeal diversity in marine and terrestrial hot water environments[J]. FEMS microbiology ecology, 1999, 28(2): 177-188.</p>
-<p>[9] Huang W C, Probst M, Hua Z S, et al. Phylogenomic analyses reveal that Panguiarchaeum is a clade of genome-reduced Asgard archaea within the Njordarchaeia[J]. Molecular Biology and Evolution, 2025, 42(9): msaf201.</p>
+<p><strong>其实这个问题更有意思的点是，谁是亚军</strong>？<strong>毕竟冠军肯定无可争议的属于禾本科！</strong>但是亚军是谁多少还是有悬念的。</p>
+<figure><img class="content-image" src="https://pica.zhimg.com/v2-b87d30660e95d4ef6ddbedefa0479050_720w.jpg?source=8673f162" alt=""></figure>
+<hr>
+<p>先来看看冠军是个什么水平：</p>
+<p><strong>禾本科谷物（粮食）的年总产量约为 27 亿至 28 亿吨</strong></p>
+<p>具体情况如下：</p>
+<table>
+<tbody>
+<tr><th>排名</th><th>作物名称</th><th>年产量范围 (亿吨)</th><th>主要用途</th></tr>
+<tr>
+<td>1</td>
+<td>玉米</td>
+<td>11.5 - 12.0</td>
+<td>饲料、工业加工、口粮</td>
+</tr>
+<tr>
+<td>2</td>
+<td>小麦</td>
+<td>7.6 - 7.8</td>
+<td>口粮（面包、面条等面食）</td>
+</tr>
+<tr>
+<td>3</td>
+<td>水稻</td>
+<td>5.0 - 5.2</td>
+<td>口粮（米饭）</td>
+</tr>
+<tr>
+<td>4</td>
+<td>大麦</td>
+<td>1.5 - 1.6</td>
+<td>酿造啤酒、动物饲料</td>
+</tr>
+<tr>
+<td>5</td>
+<td>高粱</td>
+<td>0.6 - 0.65</td>
+<td>口粮（区域性）、饲料</td>
+</tr>
+<tr>
+<td>6</td>
+<td>小米</td>
+<td>0.3 - 0.32</td>
+<td>口粮（干旱地区）</td>
+</tr>
+<tr>
+<td>7</td>
+<td>燕麦</td>
+<td>0.25 - 0.26</td>
+<td>健康食品、动物饲料</td>
+</tr>
+<tr>
+<td>8</td>
+<td>其他杂粮</td>
+<td>~0.2</td>
+<td>多种用途</td>
+</tr>
+<tr>
+<td>9</td>
+<td>黑麦</td>
+<td>0.12 - 0.13</td>
+<td>黑面包、饲料</td>
+</tr>
+<tr>
+<td>-</td>
+<td>谷物总产量</td>
+<td>~27.5 - 28.5</td>
+<td> </td>
+</tr>
+</tbody>
+</table>
+<blockquote>数据来源：基于 FAO 等机构近年数据估算，后文同</blockquote>
+<p><strong>单单是三大主粮都已经达到了惊人的 25 亿吨了。</strong>不过数据中也有个问题，很多谷物其实并不是直接进了人类嘴巴，比如玉米有 60% - 65%其实是做了动物饲料，15% - 20%被工业加工成淀粉、甜味剂（果葡糖浆）、生物乙醇等。考虑到当饲料实际上也是为人类食物做贡献，工业加工中很大一部分也是制作食品，我们就不剔除了。其他的大麦和燕麦、黑麦等量都比较小，剔除饲料与否影响就更不大了。</p>
+<p>上述的表格中的产量指的是谷物的可食用部分，也就是籽粒的重量，因此并没有体现禾本科中的一个<strong>bug 物种</strong>，<strong>那就是甘蔗！</strong></p>
+<figure><img class="content-image" src="https://pica.zhimg.com/v2-398d883e3607c94fe8900586bd02e929_720w.jpg?source=8673f162" alt=""></figure>
+<p>实际上全球每年的甘蔗产量高达<strong>20 亿吨</strong>左右。不过考虑到甘蔗这个产量是它的茎秆，实际上最终人类作为食物的部分主要是其中的糖分，大量的纤维并没有被我们吃下去，所以就不把它纳入统计了。否则禾本科总产量要翻一倍了。</p>
+<figure><img class="content-image" src="https://picx.zhimg.com/v2-3d23079b9871ba6c41773982d65a7d78_720w.jpg?source=8673f162" alt=""><figcaption>禾本科主要谷物全球产量</figcaption></figure>
+<figure><img class="content-image" src="https://pic1.zhimg.com/v2-189aeca323f577a5a79ac8dae1ca0389_720w.jpg?source=8673f162" alt=""><figcaption>甘蔗拿进去的话，三大粮食作物这点产量都不够看了。</figcaption></figure>
+<hr>
+<p>下面便是精彩的“逐梦亚军”赛事。<em>（此处 cue 一下我最喜欢的一喜“逐梦亚军”组合）</em></p>
+<p>在阅读下文之前不妨来个无奖竞猜，到底是哪个科会荣获第二的桂冠——茄科？十字花科？豆科？葫芦科？</p>
+<p><strong>首先上场的是茄科。</strong></p>
+<figure><img class="content-image" src="https://pica.zhimg.com/v2-90688f5facac9fc3121bef56c6673584_720w.jpg?source=8673f162" alt=""></figure>
+<p>作为坐拥番茄 / 辣椒 / 茄子等大宗蔬菜的科，实力强劲，而且茄科还有土豆这个在很多国家基本算是主粮地位的重量级选手，让我们来看看它们的表现如何。</p>
+<figure><img class="content-image" src="https://pic1.zhimg.com/v2-1269fc63d96b718bcf3e6fd222b48844_720w.jpg?source=8673f162" alt=""></figure>
+<p>土豆的表现果然强悍，此外番茄作为“蔬菜”界的杠把子也顶起了茄科的半边天，这其中制作番茄酱的应该占了很大比例，毕竟西方对番茄酱的消耗十分巨大。全科总产量约 5.5-5.8 亿吨。</p>
+<p>茄科同样也有一个 bug 物种——烟草，这东西算不算食物都不好说。不过加上的话也就 0.05 亿吨，应该对排名影响不大。</p>
+<hr>
+<p>再来是蔬菜和油料作物大科——<strong>十字花科</strong></p>
+<figure><img class="content-image" src="https://picx.zhimg.com/v2-932f6e30e0b6ff297089d5c28976535a_720w.jpg?source=8673f162" alt=""></figure>
+<table>
+<tbody>
+<tr><th>排名</th><th>作物类别</th><th>代表作物</th><th>年产量范围 (亿吨)</th><th>主要用途</th><th>备注</th></tr>
+<tr>
+<td>1</td>
+<td>油菜籽</td>
+<td>油菜</td>
+<td>0.68 - 0.72</td>
+<td>榨油（菜籽油）、饲料</td>
+<td>油料作物</td>
+</tr>
+<tr>
+<td>2</td>
+<td>叶菜类</td>
+<td>卷心菜、大白菜、西兰花、菜花等</td>
+<td>~0.45</td>
+<td>新鲜蔬菜、加工</td>
+<td>种类繁多，日常最重要的蔬菜类别之一</td>
+</tr>
+<tr>
+<td>3</td>
+<td>根茎类</td>
+<td>萝卜、芜菁等</td>
+<td>~0.44</td>
+<td>新鲜蔬菜</td>
+<td>重要的根茎类蔬菜</td>
+</tr>
+<tr>
+<td>-</td>
+<td>十字花科主要作物总产量</td>
+<td> </td>
+<td>~1.57 - 1.61</td>
+<td> </td>
+<td> </td>
+</tr>
+</tbody>
+</table>
+<p>全科产量在 1.57 - 1.61 亿吨，不及茄科。</p>
+<hr>
+<p>下一个参赛选手是<strong>豆科</strong>，其中的大豆在油料作物和动物饲料中都是不可忽视的存在，想必很有竞争力。</p>
+<figure><img class="content-image" src="https://pic1.zhimg.com/v2-922604b3d0590fd9b21f7fedc04827c1_720w.jpg?source=8673f162" alt=""></figure>
+<table>
+<tbody>
+<tr><th>排名</th><th>作物名称</th><th>年产量范围 (亿吨)</th><th>主要用途</th></tr>
+<tr>
+<td>1</td>
+<td>大豆</td>
+<td>3.5 - 3.8</td>
+<td>榨油（豆油）、饲料（豆粕）</td>
+</tr>
+<tr>
+<td>2</td>
+<td>花生</td>
+<td>0.48 - 0.52</td>
+<td>榨油、直接食用、食品加工</td>
+</tr>
+<tr>
+<td>3</td>
+<td>杂豆类（菜豆、鹰嘴豆、豌豆、扁豆等）</td>
+<td>0.28 - 0.32</td>
+<td>直接食用（主食 / 菜肴）</td>
+</tr>
+<tr>
+<td>4</td>
+<td>干苜蓿</td>
+<td>~2.0</td>
+<td>优质动物饲料、绿肥</td>
+</tr>
+<tr>
+<td>-</td>
+<td>豆科主要作物总产量</td>
+<td>~6.26 - 6.64</td>
+<td> </td>
+</tr>
+</tbody>
+</table>
+<p>不要问我为啥把苜蓿加进去，禾本科都可以拿饲料充数，我豆科为啥不能。大豆顶起了豆科的半边天，全科总产量达到了 6.26 - 6.64 亿吨，远超茄科。</p>
+<hr>
+<p>下面是我大<strong>葫芦科</strong>。</p>
+<figure><img class="content-image" src="https://pic1.zhimg.com/v2-06f8577be9c8f74d247fb155f9b67a87_720w.jpg?source=8673f162" alt=""></figure>
+<table>
+<tbody>
+<tr><th>排名</th><th>作物名称</th><th>年产量范围 (亿吨)</th><th>主要用途</th></tr>
+<tr>
+<td>1</td>
+<td>西瓜</td>
+<td>1.0 - 1.1</td>
+<td>新鲜水果</td>
+</tr>
+<tr>
+<td>2</td>
+<td>黄瓜</td>
+<td>0.9 - 0.95</td>
+<td>新鲜蔬菜</td>
+</tr>
+<tr>
+<td>3</td>
+<td>甜瓜</td>
+<td>0.25 - 0.28</td>
+<td>新鲜水果</td>
+</tr>
+<tr>
+<td>4</td>
+<td>南瓜</td>
+<td>0.24 - 0.26</td>
+<td>蔬菜、饲料</td>
+</tr>
+<tr>
+<td>-</td>
+<td>葫芦科主要作物总产量</td>
+<td>~2.39 - 2.59</td>
+<td> </td>
+</tr>
+</tbody>
+</table>
+<p>葫芦科主要是西瓜和黄瓜出力巨大，不过这个成绩的“水分”有点重。全科总产量是 2.39 - 2.59 亿吨，</p>
+<hr>
+<p>下一个是甜美的<strong>蔷薇科。</strong></p>
+<figure><img class="content-image" src="https://picx.zhimg.com/v2-66cfa7223e5dff2045cf8c4f07632e3d_720w.jpg?source=8673f162" alt=""></figure>
+<table>
+<tbody>
+<tr><th>排名</th><th>作物类别</th><th>代表作物</th><th>年产量范围 (亿吨)</th><th>主要用途</th></tr>
+<tr>
+<td>1</td>
+<td>仁果类</td>
+<td>苹果、梨</td>
+<td>0.85 - 0.90</td>
+<td>新鲜水果、加工</td>
+</tr>
+<tr>
+<td>2</td>
+<td>核果类</td>
+<td>桃、李、杏、樱桃</td>
+<td>0.45 - 0.48</td>
+<td>新鲜水果、加工</td>
+</tr>
+<tr>
+<td>3</td>
+<td>浆果类</td>
+<td>草莓、树莓、黑莓</td>
+<td>0.10 - 0.12</td>
+<td>新鲜水果、加工</td>
+</tr>
+<tr>
+<td>4</td>
+<td>坚果类</td>
+<td>杏仁</td>
+<td>0.015 - 0.018</td>
+<td>零食、食品原料</td>
+</tr>
+<tr>
+<td>-</td>
+<td>蔷薇科主要作物总产量</td>
+<td> </td>
+<td>~1.42 - 1.52</td>
+<td> </td>
+</tr>
+</tbody>
+</table>
+<p>苹果和梨是主力，全科总产量 1.42 - 1.52 亿吨，成绩不太好看，不过人家一个纯水果科，这个成绩已经很不错了。</p>
+<hr>
+<p><strong>菊科</strong>，作为菊科的铁粉，虽然不抱希望，不过还是列出来看一看。</p>
+<figure><img class="content-image" src="https://picx.zhimg.com/v2-1100314d57689705afcde7866aaa8cd9_720w.jpg?source=8673f162" alt=""></figure>
+<figure><img class="content-image" src="https://picx.zhimg.com/v2-5edc30fc4d549ef761de8897a5d37e02_720w.jpg?source=8673f162" alt=""></figure>
+<table>
+<tbody>
+<tr><th>排名</th><th>作物名称</th><th>年产量范围 (亿吨)</th><th>主要用途</th></tr>
+<tr>
+<td>1</td>
+<td>向日葵籽</td>
+<td>0.55 - 0.60</td>
+<td>榨油、零食</td>
+</tr>
+<tr>
+<td>2</td>
+<td>莴苣</td>
+<td>0.30 - 0.33</td>
+<td>新鲜蔬菜</td>
+</tr>
+<tr>
+<td>3</td>
+<td>菊芋</td>
+<td>0.015 - 0.020</td>
+<td>蔬菜、饲料</td>
+</tr>
+<tr>
+<td>4</td>
+<td>朝鲜蓟</td>
+<td>0.0015 - 0.002</td>
+<td>特色蔬菜</td>
+</tr>
+<tr>
+<td>-</td>
+<td>菊科主要作物总产量</td>
+<td>~0.87 - 0.95</td>
+<td> </td>
+</tr>
+</tbody>
+</table>
+<p>你以为菊科会靠莴笋生菜撑门面，结果居然是瓜子给菊科挣脸面。</p>
+<hr>
+<p><strong>芸香科</strong></p>
+<figure><img class="content-image" src="https://pic1.zhimg.com/v2-08cad45ca3afe727b97b6f1f7acc00d2_720w.jpg?source=8673f162" alt=""></figure>
+<table>
+<tbody>
+<tr><th>排名</th><th>作物名称</th><th>年产量范围 (亿吨)</th><th>主要用途</th></tr>
+<tr>
+<td>1</td>
+<td>柑橘类水果</td>
+<td>1.55 - 1.65</td>
+<td>鲜食、果汁加工</td>
+</tr>
+<tr>
+<td>2</td>
+<td>花椒</td>
+<td>0.003 - 0.004</td>
+<td>香辛料、调味品</td>
+</tr>
+<tr>
+<td>-</td>
+<td>芸香科主要作物总产量</td>
+<td>~1.55 - 1.65</td>
+<td> </td>
+</tr>
+</tbody>
+</table>
+<p>基本就靠柑橘类水果，花椒实在太小了，没啥用。能够追上蔷薇科已经很不错了</p>
+<hr>
+<p><strong>石蒜科</strong>，一个仅凭调料杀出血路的科</p>
+<figure><img class="content-image" src="https://picx.zhimg.com/v2-b22fb25d3fd52dd4dfe5fc3bf4677db3_720w.jpg?source=8673f162" alt=""></figure>
+<table>
+<tbody>
+<tr><th>排名</th><th>作物名称</th><th>年产量范围 (亿吨)</th><th>主要用途</th></tr>
+<tr>
+<td>1</td>
+<td>洋葱</td>
+<td>1.05 - 1.10</td>
+<td>调味蔬菜</td>
+</tr>
+<tr>
+<td>2</td>
+<td>大蒜</td>
+<td>0.030 - 0.032</td>
+<td>调味品</td>
+</tr>
+<tr>
+<td>-</td>
+<td>石蒜科主要作物总产量</td>
+<td>~1.08 - 1.13</td>
+<td> </td>
+</tr>
+</tbody>
+</table>
+<hr>
+<p><strong>旋花科</strong>，看甘薯一个人的表演。</p>
+<figure><img class="content-image" src="https://pic1.zhimg.com/v2-6b389c55cf21ec46061b3c3a65ad4f46_720w.jpg?source=8673f162" alt=""></figure>
+<table>
+<tbody>
+<tr><th>排名</th><th>作物名称</th><th>年产量范围 (亿吨)</th><th>主要用途</th></tr>
+<tr>
+<td>1</td>
+<td>甘薯</td>
+<td>0.90 - 0.95</td>
+<td>主食、蔬菜、加工</td>
+</tr>
+<tr>
+<td>2</td>
+<td>蕹菜（即空心菜）</td>
+<td>0.025 - 0.030</td>
+<td>蔬菜（叶菜）</td>
+</tr>
+<tr>
+<td>-</td>
+<td>旋花科主要作物总产量</td>
+<td>~0.93 - 0.98</td>
+<td> </td>
+</tr>
+</tbody>
+</table>
+<p>空心菜产量完全不够看，甘薯凭一己之力抗衡搞到接近一亿吨。</p>
+<hr>
+<p>下面来的是一个你意想不到的科——<strong>芭蕉科</strong></p>
+<figure><img class="content-image" src="https://pica.zhimg.com/v2-d73503f2abc5d3891ffc9ceb9e038d50_720w.jpg?source=8673f162" alt=""></figure>
+<table>
+<tbody>
+<tr><th>排名</th><th>作物名称</th><th>年产量范围 (亿吨)</th><th>主要用途</th></tr>
+<tr>
+<td>1</td>
+<td>香蕉</td>
+<td>1.25 - 1.30</td>
+<td>新鲜水果</td>
+</tr>
+<tr>
+<td>2</td>
+<td>大蕉</td>
+<td>0.45 - 0.48</td>
+<td>烹饪主食（需煮熟食用）</td>
+</tr>
+<tr>
+<td>-</td>
+<td>芭蕉科主要作物总产量</td>
+<td>~1.70 - 1.78</td>
+<td> </td>
+</tr>
+</tbody>
+</table>
+<p>万万没想到芭蕉科具然也上 1 亿吨了！究竟是谁这么爱吃香蕉！另外一个大蕉产量也这么高的原因是它在很多地区（如非洲）也作为主粮食用。</p>
+<hr>
+<p>接下来同样是一个你没想到的科——<strong>棕榈科</strong></p>
+<figure><img class="content-image" src="https://picx.zhimg.com/v2-5ec9925b0f7fc576b18fdc1c6d41c8ea_720w.jpg?source=8673f162" alt=""></figure>
+<table>
+<tbody>
+<tr><th>排名</th><th>作物名称</th><th>年产量范围 (亿吨)</th><th>主要用途</th></tr>
+<tr>
+<td>1</td>
+<td>油棕果</td>
+<td>4.0 - 4.5</td>
+<td>榨取棕榈油、棕榈仁油</td>
+</tr>
+<tr>
+<td>2</td>
+<td>椰子</td>
+<td>0.62 - 0.65</td>
+<td>饮品、食品、椰油、椰蓉</td>
+</tr>
+<tr>
+<td>-</td>
+<td>棕榈科主要作物总产量</td>
+<td>~4.62 - 5.15</td>
+<td> </td>
+</tr>
+</tbody>
+</table>
+<p>啥！棕榈科居然上 4 亿吨，是不是有点没想到。棕榈油与豆油、菜籽油并称为“世界三大植物油”，近年来棕榈油事实上已经是全球产量最大的的食用油了，甚至略高于大豆油，远超菜籽油，因此油棕果的产量能到 4 亿吨也不意外。和大豆一样，榨油之后它的残渣也能用于反刍动物的饲料，最终也是给人类生产肉食，就不把油和渣分开，作剔除处理了。</p>
+<figure><img class="content-image" src="https://pic1.zhimg.com/v2-2c3839539209d979ee710674efcea0b8_720w.jpg?source=8673f162" alt=""><figcaption>油棕果</figcaption></figure>
+<hr>
+<p>补充：评论区小伙伴提醒，漏了一个<strong>大戟科</strong>，该科凭借一个物种——木薯，就能达到年产量 3 亿吨，超过了葫芦科。木薯是非洲很多地方的主食，近年很多地方栽培也会用作淀粉和乙醇的生产。</p>
+<figure><img class="content-image" src="https://pic1.zhimg.com/v2-6b3bee919e28e0a868edae4616882aed_720w.jpg?source=8673f162" alt=""></figure>
+<p>此外还有<strong>苋科</strong></p>
+<table>
+<tbody>
+<tr><th>作物名称</th><th>年产量范围 (亿吨)</th><th>主要用途</th><th>主产区域与备注</th></tr>
+<tr>
+<td>甜菜</td>
+<td>~2.67 (基于 2014 年数据)</td>
+<td>制糖、蔬菜</td>
+<td>欧洲是核心产区。此为较早的全球总产量数据，当前产量可能更高。</td>
+</tr>
+<tr>
+<td>菠菜</td>
+<td>~0.31</td>
+<td>新鲜蔬菜</td>
+<td>中国是最大生产国，占全球产量绝大部分。</td>
+</tr>
+<tr>
+<td>苋菜 / 籽粒苋</td>
+<td>缺乏权威全球统计</td>
+<td>特色蔬菜、谷物</td>
+<td> </td>
+</tr>
+</tbody>
+</table>
+<figure><img class="content-image" src="https://picx.zhimg.com/v2-18ee08bea2b491f348de44617166bc62_720w.jpg?source=8673f162" alt=""></figure>
+<p>苋科主要作物总产量估算约 2.98 亿吨以上，基本和木薯一个水平。甜菜作为两大制糖作物之一，贡献了 20%的蔗糖产量（剩下的多数都是甘蔗承担的），其产量虽然高，但是真正榨出的糖只有鲜重的 12%-18%，剩下的甜菜粕倒是也可以作为饲料。</p>
+<hr>
+<p>最终成绩已经揭晓：</p>
+<figure><img class="content-image" src="https://pica.zhimg.com/v2-03819d18c9575a3df35085848a14170e_720w.jpg?source=8673f162" alt=""></figure>
+<p><strong>第一梯队（6-4 亿吨档次）：油料和粮食</strong></p>
+<p>油料作物和主粮为主的三个科成为第一梯队，<strong>豆科</strong>以大豆为主力，凭借 6 亿多吨的年产量获得仅次于禾本科的亚军席位，但是和禾本科 20 多亿的年产量还是有着巨大的悬殊。只能说“饭”就是“饭”，“菜”就是“菜”，这中间的鸿沟确实难以逾越。</p>
+<p><strong>茄科</strong>凭借主粮地位的土豆和“蔬菜之王”番茄获得季军。<strong>棕榈科</strong>以廉价的棕榈油之缘故，以 4 亿吨的年产量极其意外的得到第四名</p>
+<p><strong>第二梯队（3-2 亿吨档次）：瓜、木薯和甜菜</strong></p>
+<p><strong>大戟科</strong>靠着木薯获得第五<strong>。苋科</strong>凭借甜菜夺得第六，<strong>葫芦科</strong>靠西瓜和黄瓜冲上第七，不过后两者这个成绩都有点“水”。西瓜黄瓜的水分太高，有点胜之不武的嫌疑，甜菜作为制糖作物，最终直接贡献给人类嘴里的成品其实并不像产量那么多</p>
+<p><strong>第三梯队（2-1.5 亿吨档次）：一堆水果围剿白菜</strong></p>
+<p>这个梯队黑马<strong>芭蕉科</strong>凭借香蕉获得第八（有这么多人爱吃香蕉吗？），<strong>芸香科和蔷薇科</strong>凭借多种水果获得第十第十一，我大<strong>十字花科</strong>这么多蔬菜居然也只有第九这个水平。</p>
+<p><strong>第四梯队（1 亿吨档次）：葱蒜末、烤地瓜和嗑瓜子</strong></p>
+<p>石蒜科全是调味料，能到这个地步虽败犹荣！旋花科就一个甘薯能打，虽败犹荣！我的大菊科全靠瓜子儿，虽败犹荣！</p>
+<p>同样是油料作物，凭什么让大豆和棕榈油在前面风光！作为菊科的铁粉，在此我号召大家，为了让我大菊科早日和其他油料作物科平起平坐，建议从此以后大家吃油只吃葵花油，一天两斤太原的薄皮瓜子，炒之前要放福州的桂皮和成都的花椒，为我大菊科冲榜贡献一份力量！</p>
+<figure><img class="content-image" src="https://pic1.zhimg.com/v2-b90f77e65def0b78977b8993b0c911e5_720w.jpg?source=8673f162" alt=""></figure>
+<figure><img class="content-image" src="https://picx.zhimg.com/v2-d3172ecdd3d4355ed726020aea2a2b2b_720w.jpg?source=8673f162" alt=""></figure>
+<hr>
+<p>还有啥有竞争力的被我漏掉的科，小伙伴们不妨在评论区报名参赛</p>
+<p>关于水果界单独的比赛可见以下回答：</p>
+<p><a class="internal" href="https://www.zhihu.com/question/43571987/answer/1955906589551752437?share_code=1jlNgkzXzzYIs&amp;utm_psn=1955949383775417516">常见的水果有哪些冷知识？</a></p>
 </div>
 </div>
 
 
-<div class="view-more"><a href="https://www.zhihu.com/question/27453856">查看知乎讨论<span class="js-question-holder"></span></a></div>
+<div class="view-more"><a href="https://www.zhihu.com/question/284127430">查看知乎讨论<span class="js-question-holder"></span></a></div>
 
 </div>
 
 
 </div>
 </div><script type=“text/javascript”>window.daily=true</script>]]></content:encoded>
-                <guid isPermaLink="true">http://daily.zhihu.com/story/9794389</guid>
-                <pubDate>Wed, 02 Dec 2026 14:47:36 GMT</pubDate>
-            </item>
-            
-            <item>
-                <title>哪些经典的西餐菜品背后有鲜明的人文历史故事？</title>
-                <link>http://daily.zhihu.com/story/9794393</link>
-                <description>时予，做一个无限的思考者是一个脑子里有无数想法，并在一点一点实现的人。 查看知乎原文 沃尔顿派 Woolton Pie 这是二战时配给制下的产物。 二战时，在大西洋海战，德国的 U 艇疯狂的袭击了英国的运粮船。英国战前过半食物依赖海运进口，肉类、黄油、奶酪、鸡蛋、面粉全部严格的配额普通人每周能吃到的肉量极少。 1940 年的时候，弗雷德里克·马奎斯，沃尔顿勋爵（Lord Woolton）出任了粮食…</description>
-                <content:encoded><![CDATA[<div class="main-img" style="margin-bottom: 20px;"><img src="https://picx.zhimg.com/v2-432f89f59e6ec0d44412c6504722343c.jpg?source=8673f162" style="max-width:100%; border-radius: 8px;"></div><div class="main-wrap content-wrap">
-<div class="headline">
-
-<div class="img-place-holder"></div>
-
-
-
-</div>
-
-<div class="content-inner">
-
-
-
-
-<div class="question">
-<h2 class="question-title"></h2>
-
-<div class="answer">
-
-<div class="meta">
-<img class="avatar" src="https://pic1.zhimg.com/v2-d109adefe98341fcc993a4e09c3748d9_l.jpg?source=8673f162">
-<span class="author">时予，</span><span class="bio">做一个无限的思考者是一个脑子里有无数想法，并在一点一点实现的人。</span>
-<a href="https://www.zhihu.com/question/2073289011372766319/answer/2104514240845452742" class="originUrl" hidden>查看知乎原文</a>
-</div>
-
-<div class="content">
-<p><strong>沃尔顿派 Woolton Pie</strong></p>
-<p>这是二战时配给制下的产物。</p>
-<p>二战时，在大西洋海战，德国的 U 艇疯狂的袭击了英国的运粮船。英国战前过半食物依赖海运进口，肉类、黄油、奶酪、鸡蛋、面粉全部严格的配额普通人每周能吃到的肉量极少。</p>
-<figure><img class="content-image" src="https://pic1.zhimg.com/v2-a49c1a5ccd08fdb940109caf74119c09_720w.jpg?source=8673f162" alt=""></figure>
-<p>1940 年的时候，弗雷德里克·马奎斯，沃尔顿勋爵（Lord Woolton）出任了粮食大臣，核心的任务就是要保证全名吃饱、营养均衡、减少对进口肉食的依赖。</p>
-<p>他就委托了伦敦萨沃伊酒店(Savoy）的法裔主厨 Francois Latry 开发了一款：纯素的、只用本土容易种的蔬菜、不消耗稀缺肉类 / 黄油、饱腹感强、家庭食堂都能做的派。</p>
-<p>1941 年 4 月的时候，就正式定稿了，登上了《泰晤士报》、BBC《Kitchen Front》广播、政府宣传册，在全国推广，以沃尔顿勋爵命名，萨沃伊自己的菜单上就叫做<em>Le Lord Woolton Pie。</em></p>
-<p>我们来看一下具体的配方：</p>
-<p>主料是等量的土豆、瑞典芜菁（swede）、胡萝卜、花椰菜。还会用一些燕麦片来增稠，能代替面粉、黄油白酱这些稀缺的物资。</p>
-<p>提鲜会用到少量的酵母提取物（Marmite 马麦酱，是战时最易得的鲜味来源），还会用点小葱、欧芹。</p>
-<p>派皮可以二选一，全麦的粗面皮或者是土豆泥顶，土豆泥会更省面粉，民间更加常用。</p>
-<figure><img class="content-image" src="https://pic1.zhimg.com/v2-f54718940c7b7b765b6535ad7c4aca38_720w.jpg?source=8673f162" alt=""></figure>
-<p>做法就是蔬菜切块，在水里短时间煮一下，加入燕麦和马麦酱收浓汤汁，盖上派皮 / 土豆泥，入烤箱中烘烤，配上蔬菜肉汁（gravy）上桌。</p>
-<p>这道菜也是配合当时的”Dig for Victory（为胜利种菜）“运动，政府号召大家把花园、荒地、被炸后的废墟空地，全部来开垦种菜。能种出的根茎菜，有什么菜就替换什么菜，容错率极高。</p>
-<p>沃尔顿派就是这套种菜运动的配套菜谱，学校食堂、工厂食堂强制供应，是爱国行为的象征。</p>
-<p>当然这个东西也不是人人都能接受。</p>
-<p>很多人觉得它寡淡、乏味，戏称它是”沃尔顿勋爵的报复（Lord Woolton's revenge）“，奥威尔在日记里也吐槽过它并不好吃。</p>
-<figure><img class="content-image" src="https://pic1.zhimg.com/v2-9408879dc096b421efc2aed9b01cb7a9_720w.jpg?source=8673f162" alt=""></figure>
-<p>但在客观上说，它保证了维生素和热量，战时英国儿童平均健康水平反而变好了，儿童营养不良率大幅下降。</p>
-<p>传统的英式派，大多是肉馅派，比如牛排腰子派、牧羊人派，英国人本来就吃惯了肉派。沃尔顿派是战时应急改造的产物，是国家被迫改变国民饮食结构的实验。</p>
-<p>战争结束，配给制直到 1954 年才完全取消，在这之后肉类供应恢复，沃尔顿派就迅速葱日常餐桌消失了，变成了饮食史的标本。</p>
-</div>
-</div>
-
-
-<div class="view-more"><a href="https://www.zhihu.com/question/2073289011372766319">查看知乎讨论<span class="js-question-holder"></span></a></div>
-
-</div>
-
-
-</div>
-</div><script type=“text/javascript”>window.daily=true</script>]]></content:encoded>
-                <guid isPermaLink="true">http://daily.zhihu.com/story/9794393</guid>
-                <pubDate>Wed, 02 Dec 2026 14:47:37 GMT</pubDate>
+                <guid isPermaLink="true">http://daily.zhihu.com/story/9794411</guid>
+                <pubDate>Thu, 03 Dec 2026 19:14:09 GMT</pubDate>
             </item>
             
             <item>
                 <title>瞎扯 · 如何正确地吐槽</title>
-                <link>http://daily.zhihu.com/story/9794398</link>
-                <description>瞎扯 · 有什么有趣的中国文化溢出？ 知乎日报 查看知乎原文 Q：有什么有趣的中国文化溢出？ @阳和启蛰 ：这是马斯克刚发的，我一度以为我看错了 Q： 有什么超级好笑的笑话？ @小狗匿于冬天 ：走近科学停播的原因就在这 Q：中国人已经牛肉自由了吗？ @牛奶超人 ：终究是鸭子默默地承担了所有，善战者无赫赫之功。 Q： 有哪些童言童行惊艳到你？ @卡斯特梅的雨季 ：我爸躺床上刷抖音呢，我十岁的弟弟走过…</description>
+                <link>http://daily.zhihu.com/story/9794418</link>
+                <description>瞎扯 · 微信头像会影响第一印象吗？ 知乎日报 查看知乎原文 Q：微信头像会影响第一印象吗？ @卟噜卟噜 Beato ：用过这个当工作头像，被领导约谈说太消极 Q：你们见过最雷的同人文是怎么样的？ @kabaneri ：在点进来之前，我一度认为自己是个 xp 自由主义者。。 Q：为什么现在小孩的名字都这么俗？ @卷蛋儿 ：初中的时候有个化学老师，他儿子叫 张奕纯。我们私下都说，化学老师就是不一样，…</description>
                 <content:encoded><![CDATA[<div class="main-img" style="margin-bottom: 20px;"><img src="https://picx.zhimg.com/v2-2a82eb364121a2b8cd0d8d0e05ecd869.jpg?source=8673f162" style="max-width:100%; border-radius: 8px;"></div><div class="main-wrap content-wrap">
 <div class="headline">
 
@@ -291,58 +827,28 @@
 
 
 <div class="question">
-<h2 class="question-title">瞎扯 · 有什么有趣的中国文化溢出？</h2>
+<h2 class="question-title">瞎扯 · 微信头像会影响第一印象吗？</h2>
 
 <div class="answer">
 
 <div class="meta">
-<img class="avatar" src="https://picx.zhimg.com/v2-fc734cfcc0b308e24640f9b5a2d2316d_l.jpg?source=8673f162">
+<img class="avatar" src="https://pica.zhimg.com/v2-fc734cfcc0b308e24640f9b5a2d2316d_l.jpg?source=8673f162">
 <span class="author">知乎日报</span>
 <a href="https://www.zhihu.com/question/None/answer/None" class="originUrl" hidden>查看知乎原文</a>
 </div>
 
 <div class="content">
-<p>Q：<a class="internal" href="https://www.zhihu.com/question/266630139/answer/2103119186079883629">有什么有趣的中国文化溢出？</a></p>
-<blockquote>
-<div class="css-1gomreu"><a class="UserLink-link" href="https://www.zhihu.com/people/8341b80fafc92a17be70274f3db72253" target="_blank">@阳和启蛰</a></div>
-：这是马斯克刚发的，我一度以为我看错了</blockquote>
-<figure>
-<div class="RichText-ConditionalImagePortal"><img class="content-image" src="https://pica.zhimg.com/v2-103751945cfcb9d11402e7fffd428bd6_1440w.jpg" alt=""></div>
-<figcaption></figcaption></figure>
-<p>Q：<a class="internal" href="https://www.zhihu.com/question/2103079452397630505/answer/2104293793491072986"> 有什么超级好笑的笑话？</a></p>
-<blockquote>
-<div class="css-1gomreu"><a class="UserLink-link" href="https://www.zhihu.com/people/2ad9f7f7bf1c6476edc12f33fe24537d" target="_blank">@小狗匿于冬天</a></div>
-：走近科学停播的原因就在这</blockquote>
-<figure>
-<div class="RichText-ConditionalImagePortal"><img class="content-image" src="https://pic3.zhimg.com/v2-cbe1ee7b629aa2d35c7afa3e7507d900_1440w.jpg" alt=""></div>
-<figcaption></figcaption></figure>
-<figure>
-<div class="RichText-ConditionalImagePortal"><img class="content-image" src="https://picx.zhimg.com/v2-23ff9b4639c19ed2a6cb3d742eeeaa31_1440w.jpg" alt=""></div>
-<figcaption></figcaption></figure>
-<figure>
-<div class="RichText-ConditionalImagePortal"><img class="content-image" src="https://pica.zhimg.com/v2-622c6374c74c3943ee4aac83a1e2aec8_1440w.jpg" alt=""></div>
-<figcaption></figcaption></figure>
-<figure>
-<div class="RichText-ConditionalImagePortal"><img class="content-image" src="https://pic2.zhimg.com/v2-894b2ac78d4f67b617c3f3fefd51498f_1440w.jpg" alt=""></div>
-<figcaption></figcaption></figure>
-<figure>
-<div class="RichText-ConditionalImagePortal"><img class="content-image" src="https://pic2.zhimg.com/v2-9632242cb2688aae27219c075fd0c54d_1440w.jpg" alt=""></div>
-<figcaption></figcaption></figure>
-<figure>
-<div class="RichText-ConditionalImagePortal"><img class="content-image" src="https://picx.zhimg.com/v2-d020884c95b71bc9a34ef0e74e40c4e5_1440w.jpg" alt=""></div>
-<figcaption></figcaption></figure>
-<p>Q：<a class="internal" href="https://www.zhihu.com/question/2025484727029707408/answer/2097959264052568135">中国人已经牛肉自由了吗？</a></p>
-<blockquote>
-<div class="css-1gomreu"><a class="UserLink-link" href="https://www.zhihu.com/people/d54bf3c8e6ad69e2a11cdd7df94fc521" target="_blank">@牛奶超人</a></div>
-：终究是鸭子默默地承担了所有，<br>善战者无赫赫之功。</blockquote>
-<p>Q：<a class="internal" href="https://www.zhihu.com/question/634781286/answer/1943031171974955403"> 有哪些童言童行惊艳到你？</a></p>
-<blockquote>
-<div class="css-1gomreu"><a class="UserLink-link" href="https://www.zhihu.com/people/a24b1a156ec2c8829259405834598827" target="_blank">@卡斯特梅的雨季</a></div>
-：我爸躺床上刷抖音呢，我十岁的弟弟走过去白了一眼说到，「爸，看擦边呢？」</blockquote>
-<p>Q：<a class="internal" href="https://www.zhihu.com/question/2099928060027990576/answer/2105231574149096228">英国男子卡尔布什比徒步 28 年环游地球一圈回家，一路经历了哪些难以想象的挑战？这样的坚持意味着什么？</a></p>
-<blockquote>
-<div class="css-1gomreu"><a class="UserLink-link" href="https://www.zhihu.com/people/9113e8ad024e7db473f8a9ed3f88b898" target="_blank">@诗与星空</a></div>
-：人生啊，<br>过程比结果更重要。<br>有人用 28 年徒步环游地球，<br>有人还了 28 年贷款。</blockquote>
+<p>Q：<a href="https://www.zhihu.com/question/26833362/answer/2087949443744150924">微信头像会影响第一印象吗？</a></p>
+<blockquote><a class="member_mention" href="/people/9b21c3f6f563c59c448c0da8109334bf">@卟噜卟噜 Beato</a> ：用过这个当工作头像，被领导约谈说太消极</blockquote>
+<p><img class="content-image" src="https://pic-out.zhimg.com/v2-8f12aeb90d4ca12fe7c3d9a274bae53f~resize:1440:q75.png?animatedImageAutoPlay=false&amp;animatedImagePlayCount=1&amp;auth_key=1796263946-0-0-c1d52ec5ad013de7d5faa4461eca6c8a&amp;bizSceneCode=article_draft&amp;expiration=1796263946&amp;incremental=false&amp;mid=b267e0c0b0e4862799a1f6967c10cbb2&amp;overTime=60&amp;precoder=false&amp;protocol=v2&amp;retryCount=3&amp;sampling=false&amp;sceneCode=editor_copy_outbound&amp;source=bfcaadb1" alt=""></p>
+<p>Q：<a href="https://www.zhihu.com/question/53943602/answer/2049379640582595114">你们见过最雷的同人文是怎么样的？ </a></p>
+<blockquote><a class="member_mention" href="/people/3020db09069a29fe0d8b734dcaba82e6">@kabaneri</a> ：在点进来之前，我一度认为自己是个 xp 自由主义者。。</blockquote>
+<p>Q：<a href="https://www.zhihu.com/question/36412943/answer/2019535252733850352">为什么现在小孩的名字都这么俗？</a></p>
+<blockquote><a class="member_mention" href="/people/af75666a325dfab0c2320a30ef74e68c">@卷蛋儿</a> ：初中的时候有个化学老师，他儿子叫 张奕纯。<br>我们私下都说，化学老师就是不一样，张酒精就张酒精，还乙醇。</blockquote>
+<p>Q：<a href="https://www.zhihu.com/question/37635606/answer/2104586757194920737"> 什么是知识的诅咒？</a></p>
+<blockquote><a class="member_mention" href="/people/a5de66a48ca9514b6e5732b8d01e775e">@小明</a> ：在我学会使用 git 之前，我记住了 commit 的所有含义，包含承诺、保证、自杀、犯罪。<br>但是在我学会 git 之后，我看到 commit ，脑海中出现的第一个含义是提交。</blockquote>
+<p>Q：<a href="https://www.zhihu.com/question/1898661390031487881/answer/2104055384742813756">下海 5000 多万年，为什么鲸鱼没有进化出鳃？</a></p>
+<blockquote><a class="member_mention" href="/people/610d7443d4e9807a39b4c5b002a28800">@明月依然</a> ：从鲸鱼的故事能看出，闪充 + 大电池，果然是产品的终极形态</blockquote>
 <hr>
 <p>✨恭喜你发现了（即将成为）知乎最好笑的地方，加入「扯点好笑的」圈子，每天看点段子梗图神回复，一起一本正经地胡说八道吧！</p>
 <div class="RichText-LinkCardContainer"><a class="LinkCard new css-1a2w32z" href="https://www.zhihu.com/ring/host/1979586347799950567?tab=new&amp;tab_id=0" target="_blank"><span class="LinkCard-image"><img class="content-image" src="https://picx.zhimg.com/v2-cc40831259b8877ee1f920e7343d6cae_l.jpg?source=1a5df958" alt=""></span><span class="LinkCard-contents"><span class="LinkCard-title two-line">扯点好笑的</span></span></a></div>
@@ -355,8 +861,8 @@
 
 </div>
 </div><script type=“text/javascript”>window.daily=true</script>]]></content:encoded>
-                <guid isPermaLink="true">http://daily.zhihu.com/story/9794398</guid>
-                <pubDate>Wed, 02 Dec 2026 14:47:38 GMT</pubDate>
+                <guid isPermaLink="true">http://daily.zhihu.com/story/9794418</guid>
+                <pubDate>Thu, 03 Dec 2026 19:14:10 GMT</pubDate>
             </item>
             
     </channel>
