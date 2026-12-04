@@ -4,14 +4,14 @@
         <title>知乎日报</title>
         <link>https://daily.zhihu.com/</link>
         <description>知乎日报 RSS feed</description>
-        <lastBuildDate>Thu, 03 Dec 2026 19:14:10 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 04 Dec 2026 12:33:54 GMT</lastBuildDate>
         <generator>Custom RSS Generator</generator>
         
             <item>
-                <title>为什么鱼类在水中高速游动身后却不会留下空泡尾迹，而潜艇和鱼雷却动静很大？对舰艇设计有怎样的借鉴？</title>
-                <link>http://daily.zhihu.com/story/9794405</link>
-                <description>比卡丘大王，大王，外面有个毛脸雷公脸的二哈打进来了！！ 查看知乎原文 这是个船体螺旋桨。 长得像个风扇，实际比风扇复杂的多。 能推动船只的原理并不复杂， 螺旋桨旋转的时候桨叶会把水往后加速喷射，由此水对桨叶产生向前的反推力。 推力的大小和水流的加速度相关。 而螺旋桨也并非一个平面，而是类似机翼的翼型。 根据伯努利效应， 曲率平缓面，水流速度慢、压力高。被称为压力面。 曲率较大面，水流速度快，压力低…</description>
-                <content:encoded><![CDATA[<div class="main-img" style="margin-bottom: 20px;"><img src="https://pic1.zhimg.com/v2-6c0b94c045c689f476c9dbc6f6a0b0eb.jpg?source=8673f162" style="max-width:100%; border-radius: 8px;"></div><div class="main-wrap content-wrap">
+                <title>有没有人从生物学上解释一下为什么我们人类会觉得肉好吃？</title>
+                <link>http://daily.zhihu.com/story/9794424</link>
+                <description>云杉，知乎遗风，科研工作者，文理双修的战士。本人已委托静默骑士（http://www.theSilentKnight.com）为本人进行维权 查看知乎原文 为了一颗昂贵的大脑。 这里涉及到一个假说，昂贵组织假说（Expensive Tissue Hypothesis）。 相比起其他哺乳动物，人类显然有个更加发达的大脑。 也正因此，我们才能成为地球的霸主，这颗蔚蓝星球上唯一的智慧物种。 大脑占了我们…</description>
+                <content:encoded><![CDATA[<div class="main-img" style="margin-bottom: 20px;"><img src="https://picx.zhimg.com/v2-3d0752790fc4768211c459cf600517fd.jpg?source=8673f162" style="max-width:100%; border-radius: 8px;"></div><div class="main-wrap content-wrap">
 <div class="headline">
 
 <div class="img-place-holder"></div>
@@ -31,89 +31,83 @@
 <div class="answer">
 
 <div class="meta">
-<img class="avatar" src="https://pica.zhimg.com/v2-b34d84dbc571d3d63f0e41fced72c850_l.jpg?source=8673f162">
-<span class="author">比卡丘大王，</span><span class="bio">大王，外面有个毛脸雷公脸的二哈打进来了！！</span>
-<a href="https://www.zhihu.com/question/1917866512364081916/answer/1925666969136378343" class="originUrl" hidden>查看知乎原文</a>
+<img class="avatar" src="https://picx.zhimg.com/v2-b6e35fd79fc1349815c87d30842ac2c3_l.jpg?source=8673f162">
+<span class="author">云杉，</span><span class="bio">知乎遗风，科研工作者，文理双修的战士。本人已委托静默骑士（http://www.theSilentKnight.com）为本人进行维权</span>
+<a href="https://www.zhihu.com/question/6231431259/answer/1983125249504600826" class="originUrl" hidden>查看知乎原文</a>
 </div>
 
 <div class="content">
-<p>这是个船体螺旋桨。</p>
-<figure><img class="content-image" src="https://picx.zhimg.com/v2-6e9cfa3c16d958a837bcd4d2676e6d95_720w.jpg?source=8673f162" alt=""></figure>
-<p>长得像个风扇，实际比风扇复杂的多。</p>
-<p>能推动船只的原理并不复杂，</p>
-<p>螺旋桨旋转的时候桨叶会把水往后加速喷射，由此水对桨叶产生向前的反推力。</p>
-<p>推力的大小和水流的加速度相关。</p>
-<p>而螺旋桨也并非一个平面，而是类似机翼的翼型。</p>
-<p>根据伯努利效应，</p>
-<p>曲率平缓面，水流速度慢、压力高。被称为压力面。</p>
-<p>曲率较大面，水流速度快，压力低，就是吸力面。</p>
-<p>由此两侧的压力差形成合力，把船往前推。</p>
-<figure><img class="content-image" src="https://picx.zhimg.com/v2-2efb792b51f64648cf5c7f83e5cbbfdb_720w.jpg?source=8673f162" alt=""><figcaption>螺旋桨受力简图</figcaption></figure>
-<p>那么问题来了，我们都知道，压力越低，水的沸点越低。</p>
-<p>螺旋桨吸力面由于水流速度快，压力低，</p>
-<p>很容易低于水的饱和蒸气压，</p>
-<p>于是，瞬间汽化会产生大量微小气泡，这就是空化气泡。</p>
-<blockquote>这和水烧开产生的气泡几乎是一样的。</blockquote>
-<figure><img class="content-image" src="https://picx.zhimg.com/v2-e84ae6c1e79a85793cbad4ad73437083_720w.gif?source=8673f162" alt=""><figcaption>空泡的产生</figcaption></figure>
-<p>本来这算不上啥事，这些气泡随水流进入高压区后会迅速溃灭，</p>
-<p>然而，蛋疼的事来了，<strong>现代军舰和潜艇上都装有声呐。</strong></p>
-<p>空化气泡溃灭瞬间会释放 1kHz-50kHz 脉冲噪声，正常海里哪有这玩意。</p>
-<p>所以声呐大老远就能依靠这识别特征来探测到，再根据常见的脉冲特征进行对比，是潜艇是鱼雷也能猜个七七八八。</p>
-<p><strong>那为啥鱼类游泳不会出现空化气泡呢？</strong></p>
-<p>主要原因还是速度慢，</p>
-<p>空化气泡的产生和航速呈正比，</p>
-<p>速度提升必然加剧低压区形成。</p>
-<p>也就是说只要你速度够快，就算是手划过水面也可以产生空化气泡。</p>
-<p>空化数（σ）的计算公式为</p>
-<p><img class="content-image" src="https://www.zhihu.com/equation?tex=%5Csigma+%3D+%5Cfrac%7BP+-+P_v%7D%7B%5Cfrac%7B1%7D%7B2%7D+%5Crho+v%5E2%7D" alt=""></p>
-<blockquote>P：流体静压力（绝对压力，单位：Pa）；<br> <img class="content-image" src="https://www.zhihu.com/equation?tex=P_v" alt=""> ：流体在特定温度下的饱和蒸气压（单位：Pa）；<br> <img class="content-image" src="https://www.zhihu.com/equation?tex=%5Crho" alt=""> ：流体密度（单位：kg/m³）；<br>v：参考流速（通常取空化高风险区域的流速，如螺旋桨叶尖或阀门喉部，单位：m/s）。</blockquote>
-<p>σ临界值通常&lt;0.25–0.3，所需速度大概有 20m/s</p>
-<p>出现空化气泡的话很容易使得鱼类尾部受到损伤，鱼类就很少能摆尾到整出空化气泡的速度了。</p>
-<p><strong>其次就是限制太多。</strong></p>
-<p>传统船舶确实有依靠尾部摆动产生动力的橹。</p>
-<p>问题是这种方式目前仅限小型船只在比较平缓的河流使用。</p>
-<p>原因就在于碰到复杂的水流环境并不容易控制平衡。</p>
-<p>而且船越大，推进起来越费劲、</p>
-<figure><img class="content-image" src="https://picx.zhimg.com/v2-18057d97833df26d1806fe313721b1af_720w.jpg?source=8673f162" alt=""></figure>
-<p>鱼类通过摆动的方式，可以产生反卡门涡街推动鱼类前进。</p>
-<p>你可以理解为鱼类摆尾游泳就像武当的梯云纵，踩着涡流砖就能快速前进。</p>
-<p>然而这个过程中除了周期性朝前的推进力，不可避免的还会产生侧向力。</p>
-<figure><img class="content-image" src="https://picx.zhimg.com/v2-ac648acacfb3eb0ac01ecbb0105cf133_720w.jpg?source=8673f162" alt=""><figcaption>上 卡门涡街 下 反卡门涡街</figcaption></figure>
-<p>鱼类身上有脊椎和肌肉，可以通过身体协调与鳍的配合可以保证平衡，</p>
-<p>换成船就麻烦了，它是一整根的，靠左右摆动行进，速度一快船只也跟着左右扭。</p>
-<p>当然，这里也可以学学大航海时代的海盗，脑袋跟着左右扭，一上岸脑袋摇的跟个拨浪鼓似的</p>
-<p><strong>那换成跟鲸鱼似得上下摆动不就行了？</strong></p>
-<p>上下摆确实不左右晃了，改上下颠了。</p>
-<p>坐顶上跟颠勺似得上下窜，脑浆子都能颠成散黄的。</p>
-<p>所以说仿生鱼的船由于技术原因目前还没有投入商用 。</p>
-<p>仅有部分仿生机器人可以看到。</p>
-<figure><img class="content-image" src="https://picx.zhimg.com/v2-ef44626a0425bb1141a4ffa8ee366e9c_720w.jpg?source=8673f162" alt=""></figure>
-<p><strong>那么，就没办法让船只鱼雷消除产生空泡现象吗？</strong></p>
-<p>由于空泡现象由流体力学定律决定，无法通过材料或设计完全消除。</p>
-<p>但是当速度足够快的时候，产生的空泡就会将鱼雷包裹，通过气相介质替代液体接触，将摩擦阻力更小。被称为超空泡技术。</p>
-<p>不过说实话，这理念还是日系战舰更超前点。</p>
-<p>啥鱼雷能比的人操自走鱼雷智能啊</p>
-<figure><img class="content-image" src="https://pic1.zhimg.com/v2-3677dcf1dcdc39e29b1c0b5f714040b4_720w.jpg?source=8673f162" alt=""></figure>
+<p><strong>为了一颗昂贵的大脑。</strong></p>
+<p>这里涉及到一个假说，昂贵组织假说（Expensive Tissue Hypothesis）。</p>
+<p>相比起其他哺乳动物，人类显然有个更加发达的大脑。</p>
+<figure><img class="content-image" src="https://pica.zhimg.com/v2-2bfce56d933940b18120267319807fb7_720w.jpg?source=8673f162" alt=""></figure>
+<p>也正因此，我们才能成为地球的霸主，这颗蔚蓝星球上唯一的智慧物种。</p>
+<p>大脑占了我们体重的 2%左右，却要消耗掉我们一天中 20-25%的能量，而其他哺乳动物只愿意拿出 5-10%的能量供给它们的大脑。</p>
+<p>作为最能消耗能量的器官，我们维持如此庞大的大脑，从原始的角度来看，是不经济的。</p>
+<p><strong>换句话说，大脑是典型的“昂贵组织（Expensive tissue）”。</strong></p>
+<figure><img class="content-image" src="https://picx.zhimg.com/v2-11a6292339b7434775d7a2b38cff3f74_720w.jpg?source=8673f162" alt=""><figcaption>大脑所占身体重量及消耗的能量</figcaption></figure>
+<p>但是呢，对于我们的老祖先来说，当年的食物可不是点点外卖软件就能送上门的。</p>
+<p>要想维持一颗昂贵的大脑，就要在其他的地方做 trade-off，也就是权衡取舍。</p>
+<p>针对这种可能，1995 年，牛津大学的两位学者提出了昂贵组织假说——</p>
+<p>在总能量摄入相对受限的前提下，某些组织的扩大，必须通过其他组织的缩减来付账。</p>
+<p><strong>简言之，大脑变大了，就要别的地方缩水。</strong></p>
+<figure><img class="content-image" src="https://picx.zhimg.com/v2-ac949cd08ebe0fe4662eddb0dabde3a0_720w.jpg?source=8673f162" alt=""></figure>
+<p>这两位学者进一步发现，人类与其他灵长类（如黑猩猩）相比，呈现出一个非常清晰的特征：</p>
+<p>1.大脑显著增大；</p>
+<p>2.消化道（尤其是结肠）明显缩短；</p>
+<p>3.咀嚼肌、牙齿明显退化。</p>
+<p>在进一步对其他脊椎动物的研究中，学者们也发现肠道的尺寸与大脑尺寸存在负相关。</p>
+<p>肠道越长，大脑比例反而越低。</p>
+<p><strong>他们认为，人类是用肠道的缩减，付了大脑扩大的账。</strong></p>
+<figure><img class="content-image" src="https://picx.zhimg.com/v2-e1ae91bde8c522f0d4ed2c1b747fb790_720w.jpg?source=8673f162" alt=""></figure>
+<p>所以，为什么是肠道被牺牲呢？</p>
+<p>因为在灵长类中，肠道是仅次于大脑的第二大耗能系统。</p>
+<p>较长的肠道，功能的性价比又不高，主要是为了发酵植物纤维，长时间消化低能量密度的植物。</p>
+<p><strong>你是说，我身体里第二大耗能的器官，只是为了消化些能量很低的叶子？</strong></p>
+<p>牺牲，完全可以牺牲，我要这么多肠道有何用。</p>
+<p>那么，是什么时候，我们人类的祖先开始舍弃部分肠道呢？</p>
+<p>答案是掌握石器，并逐渐能够猎杀大型哺乳动物，人类的脑容量自此开始飞涨：</p>
+<figure><img class="content-image" src="https://picx.zhimg.com/v2-5083f5fad5ab96e6c43b7832885fed6f_720w.jpg?source=8673f162" alt=""><figcaption>纵轴为人类的脑容量</figcaption></figure>
+<p>与此同步地，人类的肠道长度也在不断缩短。</p>
+<p>相较充满纤维素的植物，动物性蛋白非常好消化，不需要冗长的肠道。</p>
+<p>肉类又能提供远超植物的热量与营养，供给人类愈发发达的大脑。</p>
+<p>有肉吃，谁还纯素呢是吧。</p>
+<p>这东西对身体好，肯定是香香的！</p>
+<figure><img class="content-image" src="https://pic1.zhimg.com/v2-8f7d7003622305969b391e1ec2bd2f9d_720w.jpg?source=8673f162" alt=""></figure>
+<p><strong>自此人类便一发不可收拾，在吃肉——缩肠道——长脑——变聪明这条道路上狂奔。</strong></p>
+<p>日复一日，成就了今天地球上的霸主。</p>
+<p>搞笑的是，我们花了几百万年征服地球，爱上吃肉。</p>
+<p>现在互联网上有批魔怔人，越活越不如老祖宗了。</p>
+<p>有从怀孕起一口荤腥不吃，孩子生出来也不能吃肉的“胎里素宝宝”：</p>
+<figure><img class="content-image" src="https://pica.zhimg.com/v2-dbbc0d2e435b6d843244e3a0142cd1f7_720w.jpg?source=8673f162" alt=""></figure>
+<p>也有不给孩子喝奶粉只喂米油的神仙妈妈：</p>
+<figure><img class="content-image" src="https://pic1.zhimg.com/v2-66e52d48242dcfbbdc2ce7ca821d4c21_720w.jpg?source=8673f162" alt=""></figure>
+<p>只能说</p>
+<p>21 世纪了，达尔文的优胜劣汰还在发力</p>
+<p>以上</p>
+<p>参考内容：</p>
+<p>Aiello LC, Wheeler P (April 1995). "The expensive-tissue hypothesis: the brain and the digestive system in human and primate evolution".<em>Current Anthropology</em>.<strong>36</strong>(2):199–221.</p>
+<p>Isler K, van Schaik CP (December 2006).<a class=" wrap external" href="http://link.zhihu.com/?target=https%3A//www.ncbi.nlm.nih.gov/pmc/articles/PMC1834002" target="_blank" rel="nofollow noreferrer">"Metabolic costs of brain size evolution"</a>.<em>Biology Letters</em>.<strong>2</strong>(4):557–60.</p>
 </div>
 </div>
 
 
-<div class="view-more"><a href="https://www.zhihu.com/question/1917866512364081916">查看知乎讨论<span class="js-question-holder"></span></a></div>
+<div class="view-more"><a href="https://www.zhihu.com/question/6231431259">查看知乎讨论<span class="js-question-holder"></span></a></div>
 
 </div>
 
 
 </div>
 </div><script type=“text/javascript”>window.daily=true</script>]]></content:encoded>
-                <guid isPermaLink="true">http://daily.zhihu.com/story/9794405</guid>
-                <pubDate>Thu, 03 Dec 2026 19:14:07 GMT</pubDate>
+                <guid isPermaLink="true">http://daily.zhihu.com/story/9794424</guid>
+                <pubDate>Fri, 04 Dec 2026 12:33:50 GMT</pubDate>
             </item>
             
             <item>
-                <title>为什么电影从窄银幕进化成宽银幕，现在又以窄银幕的IMAX为尊？</title>
-                <link>http://daily.zhihu.com/story/9794409</link>
-                <description>Aenya，我又划着我的断桨出发了 查看知乎原文 因为他是诺兰。 1890-1952 强权即标准（4:3） 1890 年，爱迪生（对，就是电灯泡这位）和他的助理迪克森，在构思电影摄影机好几年后，终于得到了合适的感光底片——柯达公司最新生产的 70 毫米赛璐珞胶卷，足以用来连续拍摄图像。 迪克森在《活动电影摄影机、放映机和有声电影机的发展史》（History of the Kinetograph, …</description>
-                <content:encoded><![CDATA[<div class="main-img" style="margin-bottom: 20px;"><img src="https://picx.zhimg.com/v2-3bfa35433cce4b5e5c3a3dab7861824b.jpg?source=8673f162" style="max-width:100%; border-radius: 8px;"></div><div class="main-wrap content-wrap">
+                <title>历史上有哪些「混进了奇怪的东西」的故事？</title>
+                <link>http://daily.zhihu.com/story/9794433</link>
+                <description>历史上有哪些&amp;quot;混进了奇怪的东西&amp;quot;的故事？ 永乐通宝，白河夜船一个没有脱离低级趣味的人 查看知乎原文 中美乒乓外交的起因——一个美国嬉皮士在日本比赛时混进了根正苗红的中国代表队大巴。 19 岁的美国乒乓运动员 Glenn Cowan 在上海，1971 这场发生在 1971 年 4 月 4 日——第 31 届乒乓球世锦赛期间的蹭车事件，在后来双方当事人的回忆中有不小的出入。 根据庄…</description>
+                <content:encoded><![CDATA[<div class="main-img" style="margin-bottom: 20px;"><img src="https://picx.zhimg.com/v2-ec437c52c816038b072e536980d3a65f.jpg?source=8673f162" style="max-width:100%; border-radius: 8px;"></div><div class="main-wrap content-wrap">
 <div class="headline">
 
 <div class="img-place-holder"></div>
@@ -128,173 +122,61 @@
 
 
 <div class="question">
-<h2 class="question-title"></h2>
+<h2 class="question-title">历史上有哪些&quot;混进了奇怪的东西&quot;的故事？</h2>
 
 <div class="answer">
 
 <div class="meta">
-<img class="avatar" src="https://picx.zhimg.com/v2-c870e0c54239f83b560b5cd73243b9d0_l.jpg?source=8673f162">
-<span class="author">Aenya，</span><span class="bio">我又划着我的断桨出发了</span>
-<a href="https://www.zhihu.com/question/2070139987333493235/answer/2072868190804354815" class="originUrl" hidden>查看知乎原文</a>
+<img class="avatar" src="https://pic1.zhimg.com/v2-5d50179e969972b3d3413938f9593121_l.jpg?source=8673f162">
+<span class="author">永乐通宝，</span><span class="bio">白河夜船一个没有脱离低级趣味的人</span>
+<a href="https://www.zhihu.com/question/397637525/answer/2064719409760016136" class="originUrl" hidden>查看知乎原文</a>
 </div>
 
 <div class="content">
-<p>因为他是诺兰。</p>
-<hr>
-<p><strong><strong>1890-1952 强权即标准（4:3）</strong></strong></p>
-<p>1890 年，爱迪生（对，就是电灯泡这位）和他的助理迪克森，在构思电影摄影机好几年后，终于得到了合适的感光底片——柯达公司最新生产的 70 毫米赛璐珞胶卷，足以用来连续拍摄图像。</p>
-<p>迪克森在《活动电影摄影机、放映机和有声电影机的发展史》（<em>History of the Kinetograph, Kinetoscope, and Kinetophonograph</em>）中记录了完整的验证过程，在他们尝试过多种连续拍摄图像的方式后，意识到将长条状、轻薄、具有柔韧性的胶卷，绕在滚筒上滚动曝光才是最合适的摄影方式。</p>
-<p>于是他们将宽大的 70 毫米胶卷对半裁切，然后两边打上 3/16 英寸标准的连续孔洞，每次拍摄时通过齿轮拽着胶卷移动 4 格孔洞，让胶卷能连续移动——定格曝光——移动，达到每秒 46 帧的拍摄要求。</p>
-<figure><img class="content-image" src="https://pica.zhimg.com/v2-b7cce3cb92c057dbd6dca62ce0e61bd9_720w.jpg?source=8673f162" alt=""><figcaption>1894- 安娜贝拉的蝴蝶舞</figcaption></figure>
-<p>35mm 的胶片，去掉两侧的孔洞，中间就能预留 1 英寸足够的画面宽度。在英制加工标准下，4 格孔洞的高度是 0.75 英寸，因此拍摄的每张画面正好 1 × 0.75 英寸，比例就是极其规矩的 4:3（1.33:1）。</p>
-<p>这也接近于同时代的照片画幅（玻璃干板）的比例——3.25 × 4.25 英寸（1.31:1）或 6.5 × 8.5 英寸（1.31:1），因此完全契合使用需求。</p>
-<p>于是活动电影摄影机（Kinetograph）诞生了。爱迪生建造了巨大的黑玛丽摄影棚，拍摄了一系列动物表演、体育竞技、杂技和舞蹈的连续画面。</p>
-<figure><img class="content-image" src="https://pic1.zhimg.com/v2-a72e92a0cbd85a37732318a00de86f87_720w.jpg?source=8673f162" alt=""><figcaption>1893- 黑玛丽摄影棚</figcaption></figure>
-<p>然后应用在独特的投币放映机（Kinetoscope）上——观众投下硬币，凑近在窥视孔里观看电影画面。</p>
-<figure><img class="content-image" src="https://picx.zhimg.com/v2-310ba989fd67bc87a0b15731534eac0f_720w.jpg?source=8673f162" alt=""><figcaption>1894- 投币放映机</figcaption></figure>
-<p>1894 年，Kinetoscope 在巴黎展出后，受到启发的卢米埃尔兄弟开始着手考虑怎么将画面投射在大银幕上。有趣的是，卢米埃尔兄弟为了规避爱迪生的专利，将原来的 4 孔改为了 1 个圆孔，但却沿用了 35mm 胶片和 4:3 的画面比例。</p>
-<p>1895 年，卢米埃尔兄弟带来真正意义上的电影《工厂大门》等 10 部短片时，采用的正是 4:3 的比例。一年后，更加家喻户晓的《火车进站》，更是让电影比例的第一印象保留在了 4:3。</p>
-<p><a class="video-box" href="http://link.zhihu.com/?target=https%3A//www.zhihu.com/video/2072363594088460334" target="_blank"> <img class="content-image" src="https://picx.zhimg.com/v2-b3866f6cd1c0e1d74558ed9ef5637186_1440w.png?source=ccfced1a" alt=""> <span class="content"> <span class="title">1896- 火车进站<span class="z-ico-extern-gray"></span><span class="z-ico-extern-blue"></span></span> <span class="url"><span class="z-ico-video"></span>https://www.zhihu.com/video/2072363594088460334</span> </span> </a></p>
-<p>但随后紧接而来的电影制作，并不只有 4:3 一个比例。为了避开专利限制，光是美国就有多种不同规格的胶卷，以及各类接近 4:3 比例的其它尺寸。</p>
-<p>真正使 4:3 比例得以推广确认的，其实是爱迪生臭名昭著的 MPPC（爱迪生托拉斯）联盟。</p>
-<figure><img class="content-image" src="https://picx.zhimg.com/v2-1c97c8d89befa2e32cfb0125db1fb6c6_720w.jpg?source=8673f162" alt=""><figcaption>1908- 电影专利公司 MPPC</figcaption></figure>
-<p>1908 年，在逼迫卢米埃尔退出美国市场后，爱迪生联合行业，成立了电影专利公司 MPPC。通过垄断胶片、认证放映机、断供片源的方式，要求所有 MPPC 联盟内的制片厂、洗印厂和电影院，必须统一使用 35mm、4:3 的胶片格式。</p>
-<p>如果不愿意加入联盟，或者试图使用其他宽幅格式（如早期出现的 60mm 或 70mm 胶片），都会面临严厉的专利诉讼甚至遭到雇佣打手砸场。</p>
-<p>这使得整个美国市场被迫选择了 4:3 的电影画幅，并在次年倒逼试图进入美国市场的欧洲电影厂商全盘接纳。MPPC 的强制规定，让电影在初始阶段统一了全行业标准：4:3 的画幅（35mm 胶卷上定下了安全裁切区，宽 0.980 英寸，高 0.735 英寸，4:3 比例）。</p>
-<figure><img class="content-image" src="https://picx.zhimg.com/v2-52fe2747e87726aaf69df7c7d066aff2_720w.jpg?source=8673f162" alt=""><figcaption>1916- 银幕背后</figcaption></figure>
-<blockquote>为了躲避爱迪生的 MPPC，一群独立电影人一路向西，来到西海岸的好莱坞小镇。因为在这里，如果爱迪生的打手找上门，只需将机器一装，越过边境就能逃到墨西哥。<br>就像个黑色幽默一样，这群逃难者在好莱坞，建立起了华纳兄弟、派拉蒙、环球和福克斯等影业帝国。这些新的电影公司，又将继续定义接下来的电影规范。</blockquote>
-<p>即便爱迪生托拉斯在短短几年后就被美国高院以反垄断法解散，但业已成形的硬件基础设施，使得 4:3 成为电影画幅既定的标准。</p>
-<p>直到 1927 年电影开始有了音轨，混乱才重新出现。音轨通常被塞在了画面的旁边，每家电影公司的格式都不一样，甚至连光学声轨印在左边还是右边都有争议。音轨使得原本的画面缩小，变得更像一个正方形（1.19:1）——当然没人喜欢方形的画面。</p>
-<figure><img class="content-image" src="https://pic1.zhimg.com/v2-7b8fe442b22d3f0f36c8dcb9568e370b_720w.jpg?source=8673f162" alt=""><figcaption>1929- 敲诈</figcaption></figure>
-<p>混乱中，新的标准出现了。背靠米高梅（MGM）、派拉蒙、华纳等八大制片厂的美国电影艺术与科学学院（AMPAS），也就是颁布奥斯卡奖的学院，在 1932 年出面干预。</p>
-<blockquote>AMPAS，最早成立的目的是为了利于好莱坞调解劳资纠纷并抵制工会化，梅耶在传记中提到，奥斯卡金像奖也是一种控制创作的手段。有趣的是，后来奥斯卡才成为 AMPAS 最广为人知的业务。</blockquote>
-<figure><img class="content-image" src="https://picx.zhimg.com/v2-ab62e0f150638cc2e3100be37317203b_720w.jpg?source=8673f162" alt=""><figcaption>1936-AMPAS 第 8 届奥斯卡被抵制的学院派</figcaption></figure>
-<blockquote>1936 年，因为抗议 AMPAS 是资方控制的“御用工会”，众多演员编剧拒绝出席第八届奥斯卡颁奖典礼。</blockquote>
-<p>AMPAS 统一了音轨的规范，并在画面增加上下遮幅，切掉一部分画面高度，让电影画面变成了 1.37:1（学院比例）。电影工程协会 SMPE 快速将其纳入为标准，予以支持。</p>
-<figure><img class="content-image" src="https://picx.zhimg.com/v2-f31c21b7418897ce303a69121ad9a769_720w.jpg?source=8673f162" alt=""><figcaption>1939- 乱世佳人</figcaption></figure>
-<p>新标准对众多影院的改造成本要求极低——只需要在放映机前增加遮罩，就可以正常播放所有好莱坞新片，因此下游影院都乐于支持，得到迅速普及。</p>
-<p>很长一段时间里，1.37:1 的学院比例也被理解为 4:3（1.33:1）比例的一类。</p>
-<hr>
-<p><strong>1952-2007 留存下来的比例（2.39:1 和 1.85:1）</strong></p>
-<p>20 世纪 50 年代，电视出现了。</p>
-<p>电视自然而然直接沿用了电影 4:3 的比例。</p>
-<p>如果在家就能看 4:3 的画面，我为什么要去电影院呢？当时的大部分观众开始这么想。</p>
-<p>不这么想的只有好莱坞，起初他们还在嘲笑电视的内容质量，但随着电视的保有量激增至 5000 万台，美国电影的周均观影人次从 1946 年的 8500 万断崖式下跌至 4600 万，空荡荡的影院说明了一切。</p>
-<figure><img class="content-image" src="https://pica.zhimg.com/v2-9f24c3edddac33c57fc9d61dd00abcb3_720w.jpg?source=8673f162" alt=""><figcaption>1946- 观影人次变化</figcaption></figure>
-<blockquote>一位好莱坞黄金时代的高管如果看到这张图，大概会认为电影院已经死了，然而今天人们观看的电影数量却比以往任何时候都多——只是不在电影院里。</blockquote>
-<p>为了不被电视取代，电影需要呈现电视无法呈现的差异化内容。</p>
-<p>1952 年，一种新的技术 Cinerama 出现了——通过同时使用三台摄影机拍摄，然后三台放映机同时放映，实现超宽屏幕的视觉效果。电影一经上映便引起轰动，并在随后两年里场场爆满，票价居高不下。</p>
-<figure><img class="content-image" src="https://picx.zhimg.com/v2-a843e5e1d6f8bd9324e8b189ed405191_720w.jpg?source=8673f162" alt=""><figcaption>1952-Cinerama</figcaption></figure>
-<p>由于通过 3 张胶片拼接，Cinerama 影片的比例达到了极宽的 2.59:1。但受限于高昂的拍摄放映成本，以及复杂的影院改造，即使到了 2 年后，也仅仅只有 11 家影院能够播放 Cinerama。</p>
-<figure><img class="content-image" src="https://picx.zhimg.com/v2-3f1c809f94f6ba8384c84271fdba960e_720w.jpg?source=8673f162" alt=""><figcaption>1955- 新艺拉玛假期</figcaption></figure>
-<p>但好莱坞已经意识到电影和电视的差异化价值在哪里了。</p>
-<p>1953 年，20 世纪福克斯推出了新的 CinemaScope 宽银幕式电影《圣袍千秋》（The Robe）。</p>
-<p><a class="video-box" href="http://link.zhihu.com/?target=https%3A//www.zhihu.com/video/2072519930013132500" target="_blank"> <img class="content-image" src="https://pic1.zhimg.com/v2-ca67ef029fa93cdbda1c3e5958278cb7_1440w.jpg?source=ccfced1a" alt=""> <span class="content"> <span class="title">1953- 圣袍千秋<span class="z-ico-extern-gray"></span><span class="z-ico-extern-blue"></span></span> <span class="url"><span class="z-ico-video"></span>https://www.zhihu.com/video/2072519930013132500</span> </span> </a></p>
-<p>电影引入了变形镜头技术，可以在不改变原来 35mm 胶卷的情况下，让拍摄的画面宽度变为 2 倍。放映时，再使用反向的变形镜头，把画面拉伸为原来的两倍。无论从内容制作上，还是放映方式上，都和原来的电影没有太大差别。</p>
-<p>当放映厅的幕布缓缓向两侧拉开，展示出极其宽广的古罗马史诗场景时，全球成千上万的观众看到了崭新的宽银幕电影。这部电影在全球狂揽 3600 万美元票房，成为 1953 年的票房冠军。它不仅挽救了濒临破产的 20 世纪福克斯公司，也促使各大电影厂商全面转向宽银幕制作。</p>
-<p>此时的 CinemaScope 电影，为了多声道音轨而使用磁性声轨，通过缩小胶片两侧齿孔宽度，进一步扩大了画面宽度，最终的摄影画幅达到 0.937 英寸 × 0.735 英寸的画面（1.275:1），因此通过变形镜头放大 2 倍后画面的比例就是 2.55:1。</p>
-<figure><img class="content-image" src="https://picx.zhimg.com/v2-d63a2b13f7593e232e3db791d357f2ec_720w.jpg?source=8673f162" alt=""><figcaption>1954- 七对佳偶</figcaption></figure>
-<p>2.55:1 的比例没有持续太久，因为大部分的电影院根本没钱买磁性立体声的读取设备。影院要求福克斯提供光学声轨的拷贝版本。为了向市场妥协，他们只能把光学声轨重新加了回来。</p>
-<p>胶片中同时有了磁性声轨和光学音轨，于是画面比例又得缩小一点，变成了 1.175:1。放大两倍后，就变成了 2.35:1。</p>
-<figure><img class="content-image" src="https://picx.zhimg.com/v2-e575b389960ef72f60d5d223f8101585_720w.jpg?source=8673f162" alt=""><figcaption>未识别的电影</figcaption></figure>
-<p>当然，更切实际的其实是，更多的影院要求仅有单光学音轨的影片以支持老旧设备。于是福克斯也提供仅有单光学音轨的传统格式，不过把比例同样限制在了 2.35:1。</p>
-<figure><img class="content-image" src="https://picx.zhimg.com/v2-ea2605eafb9b2a134f229604bca7197a_720w.jpg?source=8673f162" alt=""><figcaption>1957- 桂河大桥</figcaption></figure>
-<blockquote>纯光学音轨拷贝与磁光双轨拷贝，实际的画面尺寸是完全一样的。福克斯是通过减小孔洞宽度来放置磁性声轨，因此实际上不占用原来的画幅空间。</blockquote>
-<p>同时期，在福克斯的引领下，不同的电影公司涌现出了各类不同的宽银幕。</p>
-<p>有为了追求更高分辨率，使用 Todd-AO 系统在 65mm 胶片拍摄的 2.20：1 比例：《音乐之声》（1956）、<em>《环游世界八十天</em>》（1956）、《南太平洋》（1958）。</p>
-<figure><img class="content-image" src="https://picx.zhimg.com/v2-215557b8190b34529d6e743b27d6cce6_720w.jpg?source=8673f162" alt=""><figcaption>1955- 俄克拉荷马</figcaption></figure>
-<blockquote>Todd-AO 形成了一个 70mm 的行业标准：拍摄时使用 65mm 的胶片，在放映时增加音轨印制在 70mm 的胶片上。<br>但此时 70mm 胶片上的比例并不是 2.20:1。在放映机上放置遮幅，由于遮幅的宽高是 48.56 × 22.1mm，所以实际电影的比例才是 2.20:1。<br>胶片中的曲面是为了校正投射到曲面银幕上的形变。</blockquote>
-<p>有追求极致宽银幕的，使用 Ultra Panavision 70 技术，在 70mm 胶片上利用变形镜头，实现的 2.76：1 比例，比如《宾虚》（1959）。</p>
-<figure><img class="content-image" src="https://pic1.zhimg.com/v2-45c42062b7d16a70821ee9ba7ca91c44_720w.jpg?source=8673f162" alt=""><figcaption>1959- 宾虚</figcaption></figure>
-<blockquote>Ultra Panavision 70 技术实际上和 Todd-AO 的拍摄、放映底片是完全相同的。<br>只不过在拍摄和放映时，使用 1.25 倍的变形镜头。<br>这样，原来 2.20x1.25 就变为了 2.75。</blockquote>
-<p>当然，每次行业变革，都有想逃课的玩家。</p>
-<p>不使用变形镜头，不用 70mm 的胶片，还是按原来 35mm4:3 的方式拍摄，然后放映时直接遮挡上下的画面，不也能看起来像宽银幕吗？</p>
-<p>这就是廉价遮幅。</p>
-<p>为了避免画面过于模糊，通常廉价遮幅不会裁切的特别多。欧洲的导演偏爱 1.66:1 的比例，比如库布里克的《洛丽塔》（1962）；美国导演则偏爱 1.85:1 的比例，比如希区柯克《惊魂记》（1960）。遮幅的易用性，使得又衍生出了 1.75:1、2:1、2.5:1 等更多比例。</p>
-<figure><img class="content-image" src="https://picx.zhimg.com/v2-54c3b4801be052a0bf1600e2106cd543_720w.jpg?source=8673f162" alt=""><figcaption>放映遮幅</figcaption></figure>
-<blockquote>廉价遮幅为未来的 Open Matte 格式，以及 IMAX DMR 埋下了伏笔。</blockquote>
-<p>等到了 1960 年代，实际上真正的画幅主流，只剩下 2.35:1 和 1.85:1 了。</p>
-<p>这两个比例完美的适配了早已广泛使用几十年的 35mm 胶片，因此也最容易在下游的影院中得到推广和应用。</p>
-<p>1970 年底，美国电影电视工程师协会（SMPTE）颁布了新的放映标准，为了解决电影剪辑时拼接胶水溢出带来的闪光瑕疵，要求影院放映机的遮幅必须稍微再小一点，切掉画面上下约 0.38 毫米的边缘，所以原来 2.35：1 的放映画面的高度又被轻微缩减，变成了 2.39:1。</p>
-<p>同时期，解决了变形镜头畸变的 Panavision 正在垄断拍摄市场。Panavision 顺应了 SMPTE 的规范，将新设备摄影机取景器上，刻上了 2.39:1 的安全框，推动了该比例的普及。</p>
-<p>于是，宽银幕时代的最终定格在【2.39:1】和【1.85:1】两个比例上。</p>
-<figure><img class="content-image" src="https://picx.zhimg.com/v2-2d07fcec842ab09bb7fefdcd3d1f929c_720w.jpg?source=8673f162" alt=""><figcaption>1982-Super35</figcaption></figure>
-<blockquote>1980 年后，由于变形镜头体积庞大，使用不易，于是 Super35 格式开始流行起来。<br>Super35 格式就是：拍摄时在 35mm 胶片上占用音轨，提供了更完整的拍摄画幅，然后在后期洗印时再裁切出所需画面，附上音轨，最大程度的保证画面清晰度。这么做，甚至通过遮幅实现 2.39:1 也能被市场所接受，因此快速成为行业主流。<br>害，果然简单可依赖才能活下来。</blockquote>
-<hr>
-<p><strong>2007- 不算远的未来（1.43:1 和 1.90:1）</strong></p>
-<blockquote>我们正在步入一个银幕逐渐消失的时代。</blockquote>
-<p>还记得 Cinerama 吗，那个通过三台摄影机同时拍摄，三台放映机同时放映而空前成功的大银幕方案？</p>
-<p>1967 年蒙特利尔世博会上，加拿大的三位电影人同样尝试制作了多放映机系统（甚至使用了 5 块屏幕）。他们从这个方案灾难性的复杂度（多设备同步、画面拼接、设备组合等）里，意识到傻子才会觉得 Cinerama 能真正推广开来。</p>
-<figure><img class="content-image" src="https://pic1.zhimg.com/v2-f4641e391855bbc53f64cbf247845b4f_720w.jpg?source=8673f162" alt=""><figcaption>1967-In the Labyrinth</figcaption></figure>
-<p>于是在同年 9 月，他们改变思路，只想造出一台摄影机、一个放映机系统，就能放映比当时任何电影都大得多的画面——也就是 IMAX（Image Maximum），最大的图像。</p>
-<p>在现有技术下，如何实现最大的画面呢？</p>
-<p>当时的 35mm 和 70mm 胶片在放映机里是竖着走片播放的，这使得胶片的宽度最大也不能超过 70mm。他们决定直接用 70mm 胶片横着走片，这样胶片的高度就有了 70mm（去除孔高后画面高度为 52.63mm），宽度则可以完全不受限制。</p>
-<p>由于 1960 年代能制作最高质量、最大口径的放映镜头，只到直径 88mm。为了最大化的利用镜头，宽度自然而然的靠近</p>
-<p><img class="content-image" src="https://www.zhihu.com/equation?tex=%24%24+%5Csqrt%7B88%5E2+-+52.6%5E2%7D+%5Capprox+70.5%5Ctext%7B+%7D%24%24" alt=""></p>
-<p>mm，也就是 15 齿，71.25mm，扣除分割线后达到 70.41mm。</p>
-<p>这样，画面的宽高比例约为 1.34:1，更接近正方形。</p>
-<figure><img class="content-image" src="https://pic1.zhimg.com/v2-0f7858347acd36fa4d1bdf28a6509888_720w.jpg?source=8673f162" alt=""><figcaption>1990- 蓝色星球</figcaption></figure>
-<p>在放映时，为了遮挡胶片画面分割线，以及减少轻微抖动，片门遮幅的宽高定为 69.6 x 48.5mm，最终看到的画面比例就变为了 1.43:1。</p>
-<p>这可以达到原来 35mm 胶片带来画面的 10 倍以上，不仅能填满水平的视野，也完全包裹了上下余光。</p>
-<figure><img class="content-image" src="https://pic1.zhimg.com/v2-6c39f4071f5429744459468f41173385_720w.jpg?source=8673f162" alt=""><figcaption>1990-IMAX 胶片比较</figcaption></figure>
-<blockquote>胶片时代，胶片是由不规则的卤化银颗粒组成的，35mm 胶片等效的分辨率约在 2-4k，而 70mm 的胶片能够达到 6-8k。<br>而 IMAX 15/70 胶片的方式，拍摄的画面效果相当于 12-18K 分辨率。</blockquote>
-<p>尽管作为最高分辨率，最大画幅的存在，但 IMAX 的处境和 Cinerama 依旧没什么差别——胶片 IMAX 的摄影机极重，拍摄并不方便，建造一个 IMAX 影院的成本也极高。</p>
-<p>因此 IMAX 根本没有得到推广。</p>
-<p>在诞生后的二十年间，IMAX 只能靠着向科技馆、展览厅出售昂贵的设备、进行设备维保，并提供他们自己拍摄的科教短片（通常只有 40 分钟）来勉强维系生存。</p>
-<p>在 2002 年时，全球大约只有了 200 家 IMAX 影院，超过半数都位于科技馆、博物馆等非商业院线。播放的主要有两类电影，一类是 IMAX 自己拍摄的影片，比如联合 NASA 拍摄著名的《国际空间站 3D》、以及《霸王龙：重返白垩纪》这样的短片；另一类就是独立纪录片导演拍摄的画面， 比如《珠穆朗玛峰》。</p>
-<figure><img class="content-image" src="https://pic1.zhimg.com/v2-a3a6b4ac49dc27bc0099c810813abf14_720w.jpg?source=8673f162" alt=""><figcaption>1998- 珠穆朗玛峰</figcaption></figure>
-<blockquote>这部电影在没有主流院线排片的情况下，靠着全球各地科技馆常年放映，拿下了 1.5 亿美元票房的奇迹。</blockquote>
-<p>IMAX 在这个时候推出了 DMR 技术（Digital Media Remastering 数字原底翻版技术），将原来好莱坞 35mm 胶片拍摄的普通电影底片，用极高的分辨率扫描成数字文件，然后通过算法降噪、锐化、色彩增强，重新印制在巨大的 15/70 IMAX 胶片上。</p>
-<figure><img class="content-image" src="https://picx.zhimg.com/v2-420dc1f996c5981aaee58e7fff3f977d_720w.jpg?source=8673f162" alt=""><figcaption>2002~2007-IMAX DMR 列表</figcaption></figure>
-<p>这使得 IMAX 得以同步上映院线电影，并通过画质增强的沉浸播放效果，为 IMAX 影院带来了新受众。</p>
-<p>借此，IMAX 形成了一个稳定但不爆发的生态。</p>
-<p>改变发生在 2008 年。</p>
-<p>就像奥本海默中所说的：<strong>在真正使用它之前，人们无法理解它的威力。</strong></p>
-<p>这一年，诺兰使用 IMAX 胶片拍摄了《蝙蝠侠·黑暗骑士》28 分钟的动作场面。银幕从 2.39:1 缓缓打开为 1.43:1 时，就像 1953 年的那次一样，再一次重塑了观影体验。</p>
-<p><a class="video-box" href="http://link.zhihu.com/?target=https%3A//www.zhihu.com/video/2072838375699117118" target="_blank"> <img class="content-image" src="https://picx.zhimg.com/v2-a02071a9eb57ac8f765ffea5fa73b0e1_1440w.png?source=ccfced1a" alt=""> <span class="content"> <span class="title">2008- 蝙蝠侠·黑暗骑士<span class="z-ico-extern-gray"></span><span class="z-ico-extern-blue"></span></span> <span class="url"><span class="z-ico-video"></span>https://www.zhihu.com/video/2072838375699117118</span> </span> </a></p>
-<p>黑暗骑士在全球获得了超过 10 亿美元的票房。</p>
-<p>仅在上线前 7 周，全球在映的 142 块 IMAX 银幕就创造了 5500 万美元票房。30 分钟的 IMAX 原生画面创造出“事件级观影”，让观众愿意为更贵的 IMAX 的影票提前几周预定座位，付出极高的溢价。</p>
-<p>这几乎是以一己之力证明了 IMAX 的商业价值。</p>
-<p>痴迷于 IMAX 胶片的诺兰，继续拍摄了包含 72 分钟 IMAX 画面的《蝙蝠侠·黑暗骑士崛起》，66 分钟的《星际穿越》，79 分钟的《敦刻尔克》，75 分钟的《信条》，70 分钟的《奥本海默》，直到<strong>全片都使用 IMAX 胶片拍摄的《奥德赛》</strong>。</p>
-<p>猫女转身闪避时：</p>
-<p><a class="video-box" href="http://link.zhihu.com/?target=https%3A//www.zhihu.com/video/2072837787297042701" target="_blank"> <img class="content-image" src="https://pic1.zhimg.com/v2-ec4f57802978a99e4eae0a9309095f8c_1440w.jpg?source=ccfced1a" alt=""> <span class="content"> <span class="title">2012- 蝙蝠侠·黑暗骑士崛起<span class="z-ico-extern-gray"></span><span class="z-ico-extern-blue"></span></span> <span class="url"><span class="z-ico-video"></span>https://www.zhihu.com/video/2072837787297042701</span> </span> </a></p>
-<p>宇宙的宏大开始展示时：</p>
-<p><a class="video-box" href="http://link.zhihu.com/?target=https%3A//www.zhihu.com/video/2072840622013260624" target="_blank"> <img class="content-image" src="https://pic1.zhimg.com/v2-7059bc1bd50389d88fcb69c145945437_1440w.jpg?source=ccfced1a" alt=""> <span class="content"> <span class="title">2014- 星际穿越<span class="z-ico-extern-gray"></span><span class="z-ico-extern-blue"></span></span> <span class="url"><span class="z-ico-video"></span>https://www.zhihu.com/video/2072840622013260624</span> </span> </a></p>
-<p>核爆填满每一度视野时：</p>
-<p><a class="video-box" href="http://link.zhihu.com/?target=https%3A//www.zhihu.com/video/2072841744379540121" target="_blank"> <img class="content-image" src="https://picx.zhimg.com/v2-6876bdd8a5826c124ca731ebdc1e3862_1440w.jpg?source=ccfced1a" alt=""> <span class="content"> <span class="title">2023- 奥本海默<span class="z-ico-extern-gray"></span><span class="z-ico-extern-blue"></span></span> <span class="url"><span class="z-ico-video"></span>https://www.zhihu.com/video/2072841744379540121</span> </span> </a></p>
-<p>诺兰在一次又一次重塑 IMAX 的影响力，也因此使得 1.43:1 的画幅，不断焕发新的吸引力。</p>
-<figure><img class="content-image" src="https://pic1.zhimg.com/v2-c9084fd4b9bcc350bb605ed48f09b41e_720w.jpg?source=8673f162" alt=""><figcaption>1570 胶片放映机</figcaption></figure>
-<p>在 2008 年底，IMAX 推出了数字系统。由于全球影院的数字投影机都遵循了 DCI 标准规范，原生的分辨率在 4096 × 2160（4K）和 2048 × 1080（2K），数字 IMAX 为了最大程度展示画面，于是保留了这个真实物理尺寸 4096/2160=1.896，业界四舍五入为 1.90:1 的画面比例。</p>
-<p>数字系统帮助大部分影院快速升级为 IMAX 影院。</p>
-<p>从 08 年的 351 家，激增近 5 倍到达如今的 1829 家，IMAX 数字 1.90:1 的比例也成为一种大银幕的主流。</p>
-<blockquote>IMAX 同时通过与摄影机厂商合作，对摄影机进行认证，这类的摄影机分辨率远低于 IMAX 胶片的 18K，但也使得 IMAX 内容制作变得更加容易，得以推广。<br>复联 3、复联 4 就是两部直接使用数字 IMAX 摄影机拍摄的影片。</blockquote>
-<p>2014 年，IMAX 继续推出了 IMAX GT 双机激光放映系统（IMAX GT Laser），分辨率 4K（4096 × 2160），这使得数字放映机也能再现 IMAX 1.43:1 的满幅巨幕。到了 18 年，IMAX 继续认证了 ARRI 的 ALEXA LF 摄影机，分辨率 4K（4448 × 3096），支持了 1.43:1 比例的数字拍摄。</p>
-<hr>
-<p>在我刚开始看电影时，还在用着 19 寸的电脑显示屏，从电影天堂上下载那些“请在 24 小时内删除”的 1080P 电影。我并没有那么在意画幅的比例，也不在乎屏幕的尺寸。在乎的只是电影本身是否真的触动到自己。</p>
-<p>后来我进入 XR 行业，我也常以为书、影、音比起一个单纯的头戴显示器，更接近于虚拟现实。</p>
-<p>但诺兰让我不得不承认，更好的光影表现能够带来更深刻的沉浸叙事。</p>
-<p>从迪克森的暗箱窥视到卢米埃尔兄弟的白幕投影，从横向拉宽的 CinemaScope 到向上下包裹的 IMAX，电影自始至终追求的从来不是某个特定的比例，不是窄银幕或者宽银幕，而是如何一步步消除现实与虚拟的边界。</p>
-<p>未来还会有全景视频、体积视频，技术发展会不断地探寻沉浸感的极限。当然最重要的是，未来，还会有新的诺兰，将我们真正带入更为沉浸的叙事体验中。</p>
+<p>中美乒乓外交的起因——一个美国嬉皮士在日本比赛时混进了根正苗红的中国代表队大巴。</p>
+<figure><img class="content-image" src="https://pica.zhimg.com/v2-529de3a4e257daaaf5c45659383e589b_720w.jpg?source=8673f162" alt=""><figcaption>19 岁的美国乒乓运动员 Glenn Cowan 在上海，1971</figcaption></figure>
+<p>这场发生在 1971 年 4 月 4 日——第 31 届乒乓球世锦赛期间的蹭车事件，在后来双方当事人的回忆中有不小的出入。</p>
+<p>根据庄则栋回忆，Glenn Cowan 是在去比赛馆时，错过了美国队的包车，于是“死皮赖脸”上了敌对国家中国队的大巴，大巴上的中国运动员对此都很诧异，一路上都以动物园里看猩猩的目光瞧着这位美国人，Glenn Cowan 则坐在最靠近车前门的座位上装死不吭声，直到后半段路程，庄则栋才鼓起勇气向 Glenn Cowan 搭讪，打破了沉默的尴尬。</p>
+<blockquote>从我们下榻的酒店到比赛馆总共才 15 分钟，前 10 分钟没有人理那个美国运动员，他也十分尴尬。我过去同他打招呼，而且还送礼物给他，他简直是受宠若惊。他那张脸笑得那个灿烂劲儿，直到现在我都记得特清楚。他对我说，我认识你，你是世界冠军庄则栋。我想在这之前，他肯定看过我的比赛。——2009 年庄则栋在采访中的回忆</blockquote>
+<p>然而根据 Glenn Cowan 回忆，当时自己是在场馆训练完，找车回酒店时，看到有中国人向他挥手（他称之前在训练时就和中国运动员有过对练），然后他就欣然“受邀”上了中国队的大巴，在车上也是他主动找中国运动员交流的。</p>
+<p>但不管过程如何，到临下车时，庄则栋与 Glenn Cowan 已经处得跟好哥们似的（Cowan 是犹太人，庄则栋的嫡母也是犹太富商的养女）。</p>
+<p>俩人下车后亲切互动的场面被日本记者拍了下来，在第二天成了日本各大新闻的头条，各种猜测纷至沓来。</p>
+<figure><img class="content-image" src="https://pic1.zhimg.com/v2-b9a7368ef52f2f8b32881c6f919c127a_720w.jpg?source=8673f162" alt=""></figure>
+<blockquote>“那时中国乒乓球队是各媒体追踪的对象，许多记者已等候在那里。车停稳后，记者们蜂拥而上。然而，让他们大为惊讶的是，一名美国运动员竟然从中国乒乓球队的专车上走了下来，而且手里还拿着一块杭州织锦。记者们似乎意识到了什么，手拿相机冲着我与科恩就是一通猛照……”</blockquote>
+<figure><img class="content-image" src="https://picx.zhimg.com/v2-ff507441f8779ed2de7fb3a7ee545b9b_720w.jpg?source=8673f162" alt=""><figcaption>Glenn Cowan 向记者展示庄则栋送给他的印有黄山风景的织锦</figcaption></figure>
+<blockquote>“我原以为事情到此就告一段落了，但没想到，科恩还会回赠礼物给我。第二天，他准备了一件上面别有美国乒协纪念章的运动衫（Cowan 则回忆，他回赠的是一件印有披头士名曲：“LET IT BE”字眼，寓意和平的 T 恤），在我去比赛馆必经的路上等我。见到我后，他一下就把我给抱住了……结果记者们又是一通猛照。次日的日本各大报纸又刊登了相关的报道和图片。”</blockquote>
+<p>消息传回国内后，庄则栋非但没有因为违反纪律受到处罚，还受到教员赞许——“这个庄则栋，不但球打的好，还会办外交，此人有点政治头脑。”</p>
+<p>事隔多年后，在外交部工作多年的熊向晖还对庄则栋说：“小庄，你这件事办到了毛主席心坎儿里去了。”</p>
+<p>当时的中国正同时与美苏两大超级大国交恶，深陷越战泥潭的美国也有意向中国抛出橄榄枝。</p>
+<p>其后，美国乒乓球队领队以此事为契机，试探性地向中国代表团提出建议：“你们曾经邀请过我们美国北部的加拿大乒乓球队和南部的墨西哥乒乓球队访问过中国，这次能否能邀请美国队访问中国？”</p>
+<p>中国乒乓球代表团向外交部通报，外交部一开始的态度是拒绝的，最后在教员的拍板下才通过，正式邀请美国乒乓球队访华。</p>
+<p>于是名古屋的世锦赛赛事一结束，美国乒乓球队直接就从日本取道香港，在 4 月 10 日踏进了中国大陆。</p>
+<p>“蹭车事件”发生后的第十天，1971 年 4 月 14 日，周总理在人民大会堂接见了美国乒乓球队。</p>
+<figure><img class="content-image" src="https://picx.zhimg.com/v2-82021a2cfc63dec076aa77c383bb9177_720w.jpg?source=8673f162" alt=""></figure>
+<figure><img class="content-image" src="https://picx.zhimg.com/v2-49d45019b276b624b667af68380b629d_720w.jpg?source=8673f162" alt=""></figure>
+<figure><img class="content-image" src="https://pic1.zhimg.com/v2-4af7500a1b4afa60df5f897ccbac7853_720w.jpg?source=8673f162" alt=""><figcaption>Cowan 身上穿的应该就是他送庄则栋的同款 T 恤（他买了两件，自己留了一件）</figcaption></figure>
+<p>同年 7 月，美国总统安全顾问基辛格秘密访华，次年 2 月，美国总统尼克松访华，4 月，中国乒乓球代表团访美（庄则栋担任团长），实现小球推动大球的壮举。</p>
+<figure><img class="content-image" src="https://pic1.zhimg.com/v2-b15a62a2584d4113eed4db6d0d70d00d_720w.jpg?source=8673f162" alt=""><figcaption>热情好客的底特律人民欢迎中国乒乓球代表团</figcaption></figure>
 </div>
 </div>
 
 
-<div class="view-more"><a href="https://www.zhihu.com/question/2070139987333493235">查看知乎讨论<span class="js-question-holder"></span></a></div>
+<div class="view-more"><a href="https://www.zhihu.com/question/397637525">查看知乎讨论<span class="js-question-holder"></span></a></div>
 
 </div>
 
 
 </div>
 </div><script type=“text/javascript”>window.daily=true</script>]]></content:encoded>
-                <guid isPermaLink="true">http://daily.zhihu.com/story/9794409</guid>
-                <pubDate>Thu, 03 Dec 2026 19:14:08 GMT</pubDate>
+                <guid isPermaLink="true">http://daily.zhihu.com/story/9794433</guid>
+                <pubDate>Fri, 04 Dec 2026 12:33:52 GMT</pubDate>
             </item>
             
             <item>
-                <title>哪个科的植物贡献了人类最多的食物？</title>
-                <link>http://daily.zhihu.com/story/9794411</link>
-                <description>小星有鬼，自然博物写作者，在鸟兽草木间寻找诗意与真相。 查看知乎原文 其实这个问题更有意思的点是，谁是亚军？毕竟冠军肯定无可争议的属于禾本科！但是亚军是谁多少还是有悬念的。 先来看看冠军是个什么水平： 禾本科谷物（粮食）的年总产量约为 27 亿至 28 亿吨 具体情况如下： 排名作物名称年产量范围 (亿吨)主要用途 1 玉米 11.5 - 12.0 饲料、工业加工、口粮 2 小麦 7.6 - 7.…</description>
-                <content:encoded><![CDATA[<div class="main-img" style="margin-bottom: 20px;"><img src="https://pica.zhimg.com/v2-8f4da4265057cd439ec4ddb5e9fa1b22.jpg?source=8673f162" style="max-width:100%; border-radius: 8px;"></div><div class="main-wrap content-wrap">
+                <title>为什么古人相信水银、明矾、硫磺等物质可以炼出长生不老药？</title>
+                <link>http://daily.zhihu.com/story/9794434</link>
+                <description>略懂皮毛，可喜！可喜！病日新兮医亦日进；可惧！可惧！医日新兮病亦日进。只依靠ai是不可能有我这么抽象的——ai，我最器重的文字秘书 查看知乎原文 因为在古人的眼睛里，这些东西其实一点也不像我们今天印象中的“普通毒物”。 假如暂时忘掉元素周期表、化学键、重金属毒理学，只允许使用肉眼、火炉、坩埚以及一代代炼丹家积累下来的操作经验，你会发现他们面对的是一批性质极其古怪的物质：草木会枯，会腐，投入火中很快…</description>
+                <content:encoded><![CDATA[<div class="main-img" style="margin-bottom: 20px;"><img src="https://pica.zhimg.com/v2-5662d8c35242a922063198bff1815232.jpg?source=8673f162" style="max-width:100%; border-radius: 8px;"></div><div class="main-wrap content-wrap">
 <div class="headline">
 
 <div class="img-place-holder"></div>
@@ -314,505 +196,274 @@
 <div class="answer">
 
 <div class="meta">
-<img class="avatar" src="https://picx.zhimg.com/v2-7578cfafa2a8455ac6876b43ef62c0c5_l.jpg?source=8673f162">
-<span class="author">小星有鬼，</span><span class="bio">自然博物写作者，在鸟兽草木间寻找诗意与真相。</span>
-<a href="https://www.zhihu.com/question/284127430/answer/1954457941789902409" class="originUrl" hidden>查看知乎原文</a>
+<img class="avatar" src="https://picx.zhimg.com/v2-a7ab005cb41e0b4b066803fa93001bfa_l.jpg?source=8673f162">
+<span class="author">略懂皮毛，</span><span class="bio">可喜！可喜！病日新兮医亦日进；可惧！可惧！医日新兮病亦日进。只依靠ai是不可能有我这么抽象的——ai，我最器重的文字秘书</span>
+<a href="https://www.zhihu.com/question/314302015/answer/2075375268601000489" class="originUrl" hidden>查看知乎原文</a>
 </div>
 
 <div class="content">
-<p><strong>其实这个问题更有意思的点是，谁是亚军</strong>？<strong>毕竟冠军肯定无可争议的属于禾本科！</strong>但是亚军是谁多少还是有悬念的。</p>
-<figure><img class="content-image" src="https://pica.zhimg.com/v2-b87d30660e95d4ef6ddbedefa0479050_720w.jpg?source=8673f162" alt=""></figure>
+<p>因为在古人的眼睛里，这些东西其实一点也不像我们今天印象中的“普通毒物”。</p>
+<p>假如暂时忘掉元素周期表、化学键、重金属毒理学，只允许使用肉眼、火炉、坩埚以及一代代炼丹家积累下来的操作经验，你会发现他们面对的是一批性质极其古怪的物质：草木会枯，会腐，投入火中很快化为灰烬；金石却可以埋藏多年而不坏，黄金反复加热依旧灿然如故；尤其是鲜红坚硬的丹砂，经过烧炼竟然可以得到银白、闪亮、能够流动的水银，而水银经过进一步处理，又能重新得到红色物质。</p>
+<p>对于不知道原子和分子为何物的人来说，这种现象当然很容易被理解为：<strong>这里面或许藏着某种“变化而不亡”的秘密。</strong></p>
+<p>这种推理并不是后人替炼丹家脑补出来的。《抱朴子·金丹》里，葛洪自己已经说得相当直白：</p>
+<blockquote>“夫金丹之为物，烧之愈久，变化愈妙。黄金入火，百炼不消，埋之，毕天不朽。服此二物，炼人身体，故能令人不老不死。此盖假求于外物以自坚固。”</blockquote>
+<p>这里最重要的一句其实是<strong>“假求于外物以自坚固”</strong>。</p>
+<p>葛洪的意思非常明确：黄金为什么值得服食？因为它自己“不朽”。既然一种物质在火中反复煅炼而不消失，长期埋藏又不腐败，那么它身上显然具有普通草木没有的“坚固”性质；把这种经过炼制的物质摄入人体，人的身体也许就能分享到这种坚固。</p>
+<p>今天看当然完全不是这么回事，但这套推论在当时并非毫无来由。葛洪甚至继续举例，说铜青涂在脚上能够使皮肉在水中不易腐坏，既然外物能够改变肉体状态，那么金丹进入体内，作用岂不是应该更加深刻。</p>
+<p>原文可以直接核对：</p>
+<p><a class=" wrap external" href="http://link.zhihu.com/?target=https%3A//ctext.org/baopuzi/jin-dan/zhs%3Futm_source%3Dchatgpt.com" target="_blank" rel="nofollow noreferrer">《抱朴子·内篇·金丹》（中国哲学书电子化计划）</a></p>
+<p>更加让炼丹家着迷的，是丹砂与水银。</p>
+<p>葛洪紧接着写：</p>
+<blockquote>“凡草木烧之即烬，而丹砂烧之成水银，积变又还成丹砂，其去凡草木亦远矣。故能令人长生。”</blockquote>
+<p>这句话简直把整个思路摊在桌面上了。</p>
+<p><strong>普通草木一烧就完了，丹砂却可以发生剧烈变化，而且在他们看来还能“还”。既然它自己能够经历这种变化而不归于毁灭，那么它当然比普通草木更接近所谓长生之物。</strong></p>
+<p>而且其中相当一部分实验观察确实是真实的。</p>
+<p>丹砂的主要成分是硫化汞 HgS。通过焙烧、还原等方法，确实可以从丹砂中得到金属汞。比如在铁参与的条件下，可以发生：</p>
+<p>[ HgS+Fe -&gt; FeS+Hg ]</p>
+<p>在其他条件下，硫化汞焙烧也能够释放汞，产生的汞蒸气冷凝以后就是银白色液态水银。现代科学史研究已经通过实验复原古代配方，证明古代文献记载的若干提汞方法在化学上完全可以工作。</p>
+<p><a class=" wrap external" href="http://link.zhihu.com/?target=https%3A//pmc.ncbi.nlm.nih.gov/articles/PMC9214491/%3Futm_source%3Dchatgpt.com" target="_blank" rel="nofollow noreferrer">现代实验复原：Exploring the Ancient Chemistry of Mercury（PNAS/PMC 全文）</a></p>
+<p>至于古书所谓“积变又还成丹砂”，没有必要把它简单画成一条教科书式的“HgS→Hg→HgS”可逆反应，因为不同丹法的实际反应条件并不完全相同，古代文献对“丹”“砂”“汞”的物相辨认也远没有现代化学精确。不过大的实验事实没有问题：<strong>炼丹家确实反复观察到了红色矿物、银白液态金属、黑色或红色硫化物以及各种挥发、凝结、升华现象。</strong></p>
+<p>换成一个现代人熟悉的场景，大概就容易理解了。</p>
+<p>你从山里挖出一块鲜红的石头，放进炉子以后，这块石头“消失”了，器皿另一端却出现一颗颗银亮的小液珠；这些液珠明明像金属，却不像铜铁那样坚硬，而是能够滚动、分散、合并；它还能钻进金、银、铜等金属形成汞齐。再拿去和别的矿物、硫黄处理，颜色和形态又发生剧烈变化。</p>
+<p>如果你不知道元素守恒，不知道这些东西只是汞元素在不同化学状态之间转换，你很容易得出一个看似合理的判断：</p>
+<p><strong>丹砂和水银不是普通的“死物”，它们拥有一种异常强大的转化能力。</strong></p>
+<p>而“长生”在炼丹家的世界观里，本来就意味着肉体发生一次根本性的转化。</p>
 <hr>
-<p>先来看看冠军是个什么水平：</p>
-<p><strong>禾本科谷物（粮食）的年总产量约为 27 亿至 28 亿吨</strong></p>
-<p>具体情况如下：</p>
-<table>
-<tbody>
-<tr><th>排名</th><th>作物名称</th><th>年产量范围 (亿吨)</th><th>主要用途</th></tr>
-<tr>
-<td>1</td>
-<td>玉米</td>
-<td>11.5 - 12.0</td>
-<td>饲料、工业加工、口粮</td>
-</tr>
-<tr>
-<td>2</td>
-<td>小麦</td>
-<td>7.6 - 7.8</td>
-<td>口粮（面包、面条等面食）</td>
-</tr>
-<tr>
-<td>3</td>
-<td>水稻</td>
-<td>5.0 - 5.2</td>
-<td>口粮（米饭）</td>
-</tr>
-<tr>
-<td>4</td>
-<td>大麦</td>
-<td>1.5 - 1.6</td>
-<td>酿造啤酒、动物饲料</td>
-</tr>
-<tr>
-<td>5</td>
-<td>高粱</td>
-<td>0.6 - 0.65</td>
-<td>口粮（区域性）、饲料</td>
-</tr>
-<tr>
-<td>6</td>
-<td>小米</td>
-<td>0.3 - 0.32</td>
-<td>口粮（干旱地区）</td>
-</tr>
-<tr>
-<td>7</td>
-<td>燕麦</td>
-<td>0.25 - 0.26</td>
-<td>健康食品、动物饲料</td>
-</tr>
-<tr>
-<td>8</td>
-<td>其他杂粮</td>
-<td>~0.2</td>
-<td>多种用途</td>
-</tr>
-<tr>
-<td>9</td>
-<td>黑麦</td>
-<td>0.12 - 0.13</td>
-<td>黑面包、饲料</td>
-</tr>
-<tr>
-<td>-</td>
-<td>谷物总产量</td>
-<td>~27.5 - 28.5</td>
-<td> </td>
-</tr>
-</tbody>
-</table>
-<blockquote>数据来源：基于 FAO 等机构近年数据估算，后文同</blockquote>
-<p><strong>单单是三大主粮都已经达到了惊人的 25 亿吨了。</strong>不过数据中也有个问题，很多谷物其实并不是直接进了人类嘴巴，比如玉米有 60% - 65%其实是做了动物饲料，15% - 20%被工业加工成淀粉、甜味剂（果葡糖浆）、生物乙醇等。考虑到当饲料实际上也是为人类食物做贡献，工业加工中很大一部分也是制作食品，我们就不剔除了。其他的大麦和燕麦、黑麦等量都比较小，剔除饲料与否影响就更不大了。</p>
-<p>上述的表格中的产量指的是谷物的可食用部分，也就是籽粒的重量，因此并没有体现禾本科中的一个<strong>bug 物种</strong>，<strong>那就是甘蔗！</strong></p>
-<figure><img class="content-image" src="https://pica.zhimg.com/v2-398d883e3607c94fe8900586bd02e929_720w.jpg?source=8673f162" alt=""></figure>
-<p>实际上全球每年的甘蔗产量高达<strong>20 亿吨</strong>左右。不过考虑到甘蔗这个产量是它的茎秆，实际上最终人类作为食物的部分主要是其中的糖分，大量的纤维并没有被我们吃下去，所以就不把它纳入统计了。否则禾本科总产量要翻一倍了。</p>
-<figure><img class="content-image" src="https://picx.zhimg.com/v2-3d23079b9871ba6c41773982d65a7d78_720w.jpg?source=8673f162" alt=""><figcaption>禾本科主要谷物全球产量</figcaption></figure>
-<figure><img class="content-image" src="https://pic1.zhimg.com/v2-189aeca323f577a5a79ac8dae1ca0389_720w.jpg?source=8673f162" alt=""><figcaption>甘蔗拿进去的话，三大粮食作物这点产量都不够看了。</figcaption></figure>
+<p><strong>古代本草自己就把“长生”和这些物质变化写在了一起</strong></p>
+<p>这一点很重要。</p>
+<p>今传《神农本草经》并不是一本可以直接追溯到“神农本人”的原始写本，而是经过长期传抄、辑佚整理形成的文本；但是其中保存的早期药物观念很有价值。</p>
+<p>丹砂条写：</p>
+<blockquote>“久服通神明不老。能化为汞。”</blockquote>
+<p>水银条紧接着又写：</p>
+<blockquote>“熔化还复为丹。久服神仙不死。”</blockquote>
+<p>原文：</p>
+<p><a class=" wrap external" href="http://link.zhihu.com/?target=https%3A//ctext.org/wiki.pl%3Fchapter%3D10407%26if%3Den%26remap%3Dgb%26utm_source%3Dchatgpt.com" target="_blank" rel="nofollow noreferrer">《神农本草经》丹砂、水银等条目（中国哲学书电子化计划）</a></p>
+<p>这两句话放在一起很值得琢磨。</p>
+<p>在现代知识体系里，“能够转化成汞”属于无机化学，“是否能够延年”属于药理学，“是否有毒”属于毒理学，三个问题应该分开研究。</p>
+<p>古人没有这种学科划分。</p>
+<p>一种物质能够<strong>“化”</strong>成另一种物质，本身就是它“药性”的一部分；丹砂能够化汞、水银能够“还丹”，恰恰说明这种物质具有普通草木没有的奇异属性，于是这种异常的物性很容易继续被外推到人体。</p>
+<p>矾石也是类似情况。《神农本草经》矾石条称：</p>
+<blockquote>“炼饵服之，轻身不老增年。”</blockquote>
+<p>不过“矾石”需要稍微谨慎一点。古代矿物药名称与现代纯化学物质并非永远一一对应，不宜把所有时代、所有产地所谓“矾石”都机械等同为今天试剂瓶中的十二水硫酸铝钾。更重要的是，<strong>矾类在炼丹术里既可以作为药料，也承担大量技术用途</strong>，包括参与配伍、处理其他矿物以及制作密封炉鼎所需材料，并不是所有出现“矾”的丹方都意味着炼丹家认为它本身就是长生药的核心。</p>
+<p>硫黄则更有意思。</p>
+<p>《神农本草经》所谓“石流黄”条已经明确写了：</p>
+<blockquote>“味酸温有毒……能化金银铜铁奇物。”</blockquote>
+<p>也就是说，古人一方面知道硫黄“有毒”，另一方面又特别注意到它<strong>能够改变金属和矿物</strong>。</p>
+<p>这种东西当然特别容易进入炼丹炉。</p>
+<p>因为炼丹术关注的本来就是“变化”。</p>
 <hr>
-<p>下面便是精彩的“逐梦亚军”赛事。<em>（此处 cue 一下我最喜欢的一喜“逐梦亚军”组合）</em></p>
-<p>在阅读下文之前不妨来个无奖竞猜，到底是哪个科会荣获第二的桂冠——茄科？十字花科？豆科？葫芦科？</p>
-<p><strong>首先上场的是茄科。</strong></p>
-<figure><img class="content-image" src="https://pica.zhimg.com/v2-90688f5facac9fc3121bef56c6673584_720w.jpg?source=8673f162" alt=""></figure>
-<p>作为坐拥番茄 / 辣椒 / 茄子等大宗蔬菜的科，实力强劲，而且茄科还有土豆这个在很多国家基本算是主粮地位的重量级选手，让我们来看看它们的表现如何。</p>
-<figure><img class="content-image" src="https://pic1.zhimg.com/v2-1269fc63d96b718bcf3e6fd222b48844_720w.jpg?source=8673f162" alt=""></figure>
-<p>土豆的表现果然强悍，此外番茄作为“蔬菜”界的杠把子也顶起了茄科的半边天，这其中制作番茄酱的应该占了很大比例，毕竟西方对番茄酱的消耗十分巨大。全科总产量约 5.5-5.8 亿吨。</p>
-<p>茄科同样也有一个 bug 物种——烟草，这东西算不算食物都不好说。不过加上的话也就 0.05 亿吨，应该对排名影响不大。</p>
+<p><strong>更关键的是：他们其实知道这些东西会把人吃出问题</strong></p>
+<p>于是问题就变得更有意思了。</p>
+<p>如果炼丹家完全不知道汞、硫黄等物有毒，那事情很好解释：无知而已。</p>
+<p>实际情况并不是这样。</p>
+<p>至少到中古时期，一些炼丹家已经十分明确地知道丹砂、水银可能伤人。《黄帝九鼎神丹经诀》讨论丹砂时，先说：</p>
+<blockquote>“得要则全生，失法则伤寿。”</blockquote>
+<p>随后直接针对“丹砂无毒”的说法提出质疑：</p>
+<blockquote>“人见《本草》丹砂无毒，谓不伤人。不知水银出於丹砂，而有大毒……末既有毒，本岂无毒。”</blockquote>
+<p>最后又警告：</p>
+<blockquote>“若去毒不尽，带毒成金，虽有所成，亦无用……欲益反损。”</blockquote>
+<p>这段原文非常值得直接读：</p>
+<p><a class=" wrap external" href="http://link.zhihu.com/?target=https%3A//www.daoisms.com.cn/2017/20/16/54503/%3Futm_source%3Dchatgpt.com" target="_blank" rel="nofollow noreferrer">《黄帝九鼎神丹经诀》卷十三相关原文</a></p>
+<p>中国哲学书电子化计划所收相关道经文本中，也保存了“丹砂……得要则全生，失法则伤寿”“水银出于丹砂，而有大毒”等表述，可以交叉核对：</p>
+<p><a class=" wrap external" href="http://link.zhihu.com/?target=https%3A//ctext.org/wiki.pl%3Fchapter%3D164954%26if%3Den%26remap%3Dgb%26utm_source%3Dchatgpt.com" target="_blank" rel="nofollow noreferrer">相关道经原文：中国哲学书电子化计划</a></p>
+<p>这就足以推翻一种很常见的想象：</p>
+<p><strong>古人并不是因为不知道水银有毒，才敢炼丹。</strong></p>
+<p>他们已经看见毒性了。</p>
+<p>只是他们给出的解释不同。</p>
+<p>在他们看来，未经正确处理的金石药当然可能“杀人”，所以才需要煮炼、伏火、制汞、去毒，需要控制火候、配伍和剂量。问题并没有因此变成“水银不能吃”，而是变成了：</p>
+<p><strong>怎样把这种猛烈而危险的物质驯服下来，使它由毒物转变成仙药。</strong></p>
+<p>这与中古中国“毒”这个概念本身也有关系。医学史学者 Yan Liu 对公元约 200—800 年中国药物文化的研究指出，当时的“毒”并不始终等同于现代意义上一个固定的“有毒化学品”分类，它还带有“药力猛烈、作用强大”的意味。危险性和治疗能力在古人的观念里并不天然矛盾，人们因此发展出大量炮制、配伍和剂量技术，希望把危险的药力转化成可利用的治疗力量。</p>
+<p>这本研究已经开放获取：</p>
+<p><a class=" wrap external" href="http://link.zhihu.com/?target=https%3A//uplopen.com/en/books/m/10.1515/9780295749013%3Futm_source%3Dchatgpt.com" target="_blank" rel="nofollow noreferrer">Yan Liu, Healing with Poisons: Potent Medicines in Medieval China（开放获取全书）</a></p>
+<p>书目信息和 DOI：</p>
+<p><a class=" wrap external" href="http://link.zhihu.com/?target=https%3A//www.degruyter.com/document/doi/10.1515/9780295749013/html%3Futm_source%3Dchatgpt.com" target="_blank" rel="nofollow noreferrer">University of Washington Press / De Gruyter 书目页</a></p>
+<p>所以炼丹家的逻辑其实已经变成了：</p>
+<p><strong>生丹砂、生水银当然危险；正因为它们力量如此猛烈，才需要真正的丹法去“伏”“炼”“制”。如果吃出了问题，可以解释为材料不纯、火候不够、去毒未尽、剂量错误、服食方法不对，而不是立刻推出整个炼丹理论错误。</strong></p>
+<p>一套理论只要能够这样不断吸收失败经验，就可以维持很长时间。</p>
 <hr>
-<p>再来是蔬菜和油料作物大科——<strong>十字花科</strong></p>
-<figure><img class="content-image" src="https://picx.zhimg.com/v2-932f6e30e0b6ff297089d5c28976535a_720w.jpg?source=8673f162" alt=""></figure>
-<table>
-<tbody>
-<tr><th>排名</th><th>作物类别</th><th>代表作物</th><th>年产量范围 (亿吨)</th><th>主要用途</th><th>备注</th></tr>
-<tr>
-<td>1</td>
-<td>油菜籽</td>
-<td>油菜</td>
-<td>0.68 - 0.72</td>
-<td>榨油（菜籽油）、饲料</td>
-<td>油料作物</td>
-</tr>
-<tr>
-<td>2</td>
-<td>叶菜类</td>
-<td>卷心菜、大白菜、西兰花、菜花等</td>
-<td>~0.45</td>
-<td>新鲜蔬菜、加工</td>
-<td>种类繁多，日常最重要的蔬菜类别之一</td>
-</tr>
-<tr>
-<td>3</td>
-<td>根茎类</td>
-<td>萝卜、芜菁等</td>
-<td>~0.44</td>
-<td>新鲜蔬菜</td>
-<td>重要的根茎类蔬菜</td>
-</tr>
-<tr>
-<td>-</td>
-<td>十字花科主要作物总产量</td>
-<td> </td>
-<td>~1.57 - 1.61</td>
-<td> </td>
-<td> </td>
-</tr>
-</tbody>
-</table>
-<p>全科产量在 1.57 - 1.61 亿吨，不及茄科。</p>
+<p><strong>为什么偏偏是金石，而不是人参灵芝？</strong></p>
+<p>葛洪自己也回答过这个问题。</p>
+<p>因为草木首先连自己都保存不住。</p>
+<p>《抱朴子》反复强调，草药“煮之则烂，烧之则焦，埋之则腐”，所以在他看来，拿一种自己都会腐朽的东西去实现“肉身不朽”，层级显然不够。</p>
+<p>丹砂、黄金恰好相反。</p>
+<p><strong>黄金提供了“不坏”的范型，丹砂和水银提供了“变化而不亡”的范型。</strong></p>
+<p>后来的炼丹术又把这些物质变化进一步放进阴阳、五行、坎离、铅汞等宇宙论体系。需要注意，这些理论不是从一开始就完整存在的。早期太清外丹具有很强的宗教仪式性质；《参同契》传统及其后的炼丹术才越来越系统地以阴阳、坎离、“真铅”“真汞”等概念解释炼丹。</p>
+<p>Stanford Encyclopedia of Philosophy 对这一点有非常好的学术梳理。它特别指出，外丹术的密闭炉鼎被理解为一个缩小的宇宙，物质在其中经过火炼，重新“还”到更接近天地生成之前的状态；而后来的内丹虽然大量借用了外丹术的“鼎炉、铅汞、金丹、火候”等语言，也不能简单理解成“外丹吃死人以后，道士改练身体”这么一条直线发展。内丹还有冥想、存思、身体宇宙论等多重来源。</p>
+<p><a class=" wrap external" href="http://link.zhihu.com/?target=https%3A//plato.stanford.edu/archives/spr2018/entries/daoism-religion/%3Futm_source%3Dchatgpt.com%23ExtIntEli" target="_blank" rel="nofollow noreferrer">Stanford Encyclopedia of Philosophy：Religious Daoism，见第 10 节 External and Internal Elixirs</a></p>
+<p>于是到了成熟的炼丹思想里，丹炉并不仅仅是一口烧矿物的锅。</p>
+<p>它被理解成一个缩小的天地。</p>
+<p>投入其中的铅、汞、丹砂等，也不只是几种矿物，而是在模拟天地阴阳重新交合、万物返本还原的过程。丹药之所以能令人超越生死，是因为炼丹家认为它已经不是普通自然物，而是通过人为操作将分散在万物中的“精”重新集中起来的特殊产物。</p>
+<p>这套宇宙论当然不是化学理论。</p>
+<p>但炉子里的很多变化却确实是化学反应。</p>
+<p>这也正是炼丹术最迷人的地方。</p>
 <hr>
-<p>下一个参赛选手是<strong>豆科</strong>，其中的大豆在油料作物和动物饲料中都是不可忽视的存在，想必很有竞争力。</p>
-<figure><img class="content-image" src="https://pic1.zhimg.com/v2-922604b3d0590fd9b21f7fedc04827c1_720w.jpg?source=8673f162" alt=""></figure>
-<table>
-<tbody>
-<tr><th>排名</th><th>作物名称</th><th>年产量范围 (亿吨)</th><th>主要用途</th></tr>
-<tr>
-<td>1</td>
-<td>大豆</td>
-<td>3.5 - 3.8</td>
-<td>榨油（豆油）、饲料（豆粕）</td>
-</tr>
-<tr>
-<td>2</td>
-<td>花生</td>
-<td>0.48 - 0.52</td>
-<td>榨油、直接食用、食品加工</td>
-</tr>
-<tr>
-<td>3</td>
-<td>杂豆类（菜豆、鹰嘴豆、豌豆、扁豆等）</td>
-<td>0.28 - 0.32</td>
-<td>直接食用（主食 / 菜肴）</td>
-</tr>
-<tr>
-<td>4</td>
-<td>干苜蓿</td>
-<td>~2.0</td>
-<td>优质动物饲料、绿肥</td>
-</tr>
-<tr>
-<td>-</td>
-<td>豆科主要作物总产量</td>
-<td>~6.26 - 6.64</td>
-<td> </td>
-</tr>
-</tbody>
-</table>
-<p>不要问我为啥把苜蓿加进去，禾本科都可以拿饲料充数，我豆科为啥不能。大豆顶起了豆科的半边天，全科总产量达到了 6.26 - 6.64 亿吨，远超茄科。</p>
+<p><strong>现代毒理学反而还能解释：为什么这种错误经验可以维持那么久</strong></p>
+<p>还有一个细节很容易被忽略。</p>
+<p><strong>朱砂和“水银”虽然都含汞，毒理学性质却完全不能画等号。</strong></p>
+<p>朱砂主要是 HgS，难溶，胃肠道吸收率很低。一篇系统讨论朱砂毒理学的综述估计，其胃肠道吸收可低至约 0.2%，远低于氯化汞，更远低于甲基汞；但长期、大剂量服用仍然可能造成汞蓄积和肾脏等损伤，而把朱砂加热产生汞蒸气以后，则会出现完全不同、危险得多的吸入暴露。</p>
+<p><a class=" wrap external" href="http://link.zhihu.com/?target=https%3A//pmc.ncbi.nlm.nih.gov/articles/PMC2755212/%3Futm_source%3Dchatgpt.com" target="_blank" rel="nofollow noreferrer">Mercury in traditional medicines: Is cinnabar toxicologically similar to common mercurials?（PMC 全文）</a></p>
+<p>这一点特别重要，因为它意味着，一个古代人少量服用朱砂以后，<strong>完全可能什么灾难性的急性症状都没有发生。</strong></p>
+<p>于是经验会进一步强化他的信念：</p>
+<p>吃了一点，没有死；</p>
+<p>再吃一点，似乎也没有马上出大问题；</p>
+<p>某种炼法服后症状比较轻，另一种比较重；</p>
+<p>有人吃完腹泻、头晕、躁热，可以解释成药力发动；</p>
+<p>有人真的中毒，则可以归因于“失法”“火毒未伏”“去毒不尽”。</p>
+<p>这些观察里有相当一部分甚至是真实的。</p>
+<p>错误出现在最后一步——他们把真实的物质变化、真实的剂量差异、真实的毒性差异，放进了一套错误的人体和宇宙理论中，最终得出了“这种东西经过正确炼制可以使肉身不朽”的结论。</p>
+<p>因此，古代炼丹并不是简单的“古人迷信，所以随便找几种毒物吃”。</p>
+<p>它背后的链条其实相当完整：</p>
+<p><strong>金石比草木耐久；黄金反复受火而不坏；丹砂能够化汞，水银又表现出惊人的流动、挥发、汞齐和再化合能力；硫黄等矿物又能剧烈改变其他物质。炼丹家由此相信，金石中存在某种草木所没有的坚固和转化之性，再以当时“物性可以作用于人体”“天地万物可以返本还原”的理论解释这些实验现象，于是最终形成了外丹术。</strong></p>
+<p>他们真正犯下的错误十分典型：</p>
+<p><strong>观察未必错，实验未必假，甚至连“这种物质有毒”都可能知道。错误发生在解释这些事实的理论框架，以及从物质性质到人体长生的巨大跨越。</strong></p>
+<p>某种意义上，这也是炼丹术为什么在科学史上很有意思。</p>
+<p>你能够在同一本书里同时看到荒诞的“不死飞仙”，也能看到蒸馏、升华、密闭加热、金属还原、汞齐、矿物炮制和非常细致的火候控制；甚至还能看到炼丹家因为真实的中毒经验，认真讨论怎样“去毒”“伏火”。</p>
+<p><strong>他们确实已经站在炉子旁边反复做实验了。只是从炉火中看到的，还不是现代化学。</strong></p>
 <hr>
-<p>下面是我大<strong>葫芦科</strong>。</p>
-<figure><img class="content-image" src="https://pic1.zhimg.com/v2-06f8577be9c8f74d247fb155f9b67a87_720w.jpg?source=8673f162" alt=""></figure>
-<table>
-<tbody>
-<tr><th>排名</th><th>作物名称</th><th>年产量范围 (亿吨)</th><th>主要用途</th></tr>
-<tr>
-<td>1</td>
-<td>西瓜</td>
-<td>1.0 - 1.1</td>
-<td>新鲜水果</td>
-</tr>
-<tr>
-<td>2</td>
-<td>黄瓜</td>
-<td>0.9 - 0.95</td>
-<td>新鲜蔬菜</td>
-</tr>
-<tr>
-<td>3</td>
-<td>甜瓜</td>
-<td>0.25 - 0.28</td>
-<td>新鲜水果</td>
-</tr>
-<tr>
-<td>4</td>
-<td>南瓜</td>
-<td>0.24 - 0.26</td>
-<td>蔬菜、饲料</td>
-</tr>
-<tr>
-<td>-</td>
-<td>葫芦科主要作物总产量</td>
-<td>~2.39 - 2.59</td>
-<td> </td>
-</tr>
-</tbody>
-</table>
-<p>葫芦科主要是西瓜和黄瓜出力巨大，不过这个成绩的“水分”有点重。全科总产量是 2.39 - 2.59 亿吨，</p>
-<hr>
-<p>下一个是甜美的<strong>蔷薇科。</strong></p>
-<figure><img class="content-image" src="https://picx.zhimg.com/v2-66cfa7223e5dff2045cf8c4f07632e3d_720w.jpg?source=8673f162" alt=""></figure>
-<table>
-<tbody>
-<tr><th>排名</th><th>作物类别</th><th>代表作物</th><th>年产量范围 (亿吨)</th><th>主要用途</th></tr>
-<tr>
-<td>1</td>
-<td>仁果类</td>
-<td>苹果、梨</td>
-<td>0.85 - 0.90</td>
-<td>新鲜水果、加工</td>
-</tr>
-<tr>
-<td>2</td>
-<td>核果类</td>
-<td>桃、李、杏、樱桃</td>
-<td>0.45 - 0.48</td>
-<td>新鲜水果、加工</td>
-</tr>
-<tr>
-<td>3</td>
-<td>浆果类</td>
-<td>草莓、树莓、黑莓</td>
-<td>0.10 - 0.12</td>
-<td>新鲜水果、加工</td>
-</tr>
-<tr>
-<td>4</td>
-<td>坚果类</td>
-<td>杏仁</td>
-<td>0.015 - 0.018</td>
-<td>零食、食品原料</td>
-</tr>
-<tr>
-<td>-</td>
-<td>蔷薇科主要作物总产量</td>
-<td> </td>
-<td>~1.42 - 1.52</td>
-<td> </td>
-</tr>
-</tbody>
-</table>
-<p>苹果和梨是主力，全科总产量 1.42 - 1.52 亿吨，成绩不太好看，不过人家一个纯水果科，这个成绩已经很不错了。</p>
-<hr>
-<p><strong>菊科</strong>，作为菊科的铁粉，虽然不抱希望，不过还是列出来看一看。</p>
-<figure><img class="content-image" src="https://picx.zhimg.com/v2-1100314d57689705afcde7866aaa8cd9_720w.jpg?source=8673f162" alt=""></figure>
-<figure><img class="content-image" src="https://picx.zhimg.com/v2-5edc30fc4d549ef761de8897a5d37e02_720w.jpg?source=8673f162" alt=""></figure>
-<table>
-<tbody>
-<tr><th>排名</th><th>作物名称</th><th>年产量范围 (亿吨)</th><th>主要用途</th></tr>
-<tr>
-<td>1</td>
-<td>向日葵籽</td>
-<td>0.55 - 0.60</td>
-<td>榨油、零食</td>
-</tr>
-<tr>
-<td>2</td>
-<td>莴苣</td>
-<td>0.30 - 0.33</td>
-<td>新鲜蔬菜</td>
-</tr>
-<tr>
-<td>3</td>
-<td>菊芋</td>
-<td>0.015 - 0.020</td>
-<td>蔬菜、饲料</td>
-</tr>
-<tr>
-<td>4</td>
-<td>朝鲜蓟</td>
-<td>0.0015 - 0.002</td>
-<td>特色蔬菜</td>
-</tr>
-<tr>
-<td>-</td>
-<td>菊科主要作物总产量</td>
-<td>~0.87 - 0.95</td>
-<td> </td>
-</tr>
-</tbody>
-</table>
-<p>你以为菊科会靠莴笋生菜撑门面，结果居然是瓜子给菊科挣脸面。</p>
-<hr>
-<p><strong>芸香科</strong></p>
-<figure><img class="content-image" src="https://pic1.zhimg.com/v2-08cad45ca3afe727b97b6f1f7acc00d2_720w.jpg?source=8673f162" alt=""></figure>
-<table>
-<tbody>
-<tr><th>排名</th><th>作物名称</th><th>年产量范围 (亿吨)</th><th>主要用途</th></tr>
-<tr>
-<td>1</td>
-<td>柑橘类水果</td>
-<td>1.55 - 1.65</td>
-<td>鲜食、果汁加工</td>
-</tr>
-<tr>
-<td>2</td>
-<td>花椒</td>
-<td>0.003 - 0.004</td>
-<td>香辛料、调味品</td>
-</tr>
-<tr>
-<td>-</td>
-<td>芸香科主要作物总产量</td>
-<td>~1.55 - 1.65</td>
-<td> </td>
-</tr>
-</tbody>
-</table>
-<p>基本就靠柑橘类水果，花椒实在太小了，没啥用。能够追上蔷薇科已经很不错了</p>
-<hr>
-<p><strong>石蒜科</strong>，一个仅凭调料杀出血路的科</p>
-<figure><img class="content-image" src="https://picx.zhimg.com/v2-b22fb25d3fd52dd4dfe5fc3bf4677db3_720w.jpg?source=8673f162" alt=""></figure>
-<table>
-<tbody>
-<tr><th>排名</th><th>作物名称</th><th>年产量范围 (亿吨)</th><th>主要用途</th></tr>
-<tr>
-<td>1</td>
-<td>洋葱</td>
-<td>1.05 - 1.10</td>
-<td>调味蔬菜</td>
-</tr>
-<tr>
-<td>2</td>
-<td>大蒜</td>
-<td>0.030 - 0.032</td>
-<td>调味品</td>
-</tr>
-<tr>
-<td>-</td>
-<td>石蒜科主要作物总产量</td>
-<td>~1.08 - 1.13</td>
-<td> </td>
-</tr>
-</tbody>
-</table>
-<hr>
-<p><strong>旋花科</strong>，看甘薯一个人的表演。</p>
-<figure><img class="content-image" src="https://pic1.zhimg.com/v2-6b389c55cf21ec46061b3c3a65ad4f46_720w.jpg?source=8673f162" alt=""></figure>
-<table>
-<tbody>
-<tr><th>排名</th><th>作物名称</th><th>年产量范围 (亿吨)</th><th>主要用途</th></tr>
-<tr>
-<td>1</td>
-<td>甘薯</td>
-<td>0.90 - 0.95</td>
-<td>主食、蔬菜、加工</td>
-</tr>
-<tr>
-<td>2</td>
-<td>蕹菜（即空心菜）</td>
-<td>0.025 - 0.030</td>
-<td>蔬菜（叶菜）</td>
-</tr>
-<tr>
-<td>-</td>
-<td>旋花科主要作物总产量</td>
-<td>~0.93 - 0.98</td>
-<td> </td>
-</tr>
-</tbody>
-</table>
-<p>空心菜产量完全不够看，甘薯凭一己之力抗衡搞到接近一亿吨。</p>
-<hr>
-<p>下面来的是一个你意想不到的科——<strong>芭蕉科</strong></p>
-<figure><img class="content-image" src="https://pica.zhimg.com/v2-d73503f2abc5d3891ffc9ceb9e038d50_720w.jpg?source=8673f162" alt=""></figure>
-<table>
-<tbody>
-<tr><th>排名</th><th>作物名称</th><th>年产量范围 (亿吨)</th><th>主要用途</th></tr>
-<tr>
-<td>1</td>
-<td>香蕉</td>
-<td>1.25 - 1.30</td>
-<td>新鲜水果</td>
-</tr>
-<tr>
-<td>2</td>
-<td>大蕉</td>
-<td>0.45 - 0.48</td>
-<td>烹饪主食（需煮熟食用）</td>
-</tr>
-<tr>
-<td>-</td>
-<td>芭蕉科主要作物总产量</td>
-<td>~1.70 - 1.78</td>
-<td> </td>
-</tr>
-</tbody>
-</table>
-<p>万万没想到芭蕉科具然也上 1 亿吨了！究竟是谁这么爱吃香蕉！另外一个大蕉产量也这么高的原因是它在很多地区（如非洲）也作为主粮食用。</p>
-<hr>
-<p>接下来同样是一个你没想到的科——<strong>棕榈科</strong></p>
-<figure><img class="content-image" src="https://picx.zhimg.com/v2-5ec9925b0f7fc576b18fdc1c6d41c8ea_720w.jpg?source=8673f162" alt=""></figure>
-<table>
-<tbody>
-<tr><th>排名</th><th>作物名称</th><th>年产量范围 (亿吨)</th><th>主要用途</th></tr>
-<tr>
-<td>1</td>
-<td>油棕果</td>
-<td>4.0 - 4.5</td>
-<td>榨取棕榈油、棕榈仁油</td>
-</tr>
-<tr>
-<td>2</td>
-<td>椰子</td>
-<td>0.62 - 0.65</td>
-<td>饮品、食品、椰油、椰蓉</td>
-</tr>
-<tr>
-<td>-</td>
-<td>棕榈科主要作物总产量</td>
-<td>~4.62 - 5.15</td>
-<td> </td>
-</tr>
-</tbody>
-</table>
-<p>啥！棕榈科居然上 4 亿吨，是不是有点没想到。棕榈油与豆油、菜籽油并称为“世界三大植物油”，近年来棕榈油事实上已经是全球产量最大的的食用油了，甚至略高于大豆油，远超菜籽油，因此油棕果的产量能到 4 亿吨也不意外。和大豆一样，榨油之后它的残渣也能用于反刍动物的饲料，最终也是给人类生产肉食，就不把油和渣分开，作剔除处理了。</p>
-<figure><img class="content-image" src="https://pic1.zhimg.com/v2-2c3839539209d979ee710674efcea0b8_720w.jpg?source=8673f162" alt=""><figcaption>油棕果</figcaption></figure>
-<hr>
-<p>补充：评论区小伙伴提醒，漏了一个<strong>大戟科</strong>，该科凭借一个物种——木薯，就能达到年产量 3 亿吨，超过了葫芦科。木薯是非洲很多地方的主食，近年很多地方栽培也会用作淀粉和乙醇的生产。</p>
-<figure><img class="content-image" src="https://pic1.zhimg.com/v2-6b3bee919e28e0a868edae4616882aed_720w.jpg?source=8673f162" alt=""></figure>
-<p>此外还有<strong>苋科</strong></p>
-<table>
-<tbody>
-<tr><th>作物名称</th><th>年产量范围 (亿吨)</th><th>主要用途</th><th>主产区域与备注</th></tr>
-<tr>
-<td>甜菜</td>
-<td>~2.67 (基于 2014 年数据)</td>
-<td>制糖、蔬菜</td>
-<td>欧洲是核心产区。此为较早的全球总产量数据，当前产量可能更高。</td>
-</tr>
-<tr>
-<td>菠菜</td>
-<td>~0.31</td>
-<td>新鲜蔬菜</td>
-<td>中国是最大生产国，占全球产量绝大部分。</td>
-</tr>
-<tr>
-<td>苋菜 / 籽粒苋</td>
-<td>缺乏权威全球统计</td>
-<td>特色蔬菜、谷物</td>
-<td> </td>
-</tr>
-</tbody>
-</table>
-<figure><img class="content-image" src="https://picx.zhimg.com/v2-18ee08bea2b491f348de44617166bc62_720w.jpg?source=8673f162" alt=""></figure>
-<p>苋科主要作物总产量估算约 2.98 亿吨以上，基本和木薯一个水平。甜菜作为两大制糖作物之一，贡献了 20%的蔗糖产量（剩下的多数都是甘蔗承担的），其产量虽然高，但是真正榨出的糖只有鲜重的 12%-18%，剩下的甜菜粕倒是也可以作为饲料。</p>
-<hr>
-<p>最终成绩已经揭晓：</p>
-<figure><img class="content-image" src="https://pica.zhimg.com/v2-03819d18c9575a3df35085848a14170e_720w.jpg?source=8673f162" alt=""></figure>
-<p><strong>第一梯队（6-4 亿吨档次）：油料和粮食</strong></p>
-<p>油料作物和主粮为主的三个科成为第一梯队，<strong>豆科</strong>以大豆为主力，凭借 6 亿多吨的年产量获得仅次于禾本科的亚军席位，但是和禾本科 20 多亿的年产量还是有着巨大的悬殊。只能说“饭”就是“饭”，“菜”就是“菜”，这中间的鸿沟确实难以逾越。</p>
-<p><strong>茄科</strong>凭借主粮地位的土豆和“蔬菜之王”番茄获得季军。<strong>棕榈科</strong>以廉价的棕榈油之缘故，以 4 亿吨的年产量极其意外的得到第四名</p>
-<p><strong>第二梯队（3-2 亿吨档次）：瓜、木薯和甜菜</strong></p>
-<p><strong>大戟科</strong>靠着木薯获得第五<strong>。苋科</strong>凭借甜菜夺得第六，<strong>葫芦科</strong>靠西瓜和黄瓜冲上第七，不过后两者这个成绩都有点“水”。西瓜黄瓜的水分太高，有点胜之不武的嫌疑，甜菜作为制糖作物，最终直接贡献给人类嘴里的成品其实并不像产量那么多</p>
-<p><strong>第三梯队（2-1.5 亿吨档次）：一堆水果围剿白菜</strong></p>
-<p>这个梯队黑马<strong>芭蕉科</strong>凭借香蕉获得第八（有这么多人爱吃香蕉吗？），<strong>芸香科和蔷薇科</strong>凭借多种水果获得第十第十一，我大<strong>十字花科</strong>这么多蔬菜居然也只有第九这个水平。</p>
-<p><strong>第四梯队（1 亿吨档次）：葱蒜末、烤地瓜和嗑瓜子</strong></p>
-<p>石蒜科全是调味料，能到这个地步虽败犹荣！旋花科就一个甘薯能打，虽败犹荣！我的大菊科全靠瓜子儿，虽败犹荣！</p>
-<p>同样是油料作物，凭什么让大豆和棕榈油在前面风光！作为菊科的铁粉，在此我号召大家，为了让我大菊科早日和其他油料作物科平起平坐，建议从此以后大家吃油只吃葵花油，一天两斤太原的薄皮瓜子，炒之前要放福州的桂皮和成都的花椒，为我大菊科冲榜贡献一份力量！</p>
-<figure><img class="content-image" src="https://pic1.zhimg.com/v2-b90f77e65def0b78977b8993b0c911e5_720w.jpg?source=8673f162" alt=""></figure>
-<figure><img class="content-image" src="https://picx.zhimg.com/v2-d3172ecdd3d4355ed726020aea2a2b2b_720w.jpg?source=8673f162" alt=""></figure>
-<hr>
-<p>还有啥有竞争力的被我漏掉的科，小伙伴们不妨在评论区报名参赛</p>
-<p>关于水果界单独的比赛可见以下回答：</p>
-<p><a class="internal" href="https://www.zhihu.com/question/43571987/answer/1955906589551752437?share_code=1jlNgkzXzzYIs&amp;utm_psn=1955949383775417516">常见的水果有哪些冷知识？</a></p>
+<p><strong>主要可核查资料</strong></p>
+<p><strong>一手古籍</strong></p>
+<ol>
+<li>葛洪：《抱朴子内篇·金丹》 <a class=" wrap external" href="http://link.zhihu.com/?target=https%3A//ctext.org/baopuzi/jin-dan/zhs%3Futm_source%3Dchatgpt.com" target="_blank" rel="nofollow noreferrer">中国哲学书电子化计划全文</a></li>
+<li>《神农本草经》丹砂、水银、矾石、石流黄诸条 <a class=" wrap external" href="http://link.zhihu.com/?target=https%3A//ctext.org/wiki.pl%3Fchapter%3D10407%26if%3Den%26remap%3Dgb%26utm_source%3Dchatgpt.com" target="_blank" rel="nofollow noreferrer">中国哲学书电子化计划全文</a></li>
+<li>《黄帝九鼎神丹经诀》卷十三 <a class=" wrap external" href="http://link.zhihu.com/?target=https%3A//www.daoisms.com.cn/2017/20/16/54503/%3Futm_source%3Dchatgpt.com" target="_blank" rel="nofollow noreferrer">“得要则全生，失法则伤寿”“末既有毒，本岂无毒”等原文</a></li>
+<li>相关道经文本《上洞心丹经诀》 <a class=" wrap external" href="http://link.zhihu.com/?target=https%3A//ctext.org/wiki.pl%3Fchapter%3D164954%26if%3Den%26remap%3Dgb%26utm_source%3Dchatgpt.com" target="_blank" rel="nofollow noreferrer">中国哲学书电子化计划全文</a></li>
+</ol>
+<p><strong>现代研究</strong></p>
+<ol>
+<li>Liu Y. <em>Healing with Poisons: Potent Medicines in Medieval China</em>. University of Washington Press, 2021. <a class=" wrap external" href="http://link.zhihu.com/?target=https%3A//uplopen.com/en/books/m/10.1515/9780295749013%3Futm_source%3Dchatgpt.com" target="_blank" rel="nofollow noreferrer">开放获取全书</a> DOI: 10.1515/9780295749013。</li>
+<li>Martelli M, et al. <em>Exploring the ancient chemistry of mercury</em>. 现代实验复原古代从丹砂提取汞的方法。 <a class=" wrap external" href="http://link.zhihu.com/?target=https%3A//pmc.ncbi.nlm.nih.gov/articles/PMC9214491/%3Futm_source%3Dchatgpt.com" target="_blank" rel="nofollow noreferrer">PMC 免费全文</a></li>
+<li>Liu J, et al. <em>Mercury in traditional medicines: Is cinnabar toxicologically similar to common mercurials?</em> 比较朱砂、汞蒸气、无机汞盐和甲基汞的吸收与毒性差异。 <a class=" wrap external" href="http://link.zhihu.com/?target=https%3A//pmc.ncbi.nlm.nih.gov/articles/PMC2755212/%3Futm_source%3Dchatgpt.com" target="_blank" rel="nofollow noreferrer">PMC 免费全文</a></li>
+<li>Stanford Encyclopedia of Philosophy, “Religious Daoism”，第 10 节讨论外丹、内丹及炼丹宇宙论。 <a class=" wrap external" href="http://link.zhihu.com/?target=https%3A//plato.stanford.edu/archives/spr2018/entries/daoism-religion/%3Futm_source%3Dchatgpt.com%23ExtIntEli" target="_blank" rel="nofollow noreferrer">SEP 原文</a></li>
+</ol><hr>
+<p><strong>针对评论区讨论的话题，适当补充更新：古人当然可以笑，但笑完以后呢？</strong></p>
+<p>评论区比正文还热闹，其中有一类争论特别有意思：<strong>炼丹这件事到底可不可笑？</strong></p>
+<p>有人觉得当然可笑。一个皇帝坐拥天下最好的医生、最贵的药材、最有学问的人，最后却认真地把丹砂、水银、铅、砷一类东西往肚子里送，希望因此长生不死，结果甚至可能把自己吃死。你让我站在 2026 年说这场景一点也不好笑，我也说不出口。历史人物又不是博物馆里的青铜器，不需要谁给他们罩上玻璃罩，规定后人必须肃然起敬。</p>
+<p>可是 **“这件事很好笑”与“古人怎么会蠢到相信这种事情”是两个完全不同的问题。**</p>
+<p>前一句是今天的人知道结局以后产生的正常幽默感；后一句却很容易滑进一种廉价的现代人优越感：仿佛我们今天生下来脑子里就自带元素周期表，三岁能背 HgS，五岁知道毒代动力学，葛洪不知道，是因为葛洪智力不如评论区诸公。</p>
+<p>事情显然没有这么简单。</p>
+<p>心理学里甚至有一个很老的概念专门解释这种感觉：**hindsight bias，后见之明偏差。**Baruch Fischhoff 在 1975 年的经典实验里发现，一旦人已经知道事件最后发生了什么，就会系统性地高估这个结果在事前究竟有多么“显而易见”，甚至会重新组织自己对早先证据的理解；结果一旦写进历史，我们便很容易产生一种错觉——“这么明显的事情，当时的人怎么就看不出来？”</p>
+<p><a class=" wrap external" href="http://link.zhihu.com/?target=https%3A//doi.org/10.1037/0096-1523.1.3.288" target="_blank" rel="nofollow noreferrer">Baruch Fischhoff, Hindsight is not equal to foresight</a></p>
+<p>科学史也一直警惕类似问题。所谓“presentism”或过去常说的“Whig history”，其中一种典型写法，就是站在今天已经知道答案的位置上，把历史重新排成一条“聪明人逐渐走向我们、蠢人不断被淘汰”的直线。研究过去的知识体系，更重要的是先弄清那些历史人物手里究竟有什么证据、什么概念、什么仪器和什么问题，再解释他们为什么形成那些判断。</p>
+<p><a class=" wrap external" href="http://link.zhihu.com/?target=https%3A//www.sciencedirect.com/science/article/pii/S0039368108000216" target="_blank" rel="nofollow noreferrer">关于科学史中的 presentism 与 Whig interpretation 的讨论</a></p>
+<p>所以我对“可不可笑”的态度其实很简单：</p>
+<p><strong>当然可以笑。</strong></p>
+<p>皇帝吃丹吃到躁热、口渴、精神异常，旁边方士还告诉他这是“药力发动”；金石丹吃出了问题，继续归咎于火候未足、伏制不精、去毒不尽——这种事情放到今天看，本来就有一种非常黑色的喜剧感。</p>
+<p><strong>可是只笑到这里，历史就白读了。</strong></p>
+<p>真正更有意思的问题是：<strong>一群并不比我们天生愚蠢的人，为什么能够在相当长的历史时期里，共同维持一套我们今天已经知道是错误的知识？</strong></p>
+<p>这个问题一下就从“古代化学史”，变成了社会科学问题。</p>
+<p>现代人最容易忘掉的一件事情，是<strong>我们今天知道的绝大多数东西，并不是我们自己证明出来的。</strong></p>
+<p>评论区里谁真正亲手证明过原子存在？</p>
+<p>谁亲手测过阿伏伽德罗常数？</p>
+<p>谁自己做过 HgS 的晶体结构分析？</p>
+<p>谁亲自进行过汞的毒代动力学实验？</p>
+<p>恐怕绝大多数人都没有。</p>
+<p>我们之所以知道朱砂主要是 HgS，知道汞蒸气和 HgS 不能用一句“都含汞”概括，知道丹砂提汞究竟发生了什么，并不是因为现代人的单个脑袋比葛洪大了一圈，而是因为我们背后站着一个极其庞大的<strong>社会化知识体系</strong>：大学、实验室、教科书、学术期刊、计量标准、仪器工业、同行评议、专业分工、数据库，以及几百年不断积累、纠错、复制和淘汰的结果。</p>
+<p>社会认识论甚至专门讨论这件事。一个现代人的知识高度依赖“epistemic division of labor”——认识劳动分工。你不可能亲自检验现代医学、化学、天文学和工程学的每一个结论；我们通过专家共同体、制度信誉和知识传递，获得大量自己没有能力从头验证的知识。现代科学本身也越来越是一种高度社会化、分工化的集体认识活动。</p>
+<p><a class=" wrap external" href="http://link.zhihu.com/?target=https%3A//plato.stanford.edu/entries/scientific-knowledge-social/" target="_blank" rel="nofollow noreferrer">Stanford Encyclopedia of Philosophy: The Social Dimensions of Scientific Knowledge</a></p>
+<p>文化演化研究还喜欢用一个非常形象的词：**collective brain，集体大脑。** 很多复杂技术并不存在于任何一个人的完整头脑里，而是储存在人口、制度和传承网络之中；我们个人能做到许多远超个人理解能力的事情，靠的恰恰是前人已经把一层一层知识垫在脚下。</p>
+<p><a class=" wrap external" href="http://link.zhihu.com/?target=https%3A//scholar.harvard.edu/sites/scholar.harvard.edu/files/henrich/files/muthukrishna_henrich_2016.pdf" target="_blank" rel="nofollow noreferrer">Muthukrishna &amp; Henrich, Innovation in the collective brain</a></p>
+<p>所以有些评论说“把现代人扔回古代，未必比古人聪明到哪里去”，<strong>这句话我基本赞成，而且还可以说得更彻底一点。</strong></p>
+<p>真把一个普通现代人扒掉手机、教科书、元素周期表、电子天平、光谱仪、数据库和学校教育，再抹掉他脑子里从现代社会继承来的全部基础知识，把他丢到公元四世纪，只给他一块鲜红的丹砂、一座炉子、几个坩埚和几十年时间，我一点也不敢保证他能独立建立现代无机化学。</p>
+<p>反过来，把葛洪从公元四世纪抱出来，从小学给他重新念，初中学化学，高中做实验，大学进实验室，我也没有任何理由认为他还会坚持“黄金不朽，所以吃黄金人也不朽”。</p>
+<p>这不是替葛洪洗地。</p>
+<p>这是承认一个很基本的社会事实：</p>
+<p><strong>人与人之间的智力差距，远没有人与人背后的知识基础设施差距那么大。</strong></p>
+<p>也因此，有些评论补充说，炼丹术能够维持那么久，不能只看“他们究竟观察到了什么”，还应该看<strong>谁在相信、谁在传播、谁在出钱、谁有权威解释失败</strong>。这一点非常重要。</p>
+<p>中国外丹从很早开始就不是山沟里几个江湖骗子的私人爱好。Fabrizio Pregadio 对早期中国炼丹史的梳理显示，至少从公元前二世纪中期开始，炼丹活动已经进入帝国宫廷，并且与黄帝传统、祭祀、方士文化和长生观念联系起来；到中古时期，太清传统的外丹术又与道教的宇宙论、仪式和经典体系深度结合。炼丹并非孤零零的一项“错误化学实验”，而是嵌进宗教、政治权威、经典传承和精英文化之中的一整套实践。</p>
+<p><a class=" wrap external" href="http://link.zhihu.com/?target=https%3A//academic.oup.com/stanford-scholarship-online/book/20643" target="_blank" rel="nofollow noreferrer">Fabrizio Pregadio, Great Clarity: Daoism and Alchemy in Early Medieval China</a></p>
+<p>这就能解释很多事情。</p>
+<p>一个现代人第一次吃某种“神药”，吃出问题，可能直接把药扔了；一个生活在成熟炼丹传统里的人却不是在面对“一粒药”，而是在面对一整套已有经典、一系列名师传承、一群前辈实践者、一套阴阳五行宇宙论，以及“真正得法者为什么能够成功”的解释体系。</p>
+<p>而且炼丹术还拥有一种非常强的自我保护机制：</p>
+<p>炼成了，说明丹法正确。</p>
+<p>没炼成，火候不对。</p>
+<p>吃了没事，说明已经去毒。</p>
+<p>吃得难受，说明药力猛烈。</p>
+<p>吃死了，说明伏制未精、服食失法。</p>
+<p>这类知识体系最难对付的地方就在这里：<strong>失败并不会自然地变成反证，失败首先会被体系自己重新解释。</strong></p>
+<p>人类学里有一个很著名的类似例子。Evans-Pritchard 研究阿赞德人的巫术观念时发现，他们并不是“不知道谷仓会因为白蚁侵蚀而倒塌”；他们完全承认白蚁造成结构损坏。巫术回答的是另一个问题：为什么偏偏在这个时间、偏偏那个人坐在那里时倒下来？自然原因与巫术解释可以被装进同一个体系，因此一个反例未必能把整个信念系统击穿。这个案例后来成为人类学和科学哲学讨论“一个知识体系如何吸收反例”的经典材料。</p>
+<p><a class=" wrap external" href="http://link.zhihu.com/?target=https%3A//www.wiley.com/content/dam/wiley-dot-com/en/b2c/shop/social-science-humanities/pdf/Blackwell_Anthropology_Sampler.pdf" target="_blank" rel="nofollow noreferrer">Wiley Anthropology Sampler：Evans-Pritchard 与 Azande witchcraft</a></p>
+<p>这也是为什么“他们怎么吃死人还不知道自己错了”其实问得太快。</p>
+<p><strong>一个社会不会因为出现一个反例，就自动升级自己的知识体系。</strong></p>
+<p>反例必须先被允许叫作“反例”。</p>
+<p>有人要能够把它记录下来；有人要能够公开质疑权威解释；还得存在另一套理论能够解释旧理论解释得了的东西，同时还能解释旧理论解释不了的东西。制度还必须允许新解释扩散、复制、进入教育并最终取代旧解释。</p>
+<p>这已经远远超出一口丹炉了。</p>
+<p>这涉及一个社会究竟怎样生产知识、分配权威和处理异议。</p>
+<p>所以另一类评论说，“也许几百年后的人看今天的我们，也会觉得我们有很多地方很可笑”，我觉得这句话<strong>可以成立，但需要说完整。</strong></p>
+<p>未来人当然可能笑我们。</p>
+<p>今天医学里一定还有会被后来淘汰的治疗；今天科学里一定还有会被修改的模型；今天社会里也一定存在某些我们自己身处其中所以觉得理所当然、后来人却一眼看出荒诞的制度和习俗。</p>
+<p>我甚至希望他们笑。</p>
+<p>因为如果公元 2500 年的人翻开 2026 年的医学教材，发现一个字都不用改，那反倒说明人类这五百年大概没干什么正经事。</p>
+<p>但这个认识绝不导向“所以炼丹术和现代化学其实半斤八两”。</p>
+<p>恰恰相反，<strong>现代科学很重要的一项制度性进步，就是把“将来可能发现自己错了”正式写进了知识生产方式。</strong></p>
+<p>它当然做得不完美，同行评议会失败，学术共同体会守旧，利益会影响研究方向，权威会犯错误；科学社会学研究这些问题已经研究了几十年。可现代科学至少建立了公开发表、可重复检验、定量标准、竞争性解释、专业批评和不断修正的制度，让一个错误理论原则上必须不断接受来自外部世界的压力，而不是永远依靠“火候未到”活下去。社会认识论今天研究科学的社会性，也恰恰并不意味着放弃“真与假、知识与错误”的区分。</p>
+<p><a class=" wrap external" href="http://link.zhihu.com/?target=https%3A//plato.stanford.edu/entries/epistemology-social/" target="_blank" rel="nofollow noreferrer">Stanford Encyclopedia of Philosophy: Social Epistemology</a></p>
+<p>这其实正好说到评论区里那条最令人叹为观止的高论。</p>
+<p>大意是：你看，古代炼丹家也是观察、实验，然后形成理论；你说他们的观察未必错，只是理论框架错了。那么现代化学不也是观察、实验，然后形成理论吗？<strong>你怎么证明现代化学的理论框架就是正确的？现代化学无非多了些工具而已。</strong></p>
+<p>这种话最麻烦的地方，是乍看之下还真挺像“读过一点科学哲学”。</p>
+<p>仔细一看，属于<strong>哲学词汇量已经到了，逻辑还堵在路上。</strong></p>
+<p>科学社会学里甚至真有一个著名的“symmetry principle”——对称原则：研究一种信念为什么获得社会接受时，不应该看到今天认为正确的理论就只说“因为它是真的”，看到错误理论就突然改用“愚昧、迷信、利益”解释；真实和错误的信念都应该接受社会学解释。</p>
+<p><a class=" wrap external" href="http://link.zhihu.com/?target=https%3A//plato.stanford.edu/entries/scientific-knowledge-social/" target="_blank" rel="nofollow noreferrer">Stanford Encyclopedia of Philosophy：关于科学知识社会学与“对称原则”的讨论</a></p>
+<p>但是注意，人家说的是：</p>
+<p><strong>解释时要对称。</strong></p>
+<p>没说：</p>
+<p><strong>真假也要对称。</strong></p>
+<p>理解炼丹家为什么相信长生丹，和承认长生丹真的能让人不死，中间隔着一个银河系。</p>
+<p>解释占星术为什么曾经拥有精密表格、大学席位和王室赞助，也不等于土星今天真的正在决定你的感情运。</p>
+<p>这类评论干的事情，就是把社会科学里非常有价值的“理解一个错误信念为什么对当事人显得合理”，一脚踹成了最地摊的相对主义：</p>
+<p><strong>既然每个人都有理论框架，那大家都差不多。</strong></p>
+<p>照这么玩下去确实天下太平。</p>
+<p>炼丹有理论，化学有理论。</p>
+<p>占星有星图，天文学也有星图。</p>
+<p>风水研究方位，建筑学也研究方位。</p>
+<p>巫医观察病人，临床医学也观察病人。</p>
+<p>小区门口王大师说自己接收到宇宙能量，物理学家也研究能量。</p>
+<p><strong>都是一套理论嘛，谁还比谁高贵了？</strong></p>
+<p>这不叫怀疑精神。</p>
+<p>这叫<strong>初中政治课学会一句“事物都是发展的”，然后跑到医学院门口宣布《黄帝九鼎神丹经诀》和现代药理学各有千秋。</strong></p>
+<p>现代化学当然可能错，而且肯定还会错。</p>
+<p>问题在于它说 HgS 在某种条件下会发生什么，你可以重新做；它说产生了 Hg，可以收集、称量、鉴定；它说不同汞化合物的吸收率不同，可以做毒代动力学实验；另外一个国家、另外一个实验室、甚至一个不喜欢原作者的人都可以重新验证。古代炼丹术说丹砂经过正确炼制可以使人长生，这个最关键的预测已经等了差不多两千年，迄今没有等到那个可重复的阳性结果。古代汞化学中那些<strong>真的能重复</strong>的部分，今天反而已经被现代化学很好地吸收和解释了。</p>
+<p><a class=" wrap external" href="http://link.zhihu.com/?target=https%3A//pmc.ncbi.nlm.nih.gov/articles/PMC9214491/" target="_blank" rel="nofollow noreferrer">Martelli et al., Exploring the Ancient Chemistry of Mercury</a></p>
+<p>所以拿“现代科学也可能错”给炼丹长生术抬轿，确实属于一种很有喜剧效果的半瓶子怀疑主义：</p>
+<p><strong>先独立发现人类知识不是绝对真理，激动得仿佛休谟刚刚附体；下一秒便推出既然都不是绝对真理，那大家最好五五开。</strong></p>
+<p>照这个逻辑，现代桥梁也会塌，所以结构力学与看生辰八字选桥墩没有本质区别；现代医生也会误诊，所以 CT 和掐指一算都是“各自的理论框架”。</p>
+<p>到了这里已经没有必要再替炼丹史背锅。</p>
+<p><strong>这是逻辑学应该处理的病人。</strong></p>
+<p>评论区讨论到最后，我反而觉得，“古人到底可不可笑”这件事可以有一个很简单的答案。</p>
+<p><strong>可笑。为什么不能笑？</strong></p>
+<p>人类历史里当然有大量荒唐、滑稽甚至惨烈到具有黑色幽默意味的事情。</p>
+<p>但真正有价值的历史感，从来不是强迫自己对一切古人肃然起敬；也不是站在几千年知识积累的最顶端，踩着元素周期表、现代医学、大学教育和互联网，然后得意洋洋地向公元四世纪的人宣布：</p>
+<p>“哈哈，你连汞有毒都搞不明白。”</p>
+<p>更有意思的问题是：</p>
+<p><strong>如果把我们脚下这些东西一块一块抽掉，我们还能聪明多久？</strong></p>
+<p>反过来，如果一个聪明的古人拥有我们今天的学校、仪器、文献体系、实验制度和几百年的知识积累，他又会离我们有多远？</p>
+<p>这大概也是研究炼丹术真正有意思的地方。</p>
+<p>它让我们看到，一群能够认真观察物质变化、能够发明复杂炉鼎、能够积累炮制经验、甚至已经知道某些丹药会毒死人的人，仍然可以在一套庞大而自洽的知识体系里，一步一步走到“服之可以不老不死”。</p>
+<p><strong>他们不是因为没有理性才犯错。</strong></p>
+<p>很多时候，人恰恰能够动用相当多的理性，为一套已经存在的世界观修修补补，使它继续成立。</p>
+<p>这才是炼丹术留给现代人最值得警惕的东西。</p>
+<p>因为丹炉已经熄灭，并不意味着这种事情从此只属于古代。</p>
+<p>我们今天真正应该比古人多拥有的，未必是一颗更加聪明的大脑。</p>
+<p><strong>应该是一套更有能力让聪明人承认自己错了的制度。</strong></p>
 </div>
 </div>
 
 
-<div class="view-more"><a href="https://www.zhihu.com/question/284127430">查看知乎讨论<span class="js-question-holder"></span></a></div>
+<div class="view-more"><a href="https://www.zhihu.com/question/314302015">查看知乎讨论<span class="js-question-holder"></span></a></div>
 
 </div>
 
 
 </div>
 </div><script type=“text/javascript”>window.daily=true</script>]]></content:encoded>
-                <guid isPermaLink="true">http://daily.zhihu.com/story/9794411</guid>
-                <pubDate>Thu, 03 Dec 2026 19:14:09 GMT</pubDate>
+                <guid isPermaLink="true">http://daily.zhihu.com/story/9794434</guid>
+                <pubDate>Fri, 04 Dec 2026 12:33:53 GMT</pubDate>
             </item>
             
             <item>
                 <title>瞎扯 · 如何正确地吐槽</title>
-                <link>http://daily.zhihu.com/story/9794418</link>
-                <description>瞎扯 · 微信头像会影响第一印象吗？ 知乎日报 查看知乎原文 Q：微信头像会影响第一印象吗？ @卟噜卟噜 Beato ：用过这个当工作头像，被领导约谈说太消极 Q：你们见过最雷的同人文是怎么样的？ @kabaneri ：在点进来之前，我一度认为自己是个 xp 自由主义者。。 Q：为什么现在小孩的名字都这么俗？ @卷蛋儿 ：初中的时候有个化学老师，他儿子叫 张奕纯。我们私下都说，化学老师就是不一样，…</description>
-                <content:encoded><![CDATA[<div class="main-img" style="margin-bottom: 20px;"><img src="https://picx.zhimg.com/v2-2a82eb364121a2b8cd0d8d0e05ecd869.jpg?source=8673f162" style="max-width:100%; border-radius: 8px;"></div><div class="main-wrap content-wrap">
+                <link>http://daily.zhihu.com/story/9794437</link>
+                <description>瞎扯 · 每天给你5000元，但是第二天你的存款会自动消失，你愿意吗？ 知乎日报 查看知乎原文 Q：每天给你5000元，但是第二天你的存款会自动消失，你愿意吗？ @治好了也流口水 ：我家楼下有一家蛋炒饭是真的好吃，一碗 4999 ，每天我都要去吃一碗，至于今天是我爸还是我妈在里面炒你别管 Q： 为什么「吃碳水」如今充满贬义色彩？ @大侠 ： Q：动漫中有哪些莫名其妙的说话方式？ @阿兔和猫猫 ：双…</description>
+                <content:encoded><![CDATA[<div class="main-img" style="margin-bottom: 20px;"><img src="https://pic1.zhimg.com/v2-2a82eb364121a2b8cd0d8d0e05ecd869.jpg?source=8673f162" style="max-width:100%; border-radius: 8px;"></div><div class="main-wrap content-wrap">
 <div class="headline">
 
 <div class="img-place-holder"></div>
@@ -827,31 +478,35 @@
 
 
 <div class="question">
-<h2 class="question-title">瞎扯 · 微信头像会影响第一印象吗？</h2>
+<h2 class="question-title">瞎扯 · 每天给你5000元，但是第二天你的存款会自动消失，你愿意吗？</h2>
 
 <div class="answer">
 
 <div class="meta">
-<img class="avatar" src="https://pica.zhimg.com/v2-fc734cfcc0b308e24640f9b5a2d2316d_l.jpg?source=8673f162">
+<img class="avatar" src="https://picx.zhimg.com/v2-fc734cfcc0b308e24640f9b5a2d2316d_l.jpg?source=8673f162">
 <span class="author">知乎日报</span>
 <a href="https://www.zhihu.com/question/None/answer/None" class="originUrl" hidden>查看知乎原文</a>
 </div>
 
 <div class="content">
-<p>Q：<a href="https://www.zhihu.com/question/26833362/answer/2087949443744150924">微信头像会影响第一印象吗？</a></p>
-<blockquote><a class="member_mention" href="/people/9b21c3f6f563c59c448c0da8109334bf">@卟噜卟噜 Beato</a> ：用过这个当工作头像，被领导约谈说太消极</blockquote>
-<p><img class="content-image" src="https://pic-out.zhimg.com/v2-8f12aeb90d4ca12fe7c3d9a274bae53f~resize:1440:q75.png?animatedImageAutoPlay=false&amp;animatedImagePlayCount=1&amp;auth_key=1796263946-0-0-c1d52ec5ad013de7d5faa4461eca6c8a&amp;bizSceneCode=article_draft&amp;expiration=1796263946&amp;incremental=false&amp;mid=b267e0c0b0e4862799a1f6967c10cbb2&amp;overTime=60&amp;precoder=false&amp;protocol=v2&amp;retryCount=3&amp;sampling=false&amp;sceneCode=editor_copy_outbound&amp;source=bfcaadb1" alt=""></p>
-<p>Q：<a href="https://www.zhihu.com/question/53943602/answer/2049379640582595114">你们见过最雷的同人文是怎么样的？ </a></p>
-<blockquote><a class="member_mention" href="/people/3020db09069a29fe0d8b734dcaba82e6">@kabaneri</a> ：在点进来之前，我一度认为自己是个 xp 自由主义者。。</blockquote>
-<p>Q：<a href="https://www.zhihu.com/question/36412943/answer/2019535252733850352">为什么现在小孩的名字都这么俗？</a></p>
-<blockquote><a class="member_mention" href="/people/af75666a325dfab0c2320a30ef74e68c">@卷蛋儿</a> ：初中的时候有个化学老师，他儿子叫 张奕纯。<br>我们私下都说，化学老师就是不一样，张酒精就张酒精，还乙醇。</blockquote>
-<p>Q：<a href="https://www.zhihu.com/question/37635606/answer/2104586757194920737"> 什么是知识的诅咒？</a></p>
-<blockquote><a class="member_mention" href="/people/a5de66a48ca9514b6e5732b8d01e775e">@小明</a> ：在我学会使用 git 之前，我记住了 commit 的所有含义，包含承诺、保证、自杀、犯罪。<br>但是在我学会 git 之后，我看到 commit ，脑海中出现的第一个含义是提交。</blockquote>
-<p>Q：<a href="https://www.zhihu.com/question/1898661390031487881/answer/2104055384742813756">下海 5000 多万年，为什么鲸鱼没有进化出鳃？</a></p>
-<blockquote><a class="member_mention" href="/people/610d7443d4e9807a39b4c5b002a28800">@明月依然</a> ：从鲸鱼的故事能看出，闪充 + 大电池，果然是产品的终极形态</blockquote>
-<hr>
+<p></p>
+<p>Q：<a href="https://www.zhihu.com/question/2100563777120909291/answer/2101701943185892082">每天给你5000元，但是第二天你的存款会自动消失，你愿意吗？</a></p>
+<blockquote><a class="member_mention" href="/people/b2cf405a3725f9037af859db847562a0">@治好了也流口水</a> ：我家楼下有一家蛋炒饭是真的好吃，一碗 4999 ，每天我都要去吃一碗，至于今天是我爸还是我妈在里面炒你别管</blockquote>
+<p>Q：<a href="https://www.zhihu.com/question/2025675769846796561/answer/2078833550670021940"> 为什么</a>「<a href="https://www.zhihu.com/question/2025675769846796561/answer/2078833550670021940">吃碳水</a>」<a href="https://www.zhihu.com/question/2025675769846796561/answer/2078833550670021940">如今充满贬义色彩？</a></p>
+<blockquote><a class="member_mention" href="/people/68a1948a4e71f3a5b07996d625acfd30">@大侠</a> ：</blockquote>
+<p><img src="https://pic-out.zhimg.com/v2-cc74bbbe97b8ae02c5f90fd5afc7021d~resize:1440:q75.png?animatedImageAutoPlay=false&amp;animatedImagePlayCount=1&amp;auth_key=1796351254-0-0-a54f20e599cb1cf361daef0f0cb12571&amp;bizSceneCode=article_draft&amp;expiration=1796351254&amp;incremental=false&amp;mid=b267e0c0b0e4862799a1f6967c10cbb2&amp;overTime=60&amp;precoder=false&amp;protocol=v2&amp;retryCount=3&amp;sampling=false&amp;sceneCode=editor_copy_outbound&amp;source=bfcaadb1" alt=""><img src="https://pic-out.zhimg.com/v2-6883c06ba34dc62f15c0dc176afaee32~resize:1440:q75.png?animatedImageAutoPlay=false&amp;animatedImagePlayCount=1&amp;auth_key=1796351254-0-0-2e555e49dd3b9fd24e08487dd018ced3&amp;bizSceneCode=article_draft&amp;expiration=1796351254&amp;incremental=false&amp;mid=b267e0c0b0e4862799a1f6967c10cbb2&amp;overTime=60&amp;precoder=false&amp;protocol=v2&amp;retryCount=3&amp;sampling=false&amp;sceneCode=editor_copy_outbound&amp;source=bfcaadb1" alt=""></p>
+<p>Q：<a href="https://www.zhihu.com/question/2096732325610533806/answer/2099301316044636266">动漫中有哪些莫名其妙的说话方式？</a></p>
+<blockquote><a class="member_mention" href="/people/902526f2fab0b07f9ee13f6afaceca81">@阿兔和猫猫</a> ：双手捂住耳朵/两手一起后摆然后吼出：乌鲁塞一<br>或者突然害羞低头：哈兹卡西（恥ずかしい）<br>再或者满足神情：哟卡 塔！<br>或者随便吃点什么：五蚂蚁<br>掏出情书，鞠九十度躬——仙贝！请同我交往吧！<br>看着夕阳——无奈一笑：真是拿那小子没办法啊（轻呵）<br>头上绑着（頑張って/勉強）——奋笔疾书</blockquote>
+<p>Q：<a href="https://www.zhihu.com/question/660119449/answer/96045626071">你见过哪些让安全员血压飙升的危险行为或离谱操作？</a></p>
+<blockquote><a class="member_mention" href="/people/478952089a36226fdb601cfb5871bd3d">@小鹿</a> ：什么是心惊肉跳，光是看我就双腿发软了。</blockquote>
+<p><img src="https://pic-out.zhimg.com/v2-b8e67c25020bc26d8609b9bea916e80c~resize:1440:q75.png?animatedImageAutoPlay=false&amp;animatedImagePlayCount=1&amp;auth_key=1796351254-0-0-6a2506d11cd4330c73692467afbe7d55&amp;bizSceneCode=article_draft&amp;expiration=1796351254&amp;incremental=false&amp;mid=b267e0c0b0e4862799a1f6967c10cbb2&amp;overTime=60&amp;precoder=false&amp;protocol=v2&amp;retryCount=3&amp;sampling=false&amp;sceneCode=editor_copy_outbound&amp;source=bfcaadb1" alt=""></p>
+<p>Q：<a href="https://www.zhihu.com/question/5841636420/answer/1964975295133128534">体制内你见到最狠的是什么样？</a></p>
+<blockquote><a class="member_mention" href="/people/844dfae4fb7466972bc00be7e0b62796">@锦衣</a> :多年前，总行效仿感动中国<br>评选自己的「感动X行」年度人物<br>要行内员工投票。<br>我点进去一看，我靠!!!!!!!!!!!!!!!!<br>第一名票数，断层式领先第二名。大概是十倍<br>我心想，这个人到底干了啥????<br>是拉了 100 亿存款，还是放了 100 亿贷款。<br>点进去一看，我是头皮发麻，自己格局太小。<br>该员工在担任境外分行筹备组组长期间，中国外派团队成员被当地反政府武装绑架，在当地军方营救过程中，武装分子开枪枪杀人质，他主动帮他的团队成员挡了 2 枪，把员工护在了身后。<br>看着这个内容,我心潮澎湃的投了神圣的一票。</blockquote>
+<blockquote><hr>
 <p>✨恭喜你发现了（即将成为）知乎最好笑的地方，加入「扯点好笑的」圈子，每天看点段子梗图神回复，一起一本正经地胡说八道吧！</p>
-<div class="RichText-LinkCardContainer"><a class="LinkCard new css-1a2w32z" href="https://www.zhihu.com/ring/host/1979586347799950567?tab=new&amp;tab_id=0" target="_blank"><span class="LinkCard-image"><img class="content-image" src="https://picx.zhimg.com/v2-cc40831259b8877ee1f920e7343d6cae_l.jpg?source=1a5df958" alt=""></span><span class="LinkCard-contents"><span class="LinkCard-title two-line">扯点好笑的</span></span></a></div>
+<div class="RichText-LinkCardContainer"><a class="LinkCard new css-1a2w32z" href="https://www.zhihu.com/ring/host/1979586347799950567?tab=new&amp;tab_id=0" target="_blank"><span class="LinkCard-image"><img src="https://picx.zhimg.com/v2-cc40831259b8877ee1f920e7343d6cae_l.jpg?source=1a5df958" alt=""></span><span class="LinkCard-contents"><span class="LinkCard-title two-line">扯点好笑的</span></span></a></div>
+</blockquote>
+<hr>
 </div>
 </div>
 
@@ -861,8 +516,8 @@
 
 </div>
 </div><script type=“text/javascript”>window.daily=true</script>]]></content:encoded>
-                <guid isPermaLink="true">http://daily.zhihu.com/story/9794418</guid>
-                <pubDate>Thu, 03 Dec 2026 19:14:10 GMT</pubDate>
+                <guid isPermaLink="true">http://daily.zhihu.com/story/9794437</guid>
+                <pubDate>Fri, 04 Dec 2026 12:33:54 GMT</pubDate>
             </item>
             
     </channel>
