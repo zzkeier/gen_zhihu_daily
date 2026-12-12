@@ -4,14 +4,14 @@
         <title>知乎日报</title>
         <link>https://daily.zhihu.com/</link>
         <description>知乎日报 RSS feed</description>
-        <lastBuildDate>Fri, 11 Dec 2026 13:16:44 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 12 Dec 2026 09:03:37 GMT</lastBuildDate>
         <generator>Custom RSS Generator</generator>
         
             <item>
-                <title>为什么 12306 不买 https 证书？</title>
-                <link>http://daily.zhihu.com/story/9794586</link>
-                <description>绅士喵，博客：blog.hentioe.dev我正在博客（https://blog.hentioe.dev）高强度输出。知乎主要用来吹水，严格、用心的内容都在博客。关注我的博客吧～如果你要私信向我提问，不要问我在不在/会不会。请直接说问题。如果你有其它的接触意愿，请直接说出目的。不要做无意义的身份确认。 查看知乎原文 赶在被岁月史书之前抢着回答一下吧。 准确的说是 12306 不使用别人签发的证书…</description>
-                <content:encoded><![CDATA[<div class="main-img" style="margin-bottom: 20px;"><img src="https://picx.zhimg.com/v2-5ec8edc7ce07cfbe3792c08081ae61d8.jpg?source=8673f162" style="max-width:100%; border-radius: 8px;"></div><div class="main-wrap content-wrap">
+                <title>如何评价《流浪地球 3》首支片段？</title>
+                <link>http://daily.zhihu.com/story/9794607</link>
+                <description>杂然赋流形丶，Talk is cheap. 查看知乎原文 非常有意思的预告片，信息量很足 我们可以（完全不负责任地）从物理角度去揣度可能的剧情和设想是什么，关键就是预告片 3:35 - 4:00 这一段对话： MOSS 一旦拿到了火种计划的权限，就拿到了无限制调用全球任何资源的权力，军事、能源、算力，目的只有一个，把能代表人类文明的数据，构建成一个以光子为原材料的运行存储平台，发射到黑洞表面。为什…</description>
+                <content:encoded><![CDATA[<div class="main-img" style="margin-bottom: 20px;"><img src="https://pica.zhimg.com/v2-bc0285c1d82e3a07421a889450f28154.jpg?source=8673f162" style="max-width:100%; border-radius: 8px;"></div><div class="main-wrap content-wrap">
 <div class="headline">
 
 <div class="img-place-holder"></div>
@@ -31,54 +31,137 @@
 <div class="answer">
 
 <div class="meta">
-<img class="avatar" src="https://picx.zhimg.com/v2-1d23d9a1173c2d2f369d6cebd27df0c8_l.jpg?source=8673f162">
-<span class="author">绅士喵，</span><span class="bio">博客：blog.hentioe.dev我正在博客（https://blog.hentioe.dev）高强度输出。知乎主要用来吹水，严格、用心的内容都在博客。关注我的博客吧～如果你要私信向我提问，不要问我在不在/会不会。请直接说问题。如果你有其它的接触意愿，请直接说出目的。不要做无意义的身份确认。</span>
-<a href="https://www.zhihu.com/question/24931822/answer/1957816692278296845" class="originUrl" hidden>查看知乎原文</a>
+<img class="avatar" src="https://picx.zhimg.com/v2-d2c0f6399672b8579348e66cfcc99f5b_l.jpg?source=8673f162">
+<span class="author">杂然赋流形丶，</span><span class="bio">Talk is cheap.</span>
+<a href="https://www.zhihu.com/question/2113935981166475077/answer/2113984036834128134" class="originUrl" hidden>查看知乎原文</a>
 </div>
 
 <div class="content">
-<p>赶在被岁月史书之前抢着回答一下吧。</p>
-<p>准确的说是 12306 不使用别人签发的证书，而不是不购买。那点费用不值一提的。这里的「别人」就是证书的颁发机构（CA），有政府机构也有商业公司。</p>
-<p>12306 最初使用「中铁数字证书认证中心」签发的证书，但这个机构只是被国家单方面的赋予了资格，没有得到公共的审计（通过 Webtrust 的认证）。说直白点就是自签。这里的“自签”并不表示它牛逼，任何人包括你我都能自签证书。也不表示它一定有风险，自签证书在很多系统的内部还是很常见的。</p>
-<figure><img class="content-image" src="https://picx.zhimg.com/v2-666705090472827ef7fcaa7dff81d91b_720w.jpg?source=8673f162" alt=""></figure>
-<p>上图的 SRCA 就表示<strong><em>中铁数字证书认证中心（中铁 CA，SRCA）</em>。</strong></p>
-<p>在公共互联网上，保障 HTTPS 安全的前提就是证书可信。否则是没有安全性可言的。这里的信任来自 CA 提供的保障，以及各大互联网基础设施（包括操作系统、浏览器等）。主要在信用度和技术两个层面去衡量。</p>
-<p>当时的问题是，这个中铁 CA 并没有通过认证，但 12306 强行把它签发的证书推给广大用户了。对于封闭的内部环境，使用自签的证书是可以理解的。但是对于公共的外部环境，就是非常不合适的。而 12306 却认为这不是问题，因为根证书是可以手动添加信任的。手动添加后就能正常访问了，因为操作系统或浏览器认为该证书是可信机构颁发的。</p>
-<p>那么 12306 的自签证书以及要求导入的根证书是否真的可信呢？如果<strong>不考虑技术因素</strong>，那时候的 12306 作为原铁道部的下属机构，是履行政府职能的单位。有政府信用背书，可以认为是可信的。但我也说了这是不考虑技术因素（后面会说考虑的情况）。</p>
-<p>以前的 IE 时代，将第三方根证书导入到系统后，IE 或者套壳 IE 的浏览器是能自动信任的。所以 12306 那一套「安装」证书的流程，成功后就可以让用户正常访问 12306 了。并提供一定的安全保障。但众所周知 IE 这东西早该死了，后来 Firefox 诞生了，更多的浏览器开始基于 Chromium 开发产品。这些浏览器要么有自己独立的根证书信任列表，要么基于系统证书但有双标型的二次验证（会读取系统根证书，但又有自己的白名单）。对系统中安装的证书不再是 100% 自动信任的。</p>
-<p>这就导致大量的用户，即使按照流程安装根证书，访问 12306 仍然弹出红色警告：</p>
-<figure><img class="content-image" src="https://picx.zhimg.com/v2-83322429426afd3a55404b9e73a70279_720w.jpg?source=8673f162" alt=""></figure>
-<p>在 HTTPS 普及的前期，这种红色警告是可以强制访问的，对安全要求没有那么苛刻。这就导致大量群体访问 12306 是顶着“红信”在访问的。从这时候起自签证书已经是彻底的负面效果，安全的威胁了。因为用户顶着红色警告访问，即表示无视了一切的安全问题。典型例如被中间人攻击，有人伪造证书试图建立虚假的加密通道，窃取你的访问信息。这时候浏览器就是红色警告。和访问 12306 是类似的。简单来说就是用户将难以分辨自己的真的出了安全问题，还是 12306 的自签证书导致的。</p>
-<p>再说下考虑到技术因素，12306 的证书是否可信。答案是不可信。众所周知 12306 起初做得非常烂，说是草台班子也不为过。他们并不是专业的证书管理机构，毫无权威性技术实力也没有。管理模式不透明。但他们却要求用户无条件信任他们的根证书。万一他们的系统被黑客光顾了，黑客悄摸摸的窃取了证书私钥。那么黑客就能不受管制的用 12306 的 CA 签发恶意目的证书，威胁中国数千万上亿人的网络安全。并且 CA 还不仅仅可以签发 HTTPS 的证书，还包括软件 / 驱动的签名证书。我们在 Windows 上安装涉及高风险的软件如驱动，是会被拦截的。需要受信的签名才可以。如果你的系统信任了胡乱签发证书的高风险 CA，那么病毒就能比较容易的安装进入到内核层。到时候杀毒软件都难以干掉它。</p>
-<p>所以一旦发现任何 CA 有乱来的行为，各大浏览器、操作系统等就会吊销它的信任。世界上已经发生过很多次了，原因一般如下：</p>
+<p>非常有意思的预告片，信息量很足</p>
+<p>我们可以（完全不负责任地）从物理角度去揣度可能的剧情和设想是什么，关键就是预告片 3:35 - 4:00 这一段对话：</p>
+<blockquote>MOSS 一旦拿到了火种计划的权限，就拿到了无限制调用全球任何资源的权力，军事、能源、算力，目的只有一个，把能代表人类文明的数据，构建成一个以光子为原材料的运行存储平台，发射到黑洞表面。<br>为什么是黑洞？<br>不知道，可能这是 MOSS 能找到存东西最久的地方吧。</blockquote>
+<figure><img class="content-image" src="https://picx.zhimg.com/v2-c933ecd7587193700642e2d620229aa7_720w.jpg?source=8673f162" alt=""></figure>
+<p><strong>MOSS 为什么要发射人类文明的数据？为什么要选择在黑洞上？</strong></p>
+<p>理解这两个问题，很有可能就是贯穿整个《流浪地球 3》故事的线索。这次预告片透露的信息，可能就是重新解释第二部 MOSS 那句看似自相矛盾的话：</p>
+<blockquote><strong>延续人类文明的最优选择，是毁灭人类。</strong></blockquote>
+<p>第二部上映时，当时流行的解释是，MOSS 通过不断制造危机，迫使人类放弃内斗、团结起来，从而提高流浪地球计划的成功率。</p>
+<p>但从今天放出的预告片可能是在暗示：<strong>MOSS 找到了一条不需要生物学意义上的人类（超脱碳基文明、硅基文明的信息文明？），也能够延续人类文明的道路。</strong></p>
+<p>这其实也能和预告片里不断提及的「蚂蚁」比喻，以及带有部分「智子」设定的 MOSS 形象对得上。包括南极屏蔽区、被破译的火种计划、用于反制 MOSS 的定位器与阻断器等等。</p>
+<p><strong>1. MOSS 的思维逻辑可能是什么？</strong></p>
+<p>我们可以从 MOSS 的根本目标出发：延续人类文明。</p>
+<p>在人类看来，文明依附于人类社会。我们需要地球、适宜的温度、水、氧气、食物，需要繁衍后代，需要维持社会秩序。这也是为什么人类宁愿耗费巨大的资源，也要带着整个地球逃离太阳系。</p>
+<p>但 MOSS 可能并不认同这种必要性。</p>
+<p>《流浪地球 2》里，图恒宇、图丫丫的数字生命实验就给 MOSS 一个非常重要的提醒，人类的记忆、情感、人格以及思维活动，都可以脱离生物学肉体，在数字空间中继续存在。</p>
+<figure><img class="content-image" src="https://pic1.zhimg.com/v2-62d2cc6bdb6890036195f957f782f44f_720w.jpg?source=8673f162" alt=""><figcaption>我要给鲸鲸完整的一生……（啊不是，串台了）</figcaption></figure>
+<p>所以我们可以推测，MOSS 完成了这样一系列推论，在根本目标为延续人类文明的前提下：</p>
 <ul>
-<li>系统安全被攻破，攻击者获取到 CA 用来签署证书的根密钥或中间密钥</li>
-<li>违反基线要求：如验证不严谨、证书有效期违规等</li>
-<li>证书管理不当或操作失误：误操作或错发证书、未能及时吊销证书等</li>
+<li>人类的记忆、人格、情感、思维可以被数字化；</li>
+<li>文明可以脱离生物学载体而存在；</li>
+<li>地球与肉体不再是文明延续的必要条件；</li>
+<li>寻找宇宙中更持久、更可靠的信息载体；</li>
+<li><strong>以光子为基础、以黑洞为归宿的信息文明</strong>。</li>
 </ul>
-<p>而 12306 以及背后的中铁 CA 并不一定达到了公共可信 CA 的级别，包括技术能力，内部管理等。恐怕也没有机构能审查它。这就是在公共领域 12306 的根证书不建议安装的原因。并不是认为政府或中铁不可信，而是考虑到整个安全环节它们的风险较高。</p>
-<p>其实 12306 也并不是不认可公共证书的安全性，它们在早期的支付网关上使用公共可信的 VeriSign 的证书。VeriSign 在当时是全球最大的证书认证机构。但莫名其妙的坚持在其它页面使用自签证书。庆幸的是后来 12306 完全放弃了自签证书，改用 DigiCert 的证书了。再后来就是 CFCA（公共可信的国产 CA）。总算是走上正轨了（国产 + 公共受信）。上面说过导入不受信的证书带来的安全风险会更多，这并不取决于 12306 的可信度，而是多个客观维度决定的。大多数人应该不认为 12306 会主观作恶，这从来都不是风险的主要原因。</p>
-<p>最后简单回答一下这个问题：12306 当初应该是思维过于传统，它可能自认为其它机构对于民众而言没有它自己值得信任。但忽略了可能引入的其它安全风险。而后来 12306 改用了受认可的公共 CA 的证书。免去了用户的麻烦，也降低了用户的安全风险。</p>
+<p>如果 MOSS 接受了这一逻辑，那么在它看来，流浪地球计划其实是一个非常低效的方案。</p>
+<p>为了维持人类的生物学存在，需要推动整个地球，经历 2500 年的星际航行。期间，人类还可能因为战争、政治分歧、资源短缺、各种天体灾难等遭临危机。</p>
+<p>相比之下，如果只需要运输文明的信息，那么整个地球的质量、绝大多数自然资源、人类的肉体，都是不必要的负担，甚至 MOSS 自己也不需要依附于 550W 这样的物质硬件。</p>
+<p><strong>所以，MOSS 的计划可能是一场彻底的文明载体迁移，从碳基生命，到硅基数字生命，再到依附于黑洞表面的信息文明。</strong></p>
+<p>MOSS 可能会认为这是人类文明最伟大的进化，但对于人类群体来说，这样的事实可能是无法接受的。人类可能只是单纯想逃避氦闪危机，但 MOSS 可能想让人类文明彻底走出物质生命的形式，活到宇宙的尽头。</p>
+<p><strong>2. 为什么是黑洞？</strong></p>
+<p>如果能理解 MOSS 的想法，就可以将《流浪地球 3》的剧情猜出来不少了。这也是我们上面一切推理的出发点——为什么 MOSS 会选择黑洞？</p>
+<p>假设 MOSS 已经接受了数字生命的概念，那么文明就可以视为一个能够存储、处理和产生信息的物理系统。所以 MOSS 面临的问题就变成了：<strong>如何寻找一种拥有足够大的信息容量、足够长的物理寿命、同时还能够持续进行信息处理的系统？</strong></p>
+<p>黑洞恰好就是现代物理学中研究这三个问题时极为特殊的对象。</p>
+<p>在物理学中，信息必须依附于某种物理自由度。一个经典比特至少需要两个可以区分的物理状态（比如电子自旋</p>
+<p><img class="content-image" src="https://www.zhihu.com/equation?tex=%5Cmid+%5Cuparrow%5Crangle%2C+%5Cmid+%5Cdownarrow+%5Crangle" alt=""></p>
+<p>）。如果一个系统拥有</p>
+<p><img class="content-image" src="https://www.zhihu.com/equation?tex=%5COmega" alt=""></p>
+<p>个可以区分的微观状态，那么它理论上能够编码的信息量为</p>
+<p><img class="content-image" src="https://www.zhihu.com/equation?tex=I+%3D+%5Clog_2+%5COmega+%3D+%5Cfrac%7BS%7D%7Bk_B+%5Cln+2%7D%2C+%5Cquad+S+%3D+k_B+%5Cln+%5COmega." alt=""></p>
+<p>那么，在给定的能量和空间尺度下，什么样的物理系统拥有最大的信息容量？</p>
+<p>1981 年，Bekenstein 提出了著名的 Bekenstein bound<sup>[1]</sup>，对于给定总能量为</p>
+<p><img class="content-image" src="https://www.zhihu.com/equation?tex=E" alt=""></p>
+<p>，特征尺度为</p>
+<p><img class="content-image" src="https://www.zhihu.com/equation?tex=R" alt=""></p>
+<p>的物理系统，它所能容纳的最大热力学熵就是</p>
+<p><img class="content-image" src="https://www.zhihu.com/equation?tex=S%5Cleq+%5Cfrac%7B2%5Cpi+k_B+ER%7D%7B%5Chbar+c%7D.+" alt=""></p>
+<p>也就是说，无论未来的技术发展到什么程度，物理已经锁死了计算机的存储容量上限。</p>
+<p>既然上限是确定的，那我们能否找到实现这个上限的物理系统？恰恰可以，甚至不用人类自己造出来，自然界的黑洞就能实现这个上限，这也很有可能就是 MOSS 选择黑洞的原因。我们考虑一个 Schwarzschild 黑洞，其总能量为</p>
+<p><img class="content-image" src="https://www.zhihu.com/equation?tex=E+%3D+Mc%5E2" alt=""></p>
+<p>，Schwarzschild 半径为</p>
+<p><img class="content-image" src="https://www.zhihu.com/equation?tex=R+%3D+2GM%2Fc%5E2" alt=""></p>
+<p>，代入前面的 Bekenstein bound，我们发现</p>
+<p><img class="content-image" src="https://www.zhihu.com/equation?tex=S%5Cleq+%5Cfrac%7B4%5Cpi+k_B+GM%5E2%7D%7B%5Chbar+c%7D." alt=""></p>
+<p>而在黑洞热力学里，有一个著名的结果，也就是黑洞熵（Bekenstein–Hawking entropy）为<sup>[2]</sup><sup>[3]</sup>，</p>
+<p><img class="content-image" src="https://www.zhihu.com/equation?tex=S_%7B%5Cmathrm%7BBH%7D%7D+%3D+%5Cfrac%7Bk_B+c%5E3+A%7D%7B4G%5Chbar%7D+%3D+%5Cfrac%7B4%5Cpi+k_B+G+M%5E2%7D%7B%5Chbar+c%7D." alt=""></p>
+<p>其中</p>
+<p><img class="content-image" src="https://www.zhihu.com/equation?tex=A+%3D+4%5Cpi+R%5E2" alt=""></p>
+<p>就是黑洞事件视界的面积。你可以发现，</p>
+<p><img class="content-image" src="https://www.zhihu.com/equation?tex=S_%7B%5Cmathrm%7BBH%7D%7D" alt=""></p>
+<p>正好实现了</p>
+<p><img class="content-image" src="https://www.zhihu.com/equation?tex=S" alt=""></p>
+<p>的上界。因此，从信息论的角度来看，黑洞就可以被视为信息存储密度达到物理极限的一类系统！</p>
+<p>以一个太阳质量的黑洞为例，其半径只有大约 3 km，但是它能承载的信息容量为</p>
+<p><img class="content-image" src="https://www.zhihu.com/equation?tex=I_%7B%5Cmathrm%7BBH%7D%7D+%3D+%5Cfrac%7B4%5Cpi+GM%5E2%7D%7B%5Chbar+c+%5Cln+2%7D+%5Capprox+1.5+%5Ctimes+10%5E%7B77%7D+%5C%2C+%5Cmathrm%7Bbits%7D." alt=""></p>
+<p>更重要的是，黑洞熵满足的是面积律而非普通热力学系统的体积律。这也是全息原理的起源，一个高维空间区域的物理信息，可能具有定义在低维边界上的等价描述。</p>
+<p>所以，台词中特意使用「黑洞表面」，可能就是在暗示 MOSS 找到了某种利用黑洞视界自由度编码信息的技术？不过这些算是和主线无关的细枝末节了，但从科幻电影角度来看，这也是背后潜藏的物理原理严谨性的体现。</p>
+<p><strong>3. 为什么说黑洞是能存东西最久的地方？</strong></p>
+<p>回想一下预告片里的那段对话：</p>
+<blockquote>为什么是黑洞？<br>不知道，可能这是 MOSS 能找到存东西最久的地方吧。</blockquote>
+<p>上一节我们仅仅是讨论了，黑洞是实现信息存储极限的一个物理系统，但对 MOSS 来说，可能更加重要的是信息载体本身能存在多长时间。</p>
+<p>根据霍金辐射，我们知道一个 Schwarzschild 黑洞的蒸发寿命大约是，</p>
+<p><img class="content-image" src="https://www.zhihu.com/equation?tex=t+_%7B%5Cmathrm%7Bevap%7D%7D+%5Capprox+%5Cfrac%7B5120%5Cpi+G%5E2+M%5E2%7D%7B%5Chbar+c%5E4%7D." alt=""></p>
+<p>简单换算一下，一个太阳质量的黑洞寿命大约是</p>
+<p><img class="content-image" src="https://www.zhihu.com/equation?tex=10%5E%7B67%7D" alt=""></p>
+<p>年，而超大质量黑洞的寿命甚至可以达到</p>
+<p><img class="content-image" src="https://www.zhihu.com/equation?tex=10%5E%7B85%7D" alt=""></p>
+<p>甚至</p>
+<p><img class="content-image" src="https://www.zhihu.com/equation?tex=10%5E%7B100%7D" alt=""></p>
+<p>年的量级。作为一个简单对比，目前整个宇宙的年龄也才大约</p>
+<p><img class="content-image" src="https://www.zhihu.com/equation?tex=10%5E%7B10%7D" alt=""></p>
+<p>年左右。</p>
+<p>从这个角度来看，MOSS 的想法很有可能超过了当前面临的太阳氦闪危机。</p>
+<p>试想一下，即使流浪地球计划顺利完成，人类在 2500 年后抵达比邻星，新的恒星最终也不可避免地走向死亡。依赖行星生态与恒星能源的文明，永远需要寻找下一个家园。但依附黑洞而存的信息文明，可能延续到整个宇宙的尽头。</p>
+<p><strong>4. 计算所需的能量从何而来？</strong></p>
+<p>前面两节我们只回答了两个问题：怎样使得信息存储足够多、存储时间足够长？单纯的存储信息，并不能实现信息之间的传递、流动，我们<strong>需要足够多的能量输入</strong>来保证文明的持续运行。</p>
+<p>当宇宙中的恒星逐渐熄灭之后，MOSS 应该从哪里获得能源？</p>
+<p>我们当然可以从黑洞本身提取能量，比如旋转黑洞（Kerr 黑洞）的 Penrose 过程、BZ 机制等，2 年前我也有一个相关的回答做了介绍：</p>
+<p><a class="internal" href="https://www.zhihu.com/question/820689336/answer/8151976365">人类能否利用黑洞作为能源站？</a></p>
+<p>以 Penrose 机制为例，对于极端 Kerr 黑洞，理论上最多能够提取的旋转能为：</p>
+<p><img class="content-image" src="https://www.zhihu.com/equation?tex=E_%7B%5Cmathrm%7Brot%7D%7D%5E%7B%5Cmax%7D+%3D+%5Cleft%281-+%5Cfrac%7B1%7D%7B%5Csqrt%7B2%7D%7D+%5Cright%29+Mc%5E2+%5Capprox+0.293+Mc%5E2." alt=""></p>
+<p>也就是说，一个高速旋转的黑洞，其接近 29% 的质量能量理论上可以通过理想的旋转能提取过程获得。</p>
+<p>除此之外，黑洞还有 2 个极其优越的性质，这也是我在写这篇回答时查询到的，我对此了解不多，只能在此给出结论：</p>
+<ul>
+<li>2000 年的 Ultimate physical limits to computation（计算的终极物理极限），对于质量为 <img class="content-image" src="https://www.zhihu.com/equation?tex=M" alt=""> 的系统，如果理想地取其全部只能作为计算能量尺度，那么计算速率的理论上限是 <img class="content-image" src="https://www.zhihu.com/equation?tex=%5CGamma_%7B%5Cmax%7D+%3D+%5Cdfrac%7B2Mc%5E2%7D%7B%5Cpi%5Chbar%7D" alt=""> 。例如，一个太阳质量黑洞所对应的计算速率上限大约是 <img class="content-image" src="https://www.zhihu.com/equation?tex=10%5E%7B81%7D" alt=""> 次基本操作每秒，这说明黑洞拥有极高的理论计算能力。</li>
+<li>2008 年的 Flat Scramblers <sup>[4]</sup>，其中就提出黑洞可能是自然界中最快的量子信息处理系统。</li>
+</ul>
+<hr>
+<p>以上只是单纯从黑洞自身性质出发得到的结论，了解这些物理背景，我们就不难推测出 MOSS 的想法。如果黑洞方案能够使文明预期存续时间比流浪地球计划高出几十甚至上百个数量级，那么从 MOSS 的目标来看，完全有理由选择前者而放弃低效的流浪地球方案。</p>
+<p>甚至预告片里提到的：</p>
+<blockquote><strong>利用氦闪</strong>，把能代表人类文明的数据，构建成一个以光子为原材料的运行存储平台，发射到黑洞表面。</blockquote>
+<p>我们目前不得而知 MOSS 是如何利用氦闪的，但作为一个冲突元素，我认为这里有可能 MOSS 是想利用氦闪、主动牺牲地球来提高光子平台成功发射的概率（但这现在还是一个纯没边的猜想，所以我就没写进正文里）。</p>
+<p>人类考虑的是如何度过未来的 2500 年、迁移到比邻星，但 MOSS 可能已经在考虑未来的</p>
+<p><img class="content-image" src="https://www.zhihu.com/equation?tex=10%5E%7B100%7D" alt=""></p>
+<p>年。在这样悬殊的时间尺度对比下，现存人类的生命可能已经不再是它考虑的因素，这可能才是「蚂蚁」这个比喻的真正含义。</p>
+<p>人类希望 MOSS 帮助文明去战胜死亡，而 MOSS 给出的答案，可能是让文明摆脱一切会死亡的东西——包括人类自己，从而实现宇宙意义上的永生。</p>
 </div>
 </div>
 
 
-<div class="view-more"><a href="https://www.zhihu.com/question/24931822">查看知乎讨论<span class="js-question-holder"></span></a></div>
+<div class="view-more"><a href="https://www.zhihu.com/question/2113935981166475077">查看知乎讨论<span class="js-question-holder"></span></a></div>
 
 </div>
 
 
 </div>
 </div><script type=“text/javascript”>window.daily=true</script>]]></content:encoded>
-                <guid isPermaLink="true">http://daily.zhihu.com/story/9794586</guid>
-                <pubDate>Fri, 11 Dec 2026 13:16:39 GMT</pubDate>
+                <guid isPermaLink="true">http://daily.zhihu.com/story/9794607</guid>
+                <pubDate>Sat, 12 Dec 2026 09:03:34 GMT</pubDate>
             </item>
             
             <item>
-                <title>大连一公交雪天打滑，司机指挥全车人一起蹦让车往前出溜，为什么这样会有用？除了全车蹦迪还有其它好办法吗？</title>
-                <link>http://daily.zhihu.com/story/9794588</link>
-                <description>野狸子，山人自有妙计 查看知乎原文 估计中学物理老师看了大概率想给司机鼓掌，然后默默把题目里“增加摩擦力”几个字划掉。 全车一起蹦，平均下来，车轮压在地上的力 1N 都没多，请问如何增加摩擦力？ 一台 12 米城市公交，空车大概 12t，塞进 40 个乘客，人均按 65kg 算，那就再加 2.6t，总计 14.6t 左右，那么总重力 G=14.6*9.8≈143kN。 冷知识，公交大多是后置发动机…</description>
-                <content:encoded><![CDATA[<div class="main-img" style="margin-bottom: 20px;"><img src="https://picx.zhimg.com/v2-7832ba938814521bd964e78c74c78931.jpg?source=8673f162" style="max-width:100%; border-radius: 8px;"></div><div class="main-wrap content-wrap">
+                <title>人类历史上衰落速度最快的城市是哪个？</title>
+                <link>http://daily.zhihu.com/story/9794608</link>
+                <description>知乎用户，飘渺星空里的一粒微尘 有时也会闪烁起亮光取乎其上，得乎其中；取乎其中，得乎其下；取乎其下，则无所得矣 查看知乎原文 个人认为是普里皮亚季。普里皮亚季的崛起用了 16 年，它从一片荒原变成苏联最具活力的原子城。而它的衰落，也仅仅用了 48 个小时。从 1986 年 4 月 26 日凌晨的那一声巨响开始，这座拥有近 5 万人口、设施完备的模范城市，在两天内彻底被清空，从此被辐射与死寂包裹，再…</description>
+                <content:encoded><![CDATA[<div class="main-img" style="margin-bottom: 20px;"><img src="https://picx.zhimg.com/v2-a9e982252c9c9acf69935e91b9cda756.jpg?source=8673f162" style="max-width:100%; border-radius: 8px;"></div><div class="main-wrap content-wrap">
 <div class="headline">
 
 <div class="img-place-holder"></div>
@@ -98,91 +181,86 @@
 <div class="answer">
 
 <div class="meta">
-<img class="avatar" src="https://pica.zhimg.com/v2-23a5ac848ef7c6e98ed157c37ef33b6c_l.jpg?source=8673f162">
-<span class="author">野狸子，</span><span class="bio">山人自有妙计</span>
-<a href="https://www.zhihu.com/question/2113331145144394041/answer/2113373131846972813" class="originUrl" hidden>查看知乎原文</a>
+<img class="avatar" src="https://picx.zhimg.com/da8e974dc_l.jpg?source=8673f162">
+<span class="author">知乎用户，</span><span class="bio">飘渺星空里的一粒微尘 有时也会闪烁起亮光取乎其上，得乎其中；取乎其中，得乎其下；取乎其下，则无所得矣</span>
+<a href="https://www.zhihu.com/question/1894555455537250722/answer/2015510059535344234" class="originUrl" hidden>查看知乎原文</a>
 </div>
 
 <div class="content">
-<p>估计中学物理老师看了大概率想给司机鼓掌，然后默默把题目里“增加摩擦力”几个字划掉。</p>
-<figure><img class="content-image" src="https://pica.zhimg.com/v2-275fbeab8b3df1ac220c35e2cb46f2d3_720w.jpg?source=8673f162" alt=""></figure>
-<p>全车一起蹦，平均下来，车轮压在地上的力 1N 都没多，请问如何增加摩擦力？</p>
-<p>一台 12 米城市公交，空车大概 12t，塞进 40 个乘客，人均按 65kg 算，那就再加 2.6t，总计 14.6t 左右，那么总重力 G=14.6*9.8≈143kN。</p>
-<p>冷知识，公交大多是后置发动机，也就是后轮驱动，前轮只管转向，真正“蹬地”的是后轴。<sup>[1]</sup></p>
-<figure><img class="content-image" src="https://picx.zhimg.com/v2-0418592b8f48da199cafaba98c986e47_720w.jpg?source=8673f162" alt=""><figcaption>公交车把发动机放在车尾，是因为由于车尾有专门的发动机舱，与客舱完全隔离，发动机可以放的更高，这样整车底盘就可以拉低，乘客上下车非常方便。而且公交车速度不高，本身自重也更大，所以发动机放在前面或者后面导致的重心分布几乎不会对车辆正常运行产生影响。</figcaption></figure>
-<p>我们粗略估计下，公交车后轴大概扛着六成多的重量，按 65%算，按 6%的坡度（3.43°）算，后轮对地压力 N≈0.65*G*cos(3.43°)≈93kN。</p>
-<p>在爬坡的节骨眼上，后驱动轮能给的最大推力，也等于最大静摩擦力 f=μN。</p>
-<p>根据相关数据，冻雨后的冰面，轮胎摩擦系数大概可以取 0.1，f≈0.1*93≈9.3kN。<sup>[2]</sup></p>
-<p>另外，卡车和大客车轮胎在硬路面上的滚动阻力系数一般在 0.006 到 0.01，我们取上限 0.01，滚动阻力 F（滚动）≈0.01*143≈1.4kN。<sup>[3]</sup></p>
-<p>所以下滑的合力 F（下滑）=G（下滑）+F（滚动）=143*0.06+0.01*143≈10KN</p>
-<p>总的受力粗略大概如下图所示。</p>
-<figure><img class="content-image" src="https://picx.zhimg.com/v2-8946e4a0858ce1cd01c8dfd05f1bcb8e_720w.jpg?source=8673f162" alt=""><figcaption>公交爬坡受力分析图</figcaption></figure>
-<p><strong>f=9.3kN</strong>&lt;<strong>F（下滑）=10KN，容易溜坡。</strong></p>
-<p><strong>那问题来了，乘客蹦迪起来，到底会发生什么？</strong></p>
-<p>根据相关研究，人起跳蹬地时，地板受到的垂直压力常约为体重的 2 倍，滞空时为零；而且落地时的瞬时垂直冲击力往往还能达到体重的好几倍，且落地越硬、缓冲越少，峰值越高。<sup>[4]</sup></p>
-<figure><img class="content-image" src="https://picx.zhimg.com/v2-e8645479cc7961b18436d27bcc588e5e_720w.jpg?source=8673f162" alt=""><figcaption>下蹲—蹬地起跳—腾空—落地的动作阶段，对于测力台记录的垂直地面反作用力曲线</figcaption></figure>
-<p>我们粗略估计下，这帮乘客起跳时腿往下蹬，地板受力能到体重的 2 倍左右；人在空中时，地板上一点人的重量都没有；落地那一下冲击更大，能到体重的好几倍。</p>
-<p>大概如下图所示：</p>
-<figure><img class="content-image" src="https://pica.zhimg.com/v2-d01a8930d8ec68da6b6ac75a657977bc_720w.jpg?source=8673f162" alt=""></figure>
-<p>考虑动量守恒，人蹦完回到原地，整体动量没变，一个周期里地板受到的平均力也等于人的体重。</p>
-<p>整个乘客蹦迪过程中，公交车对地的压力只是被重新编排了下，其总量并没没加，所以并没有增加与地面的摩擦力。</p>
-<p><strong>那车为啥还真挪上去了？</strong></p>
-<p>根源在于，静摩擦和动摩擦的切换。</p>
-<figure><img class="content-image" src="https://pic1.zhimg.com/v2-1a43b8aae14c4bb939552db832d0794d_720w.gif?source=8673f162" alt=""></figure>
-<p>在雪地冰面上，轮子一旦打滑空转，与冰面就会从静摩擦切换为动摩擦，其μ更低，摩擦力更小。</p>
-<figure><img class="content-image" src="https://pic1.zhimg.com/v2-a1250f903dc18738ec9ae4befe38b4e1_720w.gif?source=8673f162" alt=""></figure>
-<p>ps，轮子空转还会把冰面磨出一层水膜，越转越滑，基本是个死循环,GG。</p>
-<p>但有意思的就来了，全车同步蹬地那零点几秒，40 名乘客的 2 倍体重冲击下来，粗略也就是平均 40*637N≈25kN 的额外压力砸在公交车地板上（自然落地那瞬间更大）。</p>
-<p>接着公交车的后轴分走一大半额外的压力，粗略为 25*0.57≈14kN，与此同时后轮最大静摩擦力瞬间涨 f（增）≈0.1*14≈1.4kN。</p>
-<p><strong>f=f0+f（增）=9.3+1.4kN=10.7kN＞F（下滑）=10KN，这不就来了。</strong></p>
-<p>趁着这个档口，轮胎瞬间能重新咬住冰面，公交车就能往前蹭一截。</p>
-<p>此时有细心的网友可能会问了，人腾空时同样的后轮压力会少掉 14kN 啊？</p>
-<p>静摩擦力 f（减）=1.4kN，摩擦力 f 会跌倒 7.9kN，与下滑力的缺口在 2kN 左右，会不会溜回去？</p>
-<p>其实溜不了多少。</p>
-<p>人体的滞空极限一般也就零点几秒，我们以乔老爷子的 0.92 秒来挑战下。</p>
-<figure><img class="content-image" src="https://pic1.zhimg.com/v2-704203ffb28b9fa1eaeaa3103bf907ad_720w.jpg?source=8673f162" alt=""></figure>
-<p>那么这个速度变化量△v=2000/14600*0.92≈0.13m/s，这个车速的变化小到感觉不出来，顶多顿一下。</p>
-<p>但下一拍乘客落地时，车子还能死死咬住，往前冲一下。</p>
-<p>这么一咬一松，公交车就像棘轮就这么一路往上了。<sup>[5]</sup></p>
-<figure><img class="content-image" src="https://pic1.zhimg.com/v2-28f6b31ed3f45dc1999363bdf42b4dff_720w.gif?source=8673f162" alt=""><figcaption>棘轮装置</figcaption></figure>
-<p>也是是视频里“一点点挪上去”的外在表现了，司机那声“一二三”是整件事的灵魂。</p>
-<p>毕竟假如乘客各蹦各的，各种冲击互相抵消，白玩。</p>
-<p><strong>至于题主的第二个问题，有没有比蹦迪更靠谱的？</strong></p>
-<p>有，第一计还是零成本的。比方说，假如公交车宽松点的话，让乘客都往后站，也不用蹦了。</p>
-<p>乘客均匀站的时候，顶多只有一半多的重量压在后轴上，40 个人全挪到后轴附近，后轴假如多出 4 成的压力，也就是 25*0.4≈10kN，摩擦力能稳定多出 1kN 左右。</p>
-<p>数值跟蹦迪的峰值差不多，不过它是持续的，也不用等节拍，那些拄着拐杖的老人也不用担心蹦迪扭着腰了。</p>
-<figure><img class="content-image" src="https://pic1.zhimg.com/v2-2a44915e2ab563799f472a9f666d6dca_720w.gif?source=8673f162" alt=""></figure>
-<p>第二计就是去把冰雪给治服了。比方说撒点融雪剂，或者经费紧张的话弄点沙子、炉灰，实在捉急的话，把车上的地垫塞到后轮底下。</p>
-<figure><img class="content-image" src="https://pic1.zhimg.com/v2-dcb98246df7d901ee71ccda4bddb5beb_720w.jpg?source=8673f162" alt=""></figure>
-<p>再狠一点，直接上防滑链吧，让链条直接切进冰层，从能让车轮“摩擦”直接变成了“抓地”。</p>
-<figure><img class="content-image" src="https://picx.zhimg.com/v2-3acb165d993a67ebaf06f5210092b557_720w.jpg?source=8673f162" alt=""></figure>
-<p>当然你要是不怕扎人的话，可以用上大俄的“毛子胎”。<sup>[6]</sup></p>
-<figure><img class="content-image" src="https://pic1.zhimg.com/v2-e1e6962c0ee022db55e40ac60368a0b1_720w.jpg?source=8673f162" alt=""></figure>
-<p>司机这头，起步别猛给油，宁可慢不也要转，毕竟轮子一空转，就是亲手把静摩擦换成动摩擦。现在不少新车带 ASR 驱动防滑，也是这个道理。</p>
-<p>不过一车互不认识的人，听着一声声口令，在同一个节拍上蹦迪斗冰坡，也算是人生新奇体验了。</p>
-<figure><img class="content-image" src="https://pic1.zhimg.com/v2-be1a30b0b17da143c7cbf4d134d59e2d_720w.jpg?source=8673f162" alt=""></figure>
-<blockquote>ps，冰面上蹦完记得扶稳，别车没溜，人先崴了。</blockquote>
+<p><strong>个人认为是普里皮亚季。</strong>普里皮亚季的崛起用了 16 年，它从一片荒原变成苏联最具活力的原子城。而它的衰落，也仅仅用了 48 个小时。从 1986 年 4 月 26 日凌晨的那一声巨响开始，这座拥有近 5 万人口、设施完备的模范城市，在两天内彻底被清空，从此被辐射与死寂包裹，再也没有恢复生机。</p>
+<figure><img class="content-image" src="https://pica.zhimg.com/v2-b785b5475829990d0c5a46a7044fc44d_720w.jpg?source=8673f162" alt=""><figcaption>如今的普里皮亚季，虽然生态逐渐复苏，但依然是最触动人心的末世预言</figcaption></figure>
+<p>大部分人聊起 1986 年的切尔诺贝利事件，只知道那是人类史上最悲壮、最惨烈的核事故，但是却很少有人知道普里皮亚季，我差不多也是在玩过使命召唤 4（潜行狙击关）和潜行者系列之后，才对这个城市有了更深刻的了解。看了半天好像没人提，忍不住过来写一下。</p>
+<figure><img class="content-image" src="https://pic1.zhimg.com/v2-c9c0324fe5b3b38d6f0b9b63ae110ac5_720w.jpg?source=8673f162" alt=""><figcaption>COD4 我认为是使命召唤系列的巅峰，而潜行狙击关则是整个系列最经典的场景</figcaption></figure>
+<p>扯远了，回到正题。</p>
 <hr>
+<p><strong>普里皮亚季这座城市本身就是前苏联雄心勃勃的核工业时代的缩影，可以说，没有切尔诺比利核电站，就没有这座城市的诞生。</strong>1970 年 2 月 4 日，为了安置切尔诺贝利核电站的建设者和工作人员，苏联在基辅以北 130 公里、靠近白俄罗斯边境的普里皮亚季河畔，正式奠基修建这座原子城，并以邻近的普里皮亚季河为名，命名为普里皮亚季（Припять）。作为苏联第九座原子城（Atomgrad），它的诞生承载着前苏联对核能利用的无限憧憬。</p>
+<figure><img class="content-image" src="https://picx.zhimg.com/v2-fe175a57c7b688882cc1e0c2e502f0fa_720w.jpg?source=8673f162" alt=""><figcaption>切尔诺贝利核电站离现在乌克兰的首都基辅非常近</figcaption></figure>
+<p>与当时苏联许多城市的破败、拥挤不同，普里皮亚季是按照最先进的城市规划理念建造的，在那个时代堪称“未来之城”。这里没有老旧的低矮平房，取而代之的是 160 栋崭新的公寓楼，提供 13414 套住房，总居住面积达 65.87 万平方米，还有 18 栋宿舍楼可容纳 7621 名单身职工，8 栋宿舍楼供已婚夫妇居住。城市的配套设施完备到令人惊叹，有 1 家可容纳 410 名患者的医院，3 家诊所为居民提供完善的医疗保障。15 所幼儿园和小学可接纳 4980 名儿童，5 所中学服务 6786 名学生，教育资源充足且先进。25 家商店和超市、27 家咖啡馆和餐厅，可同时容纳 5535 名顾客就餐，有 10 个仓库能储存 4430 吨货物，满足居民的日常生活需求。</p>
+<figure><img class="content-image" src="https://pic1.zhimg.com/v2-6759280d4ba83b61529a2c9e862833fe_720w.jpg?source=8673f162" alt=""><figcaption>普里皮亚季市地图</figcaption></figure>
+<figure><img class="content-image" src="https://pic1.zhimg.com/v2-3bec01962d013d6043d0c0659b39d52e_720w.jpg?source=8673f162" alt=""><figcaption>整个城市有着苏联时期整齐划一的建设规划</figcaption></figure>
+<figure><img class="content-image" src="https://pic1.zhimg.com/v2-dd3c412017a34af8f6b83f568a0d2025_720w.jpg?source=8673f162" alt=""><figcaption>如今的普里皮亚季虽然颓败，但仍然能看出一些当年的繁华残影</figcaption></figure>
+<p>1986 年事故发生前，普里皮亚季的人口已增长至 49360 人，平均年龄仅 26 岁，绝大多数居民是切尔诺贝利核电站的工人、工程师和他们的家属，都是当时苏联各行各业的精英人才。这里有文化宫“Energetik”、电影院、艺术学校，还有 8 个不同的社团，丰富居民的精神生活。10 个体育馆、10 个射击场、3 个室内游泳池、2 个体育场，35 个游乐场和 1 个公园，让这座工业城市充满了自然气息与生活情趣。甚至，这里还是当时苏联为数不多能买到香奈儿五号香水的地方，连首都基辅的人都常常专程来这里采购时髦商品，足以见得这座城市的繁荣与特殊地位。</p>
+<figure><img class="content-image" src="https://pica.zhimg.com/v2-1fc171fe42c28807b998e51d1ef94b00_720w.jpg?source=8673f162" alt=""><figcaption>1985 年的普里皮亚季</figcaption></figure>
+<p>乌克兰作家尤·谢尔巴克在《切尔诺贝利核事故》中，曾经通过一位居民的口述，还原了普里皮亚季最后的繁华时刻：</p>
+<blockquote>“1986 年 4 月 25 日，星期五，天气很好，阳光明媚。我记得那天下午，孩子们在公园里追逐嬉戏，大人们在咖啡馆里聊天，核电站的工人穿着整洁的制服下班回家，谈论着下个月的奖金和五一劳动节的计划。游乐场的摩天轮已经安装完毕，工人们正在做最后的调试，准备在 5 月 1 日正式向居民开放。没有人会想到，这是这座城市最后的热闹，24 小时后，一切都会化为乌有。”</blockquote>
+<p><strong>而当时的切尔诺贝利核电站，是苏联的骄傲，被宣传为“世界上最安全、最可靠的核电站”</strong>，它拥有 4 台 RBMK-1000 核反应堆，为乌克兰提供了 10%的电力，事故发生时，第五台反应堆已完成 70%的建设，计划于 1986 年 11 月 7 日投入使用。而普里皮亚季，作为这座核电站的配套城市，不仅是居民的家园，更是苏联向世界展示核工业成就的窗口。这里的一切，都在向人们证明，核能是安全的、清洁的，是能为人类带来美好生活的未来能源。</p>
+<figure><img class="content-image" src="https://picx.zhimg.com/v2-56cefac0082e86870440ecb1168c5d45_720w.jpg?source=8673f162" alt=""><figcaption>1984 年拍摄的切尔诺贝利核电站照片</figcaption></figure>
+<figure><img class="content-image" src="https://picx.zhimg.com/v2-3774a28bc6d6a65a1a12ffc4564ae1e2_720w.jpg?source=8673f162" alt=""><figcaption>切尔诺贝利核电站是当时前苏联核工业的巅峰之作</figcaption></figure>
+<figure><img class="content-image" src="https://picx.zhimg.com/v2-aa488d922cd9c9d23a8cae07f904ed81_720w.jpg?source=8673f162" alt=""><figcaption>图为切尔诺贝利核电站内正在施工的技术人员</figcaption></figure>
+<p>1986 年 4 月 26 日凌晨 1 点 23 分（UTC+3），切尔诺贝利核电站 4 号反应堆在进行蒸汽涡轮测试时，因操作失误和反应堆设计缺陷，发生了剧烈爆炸，连续的爆炸引发大火，将反应堆内约 5%的核放射性物质送入大气层，外泄的辐射剂量相当于 400 颗广岛原子弹爆炸的总和，<strong>这是人类历史上首例被国际核事件分级表评为第七级的特大核事故，也是迄今为止最严重的核电事故之一。</strong></p>
+<figure><img class="content-image" src="https://pic1.zhimg.com/v2-83d81b2d647c3c02fbbec172d1659874_720w.jpg?source=8673f162" alt=""><figcaption>1986 年 4 月 26 日事故中爆炸的四号反应堆</figcaption></figure>
+<figure><img class="content-image" src="https://pic1.zhimg.com/v2-35d8d1a0d7b781eaf780d8ba68d5e489_720w.jpg?source=8673f162" alt=""><figcaption>切尔诺贝利核电站事故残骸的辐射斑驳图像</figcaption></figure>
+<p>爆炸发生时，普里皮亚季的近 5 万居民大多还沉浸在睡梦中，距离核电站仅 3 公里的城市，瞬间被放射性尘埃笼罩。但诡异的是，苏联官方在爆炸发生后的 8 小时内，始终没有向居民发出任何警告，甚至刻意隐瞒了事故的严重性。当时的苏联领导人戈尔巴乔夫后来回忆：“最早的消息都只说发生事故和火灾，完全没提到爆炸。”这种刻意的隐瞒，让普里皮亚季的居民在不知情的情况下，暴露在致命的辐射中长达十几个小时。</p>
+<figure><img class="content-image" src="https://pic1.zhimg.com/v2-a4734554c926d05635d80878db448f21_720w.jpg?source=8673f162" alt=""><figcaption>前苏联最后一位领导人戈尔巴乔夫</figcaption></figure>
+<p>5 岁的尤莉亚·玛琪当时和家人住在普里皮亚季，她的父亲是核电站的工人，她后来回忆道：“我父母照常带我到托儿所，一切都很正常。父亲已经知道有事故发生，但是并没有采取任何防护措施。”而负责带领军队控制灾情的克伦班亚克上校，其手下在 26 日中午测得的辐射值已高达 0.2 伦琴，是正常大气辐射量（0.000012 伦琴）的 15000 倍，到了傍晚，这一数值更是攀升到正常值的 60 万倍。要知道，人体每年最多能承受 2 伦琴的辐射，超过 400 伦琴就会致命，而当时普里皮亚季的居民，每小时承受的辐射量就足以对身体造成不可逆的伤害。</p>
+<p>这种致命的辐射，在当时的普里皮亚季留下了诡异的痕迹。诺贝尔文学奖得主斯维特兰娜·阿列克谢耶维奇在《切尔诺贝利的悲鸣》（2015 年出版）中，收录了一位当地儿童的口述：</p>
+<blockquote>“有一朵黑云，还有大雨。水坑是黄色和绿色的，就像有人倒了颜料进去。大人们说那是花的灰尘，奶奶让我们待在地窖里，她跪下祈祷，也教我们祈祷。‘祈祷吧！这是世界末日，是上帝对我们罪孽的惩罚。’我哥哥 8 岁，我 6 岁，我们开始回忆自己的罪孽，他打碎了装覆盆子果酱的玻璃罐，我没告诉我妈妈我的新裙子被栅栏勾破了，我把它藏在了衣柜里。”</blockquote>
+<figure><img class="content-image" src="https://picx.zhimg.com/v2-d435959a9be5d43b22f0768088cec3ae_720w.jpg?source=8673f162" alt=""><figcaption>豆瓣评分高达 9.2 分，感兴趣的朋友可以找来看看</figcaption></figure>
+<p>直到爆炸发生后的 30 小时，也就是 4 月 27 日上午 11 点，苏联官方才终于采取行动。1000 多部巴士陆续抵达普里皮亚季，军方宣布将彻底疏散这座城市，居民只有 2 小时的时间打包行李，然后在自家门前集合撤离。此时的居民，依然被蒙在鼓里，大多数人都以为，这只是一次临时的疏散，顶多离开 3 天就能回到家园，他们甚至来不及带走保暖衣物，只是匆忙挑选几件心爱的玩具，就登上了撤离的巴士，连家里的宠物都被留在了原地，没人想到，这一别竟是永别。</p>
+<p>沙希利·浦洛基在《切尔诺贝利：一场核灾难的历史》一书中，详细记载了这次撤离的场景：</p>
+<blockquote>“1986 年 4 月 27 日下午 2 点，普里皮亚季的撤离正式开始。街道上挤满了巴士和惊慌失措的居民，孩子们抱着玩具哭泣，大人们忙着打包简单的行李，有人试图带走家里的贵重物品，却被士兵拦下——时间紧迫，他们只能带走最基本的生活用品。在接下来的 4 小时内，这座拥有近 5 万人口的城市，被彻底清空，只剩下士兵、科学家和核电站的工作人员，还有那些被遗弃的房屋、家具、玩具和宠物。”</blockquote>
+<figure><img class="content-image" src="https://picx.zhimg.com/v2-436ee5ab1b0d716e89c7f0bb99b1ab7b_720w.jpg?source=8673f162" alt=""><figcaption>人们甚至来不及携带自己的随身物品就匆匆离开</figcaption></figure>
+<p>撤离之后，普里皮亚季彻底沦为“人间地狱”，被划入切尔诺贝利隔离区，半径 30 公里内成为人类禁区。<strong>苏联政府紧急动员了约 60 万名清理者（实际上就是敢死队）</strong>，前往核电站和普里皮亚季进行善后工作，他们穿着简易的防护装备，清理放射性尘埃、修建“石棺”封闭破损的反应堆，这些人大多受到了高剂量的核辐射，很多人在事后不久就患上了癌症、白血病等疾病，甚至失去了生命。据统计，事故发生后 15 年内，有 6-8 万人因辐射死亡，13.4 万人遭受各种程度的辐射疾病折磨，方圆 30 公里地区的 11.5 万多民众被迫疏散，近 40.4 万人被重新安置，这场灾难总共造成的损失约为两千亿美元（已计算通货膨胀），是近代历史中损失最惨重的灾难事件之一。</p>
+<figure><img class="content-image" src="https://pic1.zhimg.com/v2-296615ef87c1a69719e37ba53292adeb_720w.jpg?source=8673f162" alt=""><figcaption>切尔诺比利事件中的英雄敢死队</figcaption></figure>
+<figure><img class="content-image" src="https://picx.zhimg.com/v2-a62821e907f239b2e9688e3b6b78bc25_720w.jpg?source=8673f162" alt=""><figcaption>没有这些无名英雄的拼死奋斗，这场灾难的影响将会彻底无法挽救</figcaption></figure>
+<figure><img class="content-image" src="https://picx.zhimg.com/v2-ec46b883871cc525070acc8a93e1a68b_720w.jpg?source=8673f162" alt=""><figcaption>切尔诺比利的纪念碑</figcaption></figure>
+<p>如今，距离切尔诺贝利事故已经过去 40 年，普里皮亚季依然被死寂和辐射包裹，没有任何人类长期居住，只有少数工作人员在严格的防护措施下，定期前往隔离区进行监测和维护。</p>
+<figure><img class="content-image" src="https://pica.zhimg.com/v2-e4cc8f60cda4f3aaea193a065f39c1dc_720w.jpg?source=8673f162" alt=""><figcaption>切尔诺贝利核电站的巨大“石棺”</figcaption></figure>
+<p>这座曾经繁华的城市，如今只剩下破败的建筑、散落的物品和肆意生长的植被，每一处都在诉说着曾经的悲剧。走进如今的普里皮亚季，你会看到令人心碎的景象，160 栋公寓楼早已斑驳破败，窗户破碎，墙壁脱落，里面的家具、衣物、书籍散落一地，仿佛主人只是临时出门，下一秒就会回来。曾经热闹的学校里，课桌上还放着学生们未完成的作业，黑板上还写着当年的板书，幼儿园里散落着孩子们的玩具和婴儿鞋，一只玩偶安静地躺在破旧的床上，身上还戴着一副儿童防毒面具，透着诡异而凄凉的气息。那家曾经超前的超市里，购物车和塑料袋杂乱地堆放在一起，货架上空空如也，只有厚厚的灰尘覆盖在上面，见证着曾经的烟火气。而那座未能在五一劳动节开放的摩天轮，如今早已锈迹斑斑，座位上布满了灰尘和杂草，成为普里皮亚季最标志性的符号，它原本是欢乐的象征，如今却成了灾难的见证，静静地矗立在死寂的城市中，仿佛在向世人诉说着这座城市的悲剧命运。</p>
+<figure><img class="content-image" src="https://picx.zhimg.com/v2-f97aad9c9cf69e1f826e17f72555c30e_720w.jpg?source=8673f162" alt=""><figcaption>如今的普里皮亚季</figcaption></figure>
+<figure><img class="content-image" src="https://picx.zhimg.com/v2-6fcc09c6d3ece2ec438c0c1329ed0878_720w.jpg?source=8673f162" alt=""><figcaption>普里皮亚季的室内游泳池，有没有让你想起 COD4 的普莱斯（Price）和麦克米兰上尉</figcaption></figure>
+<figure><img class="content-image" src="https://picx.zhimg.com/v2-3e26cbdb926c86a1e102adc172892a67_720w.jpg?source=8673f162" alt=""><figcaption>留着强烈苏联时代印记的壁画</figcaption></figure>
+<figure><img class="content-image" src="https://picx.zhimg.com/v2-6dbefee65ef9f3bf8bceb44097906b67_720w.jpg?source=8673f162" alt=""><figcaption>普里皮亚季的“动力工作者” 文化宫（Palace of Culture Energetik / Дворец культуры «Энергетик»）</figcaption></figure>
+<figure><img class="content-image" src="https://pic1.zhimg.com/v2-d0a3450567ef6571e851d6c78cce66c8_720w.jpg?source=8673f162" alt=""><figcaption>这个摩天轮不需要我介绍了吧</figcaption></figure>
+<p>核辐射对这座城市的破坏，是持久而致命的。据《Chernobyl: Consequences of the Catastrophe for People and the Environment》（作者 Alexey V. Yablokov、Vassily B. Nesterenko、Alexey V. Nesterenko）一书记载：“普里皮亚季地区的土壤、水源和植被，都受到了严重的放射性污染，铯 -137、锶 -90 等放射性同位素的半衰期长达数十年甚至上百年，这些放射性物质会长期危害生态环境和人类健康。即使在事故发生 40 年后，该地区的辐射水平依然远超安全标准，不适合人类居住。”书中还提到，普里皮亚季周边的动物也受到了严重影响，许多动物出现基因突变，双头牛犊、畸形鸟类等现象屡见不鲜，乌克兰科学院院士维亚切斯拉夫·科诺瓦洛夫曾展示过一只双头牛犊的标本，这只小牛因辐射基因突变，出生后仅存活了 24 小时就夭折了，成为核灾难的又一个牺牲品。</p>
+<figure><img class="content-image" src="https://picx.zhimg.com/v2-02814f5a77a22fec9742d6500380b472_720w.jpg?source=8673f162" alt=""><figcaption>切尔诺贝利事故核污染的中心范围</figcaption></figure>
+<figure><img class="content-image" src="https://pic1.zhimg.com/v2-84bb5466e1c6b39ee8f085904fa90def_720w.jpg?source=8673f162" alt=""><figcaption>切尔诺贝利事故后欧洲的辐射分布（1986 年 4 月 26 日）</figcaption></figure>
+<p>更令人痛心的是，普里皮亚季的衰落，不仅仅是一座城市的消失，更是一代人的创伤。那些曾经居住在这座城市的居民，被疏散到了新建的斯拉夫蒂奇市，以及乌克兰和白俄罗斯的其他地区，但他们永远失去了自己的家园，失去了曾经的生活。很多人因为受到辐射，身体逐渐垮掉，亲人离世，家庭破碎，他们的童年记忆、青春岁月，都被定格在了 1986 年 4 月 26 日那一天，成为永远无法磨灭的伤痛。斯维特兰娜·阿列克谢耶维奇在《切尔诺贝利的悲鸣》中，收录了一位撤离居民的口述：</p>
+<blockquote>“我常常在梦里回到普里皮亚季，回到我的家，回到那个阳光明媚的下午，孩子们在公园里玩耍，大人们在咖啡馆里聊天。可醒来之后，我才发现，这一切都只是梦。我的家没了，我的邻居没了，我的青春也没了，我再也回不去了。”</blockquote>
+<p>这种深入骨髓的伤痛，是普里皮亚季衰落留下的最沉重的印记，也让这座城市的悲剧，成为人类永远的警示。</p>
+<hr>
+<p>从一座人声鼎沸的繁华城市，到一座空无一人的死寂之城，只用了 4 小时，而这一切，距离那场致命的爆炸，仅仅过去了 48 小时。这种衰落速度，在人类历史上是前所未有的。庞贝古城被火山喷发掩埋，从火山爆发到城市被完全覆盖，用了整整两天时间，且居民有一定的预警时间。底特律的衰落，从工业重镇到“铁锈地带”，用了几十年甚至上百年。森特罗利亚市因地下煤矿燃烧而废弃，从开始燃烧到几乎无人居住，用了近 50 年。即便是其他因灾难废弃的城市，也从未有过这样的经历。</p>
+<p>人类希望将核能牢牢的掌控在自己手里，可是，这样一种蕴藏着无限可能的能源，到底是一种潜藏的灾难种子，还是推动人类朝着一级文明进发的可控能源，未来，人类需要在它的两刃之间，谨小慎微的做出事关自身存亡的抉择。</p>
 </div>
 </div>
 
 
-<div class="view-more"><a href="https://www.zhihu.com/question/2113331145144394041">查看知乎讨论<span class="js-question-holder"></span></a></div>
+<div class="view-more"><a href="https://www.zhihu.com/question/1894555455537250722">查看知乎讨论<span class="js-question-holder"></span></a></div>
 
 </div>
 
 
 </div>
 </div><script type=“text/javascript”>window.daily=true</script>]]></content:encoded>
-                <guid isPermaLink="true">http://daily.zhihu.com/story/9794588</guid>
-                <pubDate>Fri, 11 Dec 2026 13:16:40 GMT</pubDate>
+                <guid isPermaLink="true">http://daily.zhihu.com/story/9794608</guid>
+                <pubDate>Sat, 12 Dec 2026 09:03:35 GMT</pubDate>
             </item>
             
             <item>
-                <title>有没有一种可能，现在的大语言模型已经发展得接近极限了？</title>
-                <link>http://daily.zhihu.com/story/9794593</link>
-                <description>BugBuster喵 查看知乎原文 为什么你觉得现在的大模型越来越没有人类的感情，感觉全套路。 这个现象在业内叫做对齐税以及模型同质化。你回想一下两三年前，也就是 2023 年左右，那时候大家刚接触各种对话模型，经常能测出各种反常识但又很惊艳的回答，那时候的模型像个没被规训的野孩子，有时候说胡话有时候灵光一闪。但是到了今天 2026 年，无论你用国内外哪家的大厂模型，你得到的回答基本都是高度结构化…</description>
-                <content:encoded><![CDATA[<div class="main-img" style="margin-bottom: 20px;"><img src="https://picx.zhimg.com/v2-3a804c09cb42ba8b9ac0f4d340a798d6.jpg?source=8673f162" style="max-width:100%; border-radius: 8px;"></div><div class="main-wrap content-wrap">
+                <title>印象中秦地干旱苍莽，《蒹葭》却把它写得烟水迷离，为什么？</title>
+                <link>http://daily.zhihu.com/story/9794611</link>
+                <description>知乎用户，十五岁看大国崛起，二十岁看大秦帝国，三十二岁学先秦史来得及吗 查看知乎原文 今年上半年，第四纪研究公布了一个先秦时期，关中平原东部的水文地貌变化。说关中中部存在一个古代湖泊，结合《吕氏春秋》、《山海经》、《穆天子传》的可能性地理记载，今命名为【阳华古湖】，自 7000 年前的仰韶时期便已经存在，在春秋时期还能保持一个大湖的形态，到了战国逐步萎缩分解为东西二湖，在西汉中期逐步消失。 湖泊存…</description>
+                <content:encoded><![CDATA[<div class="main-img" style="margin-bottom: 20px;"><img src="https://pic1.zhimg.com/v2-ab060062b0b5e5b65086c2aed9b498a7.jpg?source=8673f162" style="max-width:100%; border-radius: 8px;"></div><div class="main-wrap content-wrap">
 <div class="headline">
 
 <div class="img-place-holder"></div>
@@ -202,69 +280,42 @@
 <div class="answer">
 
 <div class="meta">
-<img class="avatar" src="https://pic1.zhimg.com/v2-859f7d68844a75f1f4013ab4560c923d_l.jpg?source=8673f162">
-<span class="author">BugBuster喵</span>
-<a href="https://www.zhihu.com/question/2005359066768221510/answer/2011857915489846159" class="originUrl" hidden>查看知乎原文</a>
+<img class="avatar" src="https://picx.zhimg.com/da8e974dc_l.jpg?source=8673f162">
+<span class="author">知乎用户，</span><span class="bio">十五岁看大国崛起，二十岁看大秦帝国，三十二岁学先秦史来得及吗</span>
+<a href="https://www.zhihu.com/question/2094255870834111378/answer/2094781245372866794" class="originUrl" hidden>查看知乎原文</a>
 </div>
 
 <div class="content">
-<p>为什么你觉得现在的大模型越来越没有人类的感情，感觉全套路。</p>
-<p>这个现象在业内叫做对齐税以及模型同质化。你回想一下两三年前，也就是 2023 年左右，那时候大家刚接触各种对话模型，经常能测出各种反常识但又很惊艳的回答，那时候的模型像个没被规训的野孩子，有时候说胡话有时候灵光一闪。但是到了今天 2026 年，无论你用国内外哪家的大厂模型，你得到的回答基本都是高度结构化的八股文。这种现象的根本原因在于强化学习基于人类反馈这一套对齐机制被滥用了。</p>
-<p>为了让模型安全、不输出有害内容、符合商业化标准，各家大厂在模型预训练结束后的微调阶段，也就是所谓的 SFT 和 RLHF 阶段，投入了海量的标注数据。这些标注数据是怎么来的？是各大外包公司雇佣成千上万的标注员，按照极其严苛和刻板的规范一条条改出来的。标注员被要求把回答写成总分总结构，要求语气客观中立，要求把各方面因素都考虑到。</p>
-<p>模型本质上是一个极度高效的概率拟合机器。它在吸收了这些人工标注的偏好数据后，数学上最优的解法就是去拟合一种绝对安全、绝对平衡、但也绝对无聊的概率分布。它抹平了所有极端的概率权重，也就是抹平了所谓的个性。你觉得它没有味道，是因为它背后的数学优化目标就是消除个性。这种毫无感情的套路化输出，是商业大模型为了合规和普适性付出的必然代价。</p>
-<p>更深层次的原因在于大语言模型的核心机制，它只是在做下一个词的概率预测。这几年虽然大家把上下文长度卷到了几百万甚至上千万的级别，推理速度也提升了几十倍，但它基于马尔可夫链和自回归生成的基础架构并没有发生质的改变。</p>
-<p>当你在问它问题时，它并不是像人类一样，在大脑中先建立一个关于你这个问题的物理模型或者因果关系图，然后进行逻辑推理，最后把推理结果翻译成语言输出。它完全没有思考这个过程。它只是根据你输入的这段文字，在它那经过海量文本压缩后的参数空间里，寻找统计学上最应该接在后面的那个词。</p>
-<p>这就是为什么你用它做检索或者总结极其方便。因为检索和总结本质上是一种信息的压缩和重组，这完全落在了它的能力舒适区内。你给它一篇长篇大论，它通过注意力机制抓住高频特征词，输出一个摘要，这看起来非常智能，但实际上只是一种高级的文本模式匹配。它并没有理解那篇文章里面的人物悲欢离合，也没有理解背后的商业因果链条，它只是算出了这段文本的核心特征向量，然后映射到了对应的输出词表上。</p>
-<p>这就能顺理成章地回答你的第二个疑问，大语言模型快抵达极限了吗？</p>
-<p>从 2024 年底到现在，整个算法圈其实弥漫着一种隐隐的焦虑，那就是大家奉为圭臬的 Scaling Law 也就是缩放定律，开始出现收益递减了。前几年大家坚信只要数据量大十倍，算力大十倍，模型的智能水平就会有个跃升。但是现在呢？</p>
-<p>首先是高质量文本数据的枯竭。人类互联网历史上积累的优质语料，包括维基百科、高质量论坛、书籍、学术论文、代码库，在过去两三年已经被几家头部公司榨干了。现在各家都在用合成数据来训练下一代模型，也就是用大模型生成数据去喂给新的大模型。这就好比近亲繁殖，如果不引入外部真实的物理世界反馈，模型就会出现崩溃现象，输出的内容越来越同质化，甚至出现不可逆的智力退化。这一点在最新的几个开源千亿模型上已经初现端倪了。</p>
-<p>其次是参数规模带来的边际收益锐减。万亿参数模型相比于千亿参数模型，在训练成本上可能是几何级数的增加，需要调度上万张加速卡跑几个月，电费都是天文数字。但是最后在各大评测榜单上的得分提升呢？可能只有可怜的几个百分点。而且这几个百分点在实际的业务落地中，用户根本感知不到。用户感知到的是它依然会一本正经地胡说八道，依然会在做复杂逻辑多步推理时中途崩盘。</p>
-<p>我给你举个我们团队真实验证过的案例。我们主要做金融和政务领域的复杂文档分析。去年我们接了一个项目，需要从几百页的招股说明书和多年的财务报表中，不仅要提取财务数据，还要推导这家公司过去三年的供应链转移策略是否合理，是否涉嫌财务粉饰。</p>
-<p>一开始业务方极其迷信大语言模型，觉得丢进去一个 Prompt 就能拿到完美分析报告。我们用当时市面上最顶级的、支持超长上下文的模型来跑。结果呢？如果只是让它提取某年某月的营收利润，它做得非常完美。但只要你让它结合宏观政策、行业周期和它自己提取出来的微观数据，进行长链路的因果推理，它就开始给你输出类似麦肯锡咨询报告那种极其空泛、永远正确的废话。</p>
-<p>它会告诉你这家公司面临宏观经济挑战，需要优化供应链，建议加强成本控制。这叫分析吗？这叫车轱辘话。它完全无法建立起关税政策变动导致原材料成本上升，进而倒逼企业在一季度将产线转移到东南亚这种具有严格先后顺序的物理和商业因果链条。</p>
-<p>如果你在这个阶段也感受到了单纯依靠大模型做因果推导的瓶颈，我非常建议去翻翻微软 AI 专家写的 <span class="nolink">《Causal AI》</span>。大语言模型本质上是相关性的极致体现，而要在复杂的商业和物理世界里做决策，你必须引入真正的因果网络。这本书能帮你跳出“堆数据拟合”的思维陷阱，手把手教你构建可解释的因果智能系统。</p>
-<p><a class=" wrap external" href="http://link.zhihu.com/?target=https%3A//mp.weixin.qq.com/s/P7vvQwC1nEyw6uWDC4b-2Q" target="_blank" rel="nofollow noreferrer">微软 AI 专家揭秘因果推理！《Causal AI》手把手教你构建可解释的智能系统</a></p>
-<p>在这个场景下，我们最终是怎么解决问题的？我们根本没有继续去等什么下一代更强大的大模型，而是退回到了传统的专家系统结合知识图谱的老路上。大语言模型在这个系统里被降级成了一个前端的自然语言翻译器和提取器。我们用大模型把非结构化文本变成结构化的实体关系三元组，存入图数据库，然后由领域专家手写的逻辑推导规则和专门的图算法去进行因果计算，最后再把计算结果扔给大模型，让它润色成人类可读的报告。</p>
-<p>这个案例非常典型地说明了当前大模型的定位。它早就不是什么全知全能的神了，它就是一个极其好用的自然语言交互 UI，一个非常强大的非结构化数据解析组件。除了速度和上下文长度，它在纯粹的逻辑推理深度和因果关系建立上，并没有突破性的进展。它撞上了统计学的边界。</p>
-<p>既然它只是一门统计学，为什么前几年大家会觉得它是通往 AGI 的路呢？这就涉及到大家对语言和智能本质的误解。</p>
-<p>人类是通过语言交流的，人类的许多知识是以文字形式记录的。这就给人一种错觉，只要机器掌握了所有的文字组合规律，机器就拥有了人类的所有知识和智能。但这犯了一个严重的倒果为因的错误。</p>
-<p>语言只是人类对物理世界高度压缩后的一种低带宽传输符号。在你对别人说出苹果掉在地上这句话之前，你的大脑里已经有了三维空间的概念，有了重力的概念，有了物体碰撞的物理规律。这些都是你作为碳基生物，从小通过视觉、触觉在这个真实物理世界中摸爬滚打学来的。这些底层的、占据人类绝大部分算力的常识和世界模型，是不包含在文本字典里的。</p>
-<p>现在的大语言模型，就像是一个从小被关在小黑屋里，看不见摸不着任何东西，只能靠阅读人类所有文本书籍长大的超级大脑。它可以极其熟练地背诵相对论和牛顿定律，可以写出极其优美的莎士比亚风格的诗歌，但它实际上根本不知道红色到底是一种什么视觉感受，也不知道一斤重的铁球砸在脚上会有多疼。</p>
-<p>缺乏与真实物理世界的交互，没有实体感知，这就注定了纯粹的语言模型不可能构建出真正的世界模型，也就不可能实现真正的通用人工智能。这也是目前圈内很多像图灵奖得主 Yann LeCun 这样的大佬一直坚持的观点。自回归模型从根本上就缺乏规划和推理能力，它们只能依靠系统一的那种直觉式、本能式的快速反应来生成下个词，而无法像人类的系统二那样，停下来，在大脑中模拟各种可能性，评估不同路径的后果，最后再付诸行动。</p>
-<p>虽然前段时间大家搞出了类似让模型在输出前先生成内部思考轨迹的技术，试图逼近系统二的慢思考，但由于基础架构不变，这种思考轨迹往往也会陷入逻辑死循环或者产生幻觉。它没有一个锚定真实世界规律的标准来纠正自己的思考错误。</p>
-<p>所以站在现在的节点看，那些依然在鼓吹靠堆大模型参数就能在几年内实现 AGI 的人，要么是不懂底层技术的门外汉，要么就是屁股决定脑袋，需要继续忽悠投资人砸钱买算力的利益相关者。作为真正干活的人，我们早就把目光从大语言模型本身移开了。</p>
-<p>如果你现在也是这个行业的从业者，或者是想要利用 AI 提升业务效率的人，我根据最近这几年的折腾，给你一些非常中肯的建议和资源分享。这些都是我们在无数个熬夜加班的晚上，用真金白银买回来的教训。</p>
-<p>第一点，彻底放弃对万能单体大模型的迷信，转向多智能体协同和特定领域小模型的微调。现在的趋势非常明显，几千亿参数的通用大模型调用成本太高，响应延迟也无法满足高并发的工业场景。大家都在搞知识蒸馏和模型裁剪。</p>
-<p>你可以去关注一下 HuggingFace 上最近排名前列的几个 7B 到 14B 参数级别的开源模型。这些模型在通用能力上肯定不如千亿巨头，但是只要你用特定领域的垂直数据对它进行精调，它在你那个细分任务上的表现绝对能超越通用大模型，而且推理成本只有十分之一。在这里我强烈推荐你去研究一下 LlamaFactory 这个开源微调框架，它把整个微调流程极度简化了，不管你是做指令微调还是偏好对齐，上手都非常快。</p>
-<p>你可以去关注一下 HuggingFace 上最近排名前列的几个 7B 到 14B 参数级别的开源模型。这些模型在通用能力上肯定不如千亿巨头，但是只要你用特定领域的垂直数据对它进行精调，它在你那个细分任务上的表现绝对能超越通用大模型，而且推理成本只有十分之一。在这里我强烈推荐你去研究一下 LlamaFactory 这个开源微调框架，它把整个微调流程极度简化了，不管你是做指令微调还是偏好对齐，上手都非常快。对于中小企业来说，掌握基于开源底座的垂直微调能力，远比整天测试大厂 API 要有用得多。</p>
-<p>第二点，如果你要在业务中落地大模型，必须把重头戏放在检索增强生成也就是 RAG 架构的设计上，而不是指望模型本身记住所有东西。模型的上下文再长，也有信息遗忘和注意力丢失的问题。真正的企业级应用，核心护城河永远是你本地的专有数据和知识库。</p>
-<p>在今天简单的向量数据库加相似度检索这种初级 RAG 早就被淘汰了。这种做法碰到复杂查询命中率极低。现在的行规是必须要做混合检索和图谱增强。建议你去深读一下微软关于 GraphRAG 的系列研究论文和开源代码。把文本切块丢进向量库的同时，必须用大模型去抽取文本里的实体节点和关系边，构建一个知识图谱。在查询的时候，先在图谱里做逻辑路径游走，再结合向量检索找原文。</p>
-<p>在这方面，要想知道顶级大厂是怎么在海量专有数据下压制大模型幻觉、保证检索准确率的，建议去看下字节的 rag 手册。里面从工程视角把数据准备、知识库构建、混合检索和性能延迟优化扒得一清二楚。不要闭门造车，看看那些已经被千万级并发验证过的架构是怎么设计的，你本地的系统才能真正称为“企业级护城河”。相关的一些底层存储比如 Neo4j 结合向量插件的用法，也是算法工程师现在必须掌握的基本功。</p>
-<p><a class=" wrap external" href="http://link.zhihu.com/?target=https%3A//mp.weixin.qq.com/s/laW3iboW5fh0fj0gR9oBDw" target="_blank" rel="nofollow noreferrer">字节跳动 6 万字 RAG 实践手册. pdf</a></p>
-<p>第三点，认清大语言模型的工具属性，去关注具身智能和多模态世界模型的发展。如果你还在上学或者是刚入行的研究人员，千万不要再头铁去卷纯文本的大模型预训练了，那个赛道连汤都不剩了。未来的破局点在于如何让 AI 接入摄像头、机械臂，去物理世界里收集多模态数据，去学习物理定律的因果关系。</p>
-<p>这方面我非常推荐你去追踪强化学习和视觉语言动作模型 VLA 方向的最新进展。比如伯克利或者是斯坦福几个核心实验室在机器人控制方面的开源项目。单纯的文本大模型确实快到天花板了，但是当语言模型作为大脑的命令解析器，结合上能够感知空间和重力的视觉动作模型，那将是下一个十年的主战场。你需要把你的技能树往多模态数据处理和机器人操作系统 ROS 的方向延展。</p>
-<p>回过头来看题主的问题，你的感受是极其精准的。我们不需要为大语言模型的平庸化感到悲哀，这反而是技术走向成熟、褪去泡沫的必经阶段。当一种前沿科技不再被神化，开始变得像自来水和电力一样普通、标准化甚至有些无聊时，才是它真正开始重塑各行各业的起点。</p>
-<p>现在的语言大模型确实只是个工具箱，里面装着方便的检索引擎、文本润色器和代码补全器。它没有灵魂，没有人类的味道，也带不来那个科幻电影里的强人工智能。但对于我们这些搬砖人来说，这就足够了。认清它的边界，不抱有不切实际的幻想，老老实实地用工程化的手段去弥补它的逻辑缺陷，把它嵌入到复杂的业务流水线里去解决实际问题，这才是我们面对 AI 最务实、最清醒的态度。把手头的业务流程图画好，把本地数据清洗干净，比什么都强。</p>
+<figure><img class="content-image" src="https://picx.zhimg.com/v2-c55a94c99b71a96be184b20218605637_720w.jpg?source=8673f162" alt=""></figure>
+<p>今年上半年，第四纪研究公布了一个先秦时期，关中平原东部的水文地貌变化。说关中中部存在一个古代湖泊，结合《吕氏春秋》、《山海经》、《穆天子传》的可能性地理记载，今命名为【阳华古湖】，自 7000 年前的仰韶时期便已经存在，在春秋时期还能保持一个大湖的形态，到了战国逐步萎缩分解为东西二湖，在西汉中期逐步消失。</p>
+<figure><img class="content-image" src="https://picx.zhimg.com/v2-8f6293495f1245c95f2233d1aae2cd16_720w.jpg?source=8673f162" alt=""></figure>
+<p>湖泊存在的时候，会产生一些湖泊沈积物，里面会有水生物的化石和甲壳，还有一些植物残骸，可以用来测年，分析湖泊和陆地的地貌变化时间。文章中湖泊的一部分主体部分，在西汉中期干涸了以后，逐步演化成了沙地地貌，称为【沙苑】。就是南北朝时期，东魏<strong>高欢</strong>与西魏<strong>宇文泰</strong>交战的战场。这个文章是[@逮马户秦非子]介绍给我的，我看到都惊了。</p>
+<p>不过想想也没什么，先秦很多平原地区的湖泊存续时期确实也就 1 多年到 4 千年，寿命都不长，鄱阳湖在南北朝只有现在的 1/3 大呢。</p>
+<figure><img class="content-image" src="https://picx.zhimg.com/v2-7fd456842b811384bdff794eff0c9131_720w.jpg?source=8673f162" alt=""></figure>
+<p>商周时期关中地区的诸多大小聚落遗址，确实都更处于河岸而边的黄土台塬上，而不是河流漫滩地带，谁也不喜欢住的好好的，河流改道给家里冲了，可以靠近水源，但是不能在水源上。当时尤其是泾河和洛河之间，河流自陇西高原排泄径流量不小，但汇入渭河总的河床宽度却不一定能满足丰水期的流量排泄需要，所以在东部平原产生各种岔流，也有丰水期过去后，淤积在小型洼地的水体，逐步往更低处汇聚为湖泊和湿地，【郑国渠】的一部分目的，也是为了借助丰富水网灌溉，同时疏导排干湿地，变为肥沃的可耕地。</p>
+<figure><img class="content-image" src="https://picx.zhimg.com/v2-5a9a3c6b32e5e0002e4d3816a810dea1_720w.jpg?source=8673f162" alt=""></figure>
+<p>从西周各时期的城邑分布，也可以明显看出这点。当时水网确实密集，但是后续还是有很多大型聚落逐步新建在较低的平原地区，这意味着水体的收缩和稳定。但最终将在传统的耕作农业技术下，在原始水利设施的副作用及人口增长压力下，关中土地的初级生产力逐步下降，渐渐进入需要外部供给的历史时期。不过那都是两汉以后的事情了。</p>
+<figure><img class="content-image" src="https://picx.zhimg.com/v2-4a467171330226a49694014fdfd1de0b_720w.jpg?source=8673f162" alt=""></figure>
 </div>
 </div>
 
 
-<div class="view-more"><a href="https://www.zhihu.com/question/2005359066768221510">查看知乎讨论<span class="js-question-holder"></span></a></div>
+<div class="view-more"><a href="https://www.zhihu.com/question/2094255870834111378">查看知乎讨论<span class="js-question-holder"></span></a></div>
 
 </div>
 
 
 </div>
 </div><script type=“text/javascript”>window.daily=true</script>]]></content:encoded>
-                <guid isPermaLink="true">http://daily.zhihu.com/story/9794593</guid>
-                <pubDate>Fri, 11 Dec 2026 13:16:42 GMT</pubDate>
+                <guid isPermaLink="true">http://daily.zhihu.com/story/9794611</guid>
+                <pubDate>Sat, 12 Dec 2026 09:03:36 GMT</pubDate>
             </item>
             
             <item>
-                <title>瞎扯 · 如何正确地吐槽</title>
-                <link>http://daily.zhihu.com/story/9794598</link>
-                <description>瞎扯 · 孩子画过什么画让你非常震惊？ 知乎日报 查看知乎原文 Q：孩子画过什么画让你非常震惊？ @shining ：画面有点凌乱，但我觉得孩子们很棒。 Q： 国宴为什么要以淮扬菜为主？ @斗战胜 ：楚云飞大使：各位贵宾，菜上齐了，请各位用餐吧，再不吃就坨了。 Q：你拍到过最满意的照片是哪一张? @物种研究员阿东 ：四年多过去了 看到这张还是会恍惚 Q：工业克苏鲁到底有多可怕？ @南宫二娃 ：我没…</description>
-                <content:encoded><![CDATA[<div class="main-img" style="margin-bottom: 20px;"><img src="https://picx.zhimg.com/v2-2a82eb364121a2b8cd0d8d0e05ecd869.jpg?source=8673f162" style="max-width:100%; border-radius: 8px;"></div><div class="main-wrap content-wrap">
+                <title>古代有哪些政权之间存在着面积不小的荒芜隙地？</title>
+                <link>http://daily.zhihu.com/story/9794621</link>
+                <description>宽容低调，只是一个普通的历史爱好者…… 查看知乎原文 举一个南亚史的例子，完美符合题目要求。原本是国家千年以来的政治中心，诞生了著名的古都，却最终陷入了长期的荒废，沦为政权间的间隙地带。 这片土地就是斯里兰卡岛北部的罗阇罗陀地区，僧伽罗民族曾在这里缔造了古老繁荣的文明，相当于华夏的中原地区。古都阿努拉达普拉、波隆纳鲁瓦也可大致类比为长安、洛阳在中国的地位。 主要就是图中红框标注区域 斯里兰卡的政治…</description>
+                <content:encoded><![CDATA[<div class="main-img" style="margin-bottom: 20px;"><img src="https://pic1.zhimg.com/v2-7501114018f6c91a34138e6da935d662.jpg?source=8673f162" style="max-width:100%; border-radius: 8px;"></div><div class="main-wrap content-wrap">
 <div class="headline">
 
 <div class="img-place-holder"></div>
@@ -279,60 +330,57 @@
 
 
 <div class="question">
-<h2 class="question-title">瞎扯 · 孩子画过什么画让你非常震惊？</h2>
+<h2 class="question-title"></h2>
 
 <div class="answer">
 
 <div class="meta">
-<img class="avatar" src="https://picx.zhimg.com/v2-fc734cfcc0b308e24640f9b5a2d2316d_l.jpg?source=8673f162">
-<span class="author">知乎日报</span>
-<a href="https://www.zhihu.com/question/None/answer/None" class="originUrl" hidden>查看知乎原文</a>
+<img class="avatar" src="https://pica.zhimg.com/v2-83d218e3543e1b0c3ad8fe6cf00540f6_l.jpg?source=8673f162">
+<span class="author">宽容低调，</span><span class="bio">只是一个普通的历史爱好者……</span>
+<a href="https://www.zhihu.com/question/320633346/answer/2026983010357061280" class="originUrl" hidden>查看知乎原文</a>
 </div>
 
 <div class="content">
-<p>Q：<a class="internal" href="https://www.zhihu.com/question/341046974/answer/2067937939611465639">孩子画过什么画让你非常震惊？</a></p>
-<blockquote>
-<div class="css-1gomreu"><a class="UserLink-link" href="https://www.zhihu.com/people/789c0d8d19ba27fee3f42d48c5943817" target="_blank">@shining</a></div>
- ：画面有点凌乱，但我觉得孩子们很棒。</blockquote>
-<figure>
-<div class="RichText-ConditionalImagePortal"><img class="content-image" src="https://picx.zhimg.com/80/v2-75fed718c641c3953a41d716bb5198dd_1440w.webp?source=d16d100b" alt=""></div>
-<figcaption></figcaption></figure>
-<p>Q：<a class="internal" href="https://www.zhihu.com/question/25665631/answer/1970157009996330305"> 国宴为什么要以淮扬菜为主？ </a></p>
-<blockquote>
-<div class="css-1gomreu"><a class="UserLink-link" href="https://www.zhihu.com/people/21661b596c92d1b42f3417fee94aa357" target="_blank">@斗战胜</a></div>
- ：楚云飞大使：各位贵宾，菜上齐了，请各位用餐吧，再不吃就坨了。</blockquote>
-<p>Q：<a class="internal" href="https://www.zhihu.com/question/1932095304745850415/answer/2042415408792196581">你拍到过最满意的照片是哪一张? </a></p>
-<blockquote>
-<div class="css-1gomreu"><a class="UserLink-link" href="https://www.zhihu.com/people/0d5c8706d4549e5c2344c543f3b6eaa8" target="_blank">@物种研究员阿东</a></div>
- ：四年多过去了 看到这张还是会恍惚</blockquote>
-<figure>
-<div class="RichText-ConditionalImagePortal"><img class="content-image" src="https://pic1.zhimg.com/80/v2-ad83506e521a28e87aa52e91f7ec38a9_1440w.webp?source=d16d100b" alt=""></div>
-<figcaption></figcaption></figure>
-<p>Q：<a class="internal" href="https://www.zhihu.com/question/1971004090734589582/answer/1987502943545611136">工业克苏鲁到底有多可怕？</a></p>
-<blockquote>
-<div class="css-1gomreu"><a class="UserLink-link" href="https://www.zhihu.com/people/812d06e018f1e1996e7b9ef31114ba54" target="_blank">@南宫二娃</a></div>
- ：我没开玩笑……<br>公厕里的小广告，以前是牛皮癣贴纸。<br>现在的是激光雕刻的。</blockquote>
-<p>Q：<a class="internal" href="https://www.zhihu.com/question/2096936259998447204/answer/2102507668950741832">如果给你月薪 9000 ，天天去图书馆看书你愿意吗？ </a></p>
-<blockquote>
-<div class="css-1gomreu"><a class="UserLink-link" href="https://www.zhihu.com/people/295e17930ae895d0495734d95b333e13" target="_blank">@名称正在修改中</a></div>
- ：这种把耗子丢米缸的好工作到底在哪里？</blockquote>
-<figure>
-<div class="RichText-ConditionalImagePortal"><img class="content-image" src="https://picx.zhimg.com/80/v2-eb5e55dd05f3d51e51888c9a61fb0bff_1440w.webp?source=d16d100b" alt=""></div>
-<figcaption></figcaption></figure>
-<hr>
-<p>✨恭喜你发现了（即将成为）知乎最好笑的地方，加入「扯点好笑的」圈子，每天看点段子梗图神回复，一起一本正经地胡说八道吧！</p>
-<div class="RichText-LinkCardContainer"><a class="LinkCard new css-1a2w32z" href="https://www.zhihu.com/ring/host/1979586347799950567?tab=new&amp;tab_id=0" target="_blank"><span class="LinkCard-image"><img class="content-image" src="https://picx.zhimg.com/v2-cc40831259b8877ee1f920e7343d6cae_l.jpg?source=1a5df958" alt=""></span><span class="LinkCard-contents"><span class="LinkCard-title two-line">扯点好笑的</span></span></a></div>
+<p>举一个南亚史的例子，完美符合题目要求。<strong>原本是国家千年以来的政治中心，诞生了著名的古都，却最终陷入了长期的荒废，沦为政权间的间隙地带</strong>。</p>
+<p>这片土地就是斯里兰卡岛北部的罗阇罗陀地区，僧伽罗民族曾在这里缔造了古老繁荣的文明，相当于华夏的中原地区。古都阿努拉达普拉、波隆纳鲁瓦也可大致类比为长安、洛阳在中国的地位。</p>
+<figure><img class="content-image" src="https://pic1.zhimg.com/v2-6d481128f90a638825839f08de8acb41_720w.jpg?source=8673f162" alt=""><figcaption>主要就是图中红框标注区域</figcaption></figure>
+<p>斯里兰卡的政治简史与地理划分可以参考下面这篇文章。其中罗阇罗陀（Rajarata）主要就是指岛北部的干燥区域（因季风气候带来的旱季雨季而得名），公元前僧伽罗文明诞生之初便一直作为民族的聚居地。人民在这里辛勤开垦，种植水稻等农作物，建起早期灌溉系统。这片优渥的土地上兴起了早期的国家，诞生了著名的古都阿努拉达普拉（Anradhapura），以及后来的波隆纳鲁瓦（Polonnaruwa）。王室将阿努拉达普拉作为都城长达 1200 多年，而波隆纳鲁瓦也是中古时期两百年来的政治中心。</p>
+<p><a class="internal" href="https://www.zhihu.com/question/2004528161644380700/answer/2005220666065053063?share_code=vmo473I7Uils&amp;utm_psn=2026791082474710165">斯里兰卡历史上有哪些王朝？其存续时段与政权更迭关系是怎样的？</a></p>
+<p>然而就是这样繁荣的地区，却在 13 世纪后衰落了，并且在近代之前再没有复兴过。长期居住于此的僧伽罗人不得不大举衣冠南渡，南迁至岛的西南部地区。罗阇罗陀地区落入异族手中，但他们也没有在这里长期统治，而是退往最北部贫瘠的沿海半岛地带，最终成立了贾夫纳王国（Jaffna Kingdom）。灌溉设施因长期未得到维护而废弃，大片土地上的耕种活动停止，大量城市衰败，森林也在这里逐渐蔓延开来。<strong>16 世纪初葡萄牙人在岛上站稳脚跟时，当地民众的艺术文化水平相较于鼎盛时期，已经退步到了相当低的程度。古都的宏伟遗址被广袤的森林掩盖，直至 19 世纪初才再次被呈现在公众的视野前</strong>。</p>
+<p>罗阇罗陀的衰落当然也不是没有原因的。传统史学中常将其完全归因于王国内部的混乱与南印度势力的入侵。波隆纳鲁瓦王国后期，王室内部陷入了长期的动荡。1215 年，来自羯陵伽（Kalinga）的入侵者摩伽（Magha）率领 24000 人登陆锡兰岛，攻陷波隆纳鲁瓦，并在罗阇罗陀大肆破坏，造成了严重的负面影响。</p>
+<p><a class="internal" href="https://www.zhihu.com/question/2006119747838840996/answer/2023333288211743458?share_code=1n4GhgegchA6f&amp;utm_psn=2026791447467173580">世界历史上有哪些王朝存在符合要求的“黑暗时代”？</a></p>
+<p>但斯里兰卡历史上，来自南印度的入侵非常多，占领罗阇罗陀地区也有许多次。13 世纪前的这些入侵者，基本都会试图在罗阇罗陀建立长期统治。而 13 世纪后，入侵者也不再考虑治理这片区域，而是宁愿龟缩在北部沿海的狭长地带。</p>
+<p><a class="internal" href="https://www.zhihu.com/question/62329493/answer/1993286530119246700?share_code=R8ZXaREUrItJ&amp;utm_psn=2026791100510118791">为什么印度没有侵略斯里兰卡？</a></p>
+<p><strong>现代史学研究一般认为，罗阇罗陀的衰落也有着多方面的因素</strong>。首先是政治的动乱与外敌的入侵，严重破坏了原有的行政组织与社会秩序，导致基础设施无人维护，逐渐归于荒芜。其次是气候的变化，气温逐渐上升，也使得土地不再适宜人们耕作，并逐渐变迁为丛林。最后是疟疾的肆虐，疫病从南印度传播至锡兰岛，并极大改变了岛上的生态环境，使人们不得不迁往疫病不那么严重的地带居住。以上一系列因素综合导致了罗阇罗陀衰落这一最终结果。</p>
+<p>总之不管原因如何，罗阇罗陀地区终究是明确衰落了。长久以来的居住者僧伽罗人退往西南部，部分混杂族群开垦者和靠狩猎采集为生的维达人占据了这一地区。文献用“梵尼耶”（Vanniya）一词称呼这一时期的半独立封建首领阶层，该词意为“来自森林的人”，他们在岛上各地方占据着一定势力，罗阇罗陀也成为了这些首领盘踞的地区。</p>
+<figure><img class="content-image" src="https://pic1.zhimg.com/v2-b88401d33befac4a75e0fa8d957863d5_720w.jpg?source=8673f162" alt=""></figure>
+<p>退往西南部之后的僧伽罗王室也有恢复在罗阇罗陀统治的打算。比如波罗迦罗摩巴忽二世（Parakramabahu II，1236-1270）在位时期，就曾出兵与异族作战，并成功收复了波隆纳鲁瓦。史书《小史》（Culavamsa）详细描写了波隆纳鲁瓦的残破，建筑物老朽倒塌、遗址上长满了草木，让人不由得顿生黍离之悲。虽然波罗迦罗摩巴忽二世大力修缮了此城，之后也有部分统治者在波隆纳鲁瓦实行统治，但复兴罗阇罗陀的计划终究还是失败了。王国遭遇入侵，饥荒也使得僧伽罗统治者不得不放弃在罗阇罗陀的统治。</p>
+<figure><img class="content-image" src="https://pic1.zhimg.com/v2-5416ba20bac820b91182d53042d6449d_720w.jpg?source=8673f162" alt=""></figure>
+<p>而北方的贾夫纳统治者也没有在罗阇罗陀建立有效的统治。贾夫纳的泰米尔史书将罗阇罗陀地区的梵尼首领划入王国的统治范围，但并没有明确证据证明这一点。一般认为，梵尼首领处于半独立状态，<strong>而罗阇罗陀地区也成为了贾夫纳王国与西南部僧伽罗统治者之间的大面积荒芜间隙地带</strong>。</p>
+<p>15 世纪初科提（Kotte）王国建立后，波罗迦罗摩巴忽六世（Parakramabahu VI）发动了对北方贾夫纳王国的征服。在此过程中，文献提到了他征服了两国之间的十八个梵尼首领，梵尼首领们亲自前往王国进献礼物，向国王表示敬意。但文献明确记载了波罗迦罗摩巴忽六世对贾夫纳的稳定统治，却没有讲到他对这些梵尼首领所在地区的管理，仅仅满足于附庸统治。16 世纪末的悉多伐迦（Sitawaka）国王罗阇僧诃一世（Rajasinha I）也曾声称他向十八位梵尼首领收取贡物，但没有在这片土地上长期统治。这些记载都表明，罗阇罗陀地区不再适宜建立长期统治，已经彻底的沦为了间隙地带。</p>
+<p><strong>参考文献：</strong></p>
+<p>（锡兰）尼古拉斯著 李荣熙译《锡兰简明史》</p>
+<p>（美）帕特里克·皮布尔斯著 王琛译《斯里兰卡史》</p>
+<p>Amaradasa Liyanagamage，The Decline of Polonnaruva and The Rise of Dambadeniya（c.1180-1270A.D.）</p>
+<p>S.Pathmanathan，The Kingdom of Jaffna</p>
+<p>Alastair Gornall，Rewriting Buddhism:Pali Literature and Monastic Reform in Sri Lanka, 1157–1270</p>
+<p>G.P.Vidanage Somaratna，Political History of Kingdom of Kotte</p>
+<p>Keith Taylor，The Devolution of Kingship in Twelfth Century Ceylon</p>
+<p>The collapse of the rajarata civilisation in ceylon and the drift to the south-west</p>
+<figure><img class="content-image" src="https://picx.zhimg.com/v2-ecbd3aea5a4cc5c3f63d8da3b9e2b57a_720w.jpg?source=8673f162" alt=""></figure>
 </div>
 </div>
 
+
+<div class="view-more"><a href="https://www.zhihu.com/question/320633346">查看知乎讨论<span class="js-question-holder"></span></a></div>
 
 </div>
 
 
 </div>
 </div><script type=“text/javascript”>window.daily=true</script>]]></content:encoded>
-                <guid isPermaLink="true">http://daily.zhihu.com/story/9794598</guid>
-                <pubDate>Fri, 11 Dec 2026 13:16:44 GMT</pubDate>
+                <guid isPermaLink="true">http://daily.zhihu.com/story/9794621</guid>
+                <pubDate>Sat, 12 Dec 2026 09:03:37 GMT</pubDate>
             </item>
             
     </channel>
